@@ -1,7 +1,7 @@
 {
 "season": 2026,
 "source": "https://ladiesgaelic.ie/fixtures-results/results/",
-"fetched": "2026-11-23T15:56:20Z",
+"fetched": "2026-11-30T16:52:12Z",
 "fixtures": [
 {
 "id": "lgfa:2026-01-18T14:00:00+00:00|National Football League Division 4|Round 1|Carlow|Sligo",
@@ -9508,10 +9508,10 @@
 "url": "https://ladiesgaelic.ie/fixtures-results/results/"
 },
 {
-"id": "lgfa:2026-11-28T00:00:00+00:00|All-Ireland Intermediate Club Championship|Semi-Final|None|None",
-"date": "2026-11-28T00:00:00+00:00",
-"time": null,
-"tbc": true,
+"id": "lgfa:2026-11-28T13:00:00+00:00|All-Ireland Intermediate Club Championship|Semi-Final|Boardsmill|Inch Rovers",
+"date": "2026-11-28T13:00:00+00:00",
+"time": "13:00",
+"tbc": false,
 "status": "active",
 "sport": "Ladies' Football",
 "competition": "All-Ireland Intermediate Club Championship",
@@ -9521,25 +9521,30 @@
 "round": "Semi-Final",
 "home": {
 "id": null,
-"name": null
+"name": "Boardsmill"
 },
 "away": {
 "id": null,
-"name": null
+"name": "Inch Rovers"
 },
 "venueId": "3ec7fe1c-7729-4f98-9dc5-5ef4fbd8c92f",
 "venue": "Boardsmill GAA",
-"result": false,
-"score": null,
+"result": true,
+"score": {
+"hg": 2,
+"hp": 7,
+"ag": 0,
+"ap": 10
+},
 "tickets": null,
 "tv": null,
-"url": "https://ladiesgaelic.ie/fixtures-results/upcoming-fixtures/"
+"url": "https://ladiesgaelic.ie/fixtures-results/results/"
 },
 {
-"id": "lgfa:2026-11-28T00:00:00+00:00|All-Ireland Junior Club Championship|Semi-Final|None|None",
-"date": "2026-11-28T00:00:00+00:00",
-"time": null,
-"tbc": true,
+"id": "lgfa:2026-11-28T13:00:00+00:00|All-Ireland Junior Club Championship|Semi-Final|Sperrin Óg|St Brigids",
+"date": "2026-11-28T13:00:00+00:00",
+"time": "13:00",
+"tbc": false,
 "status": "active",
 "sport": "Ladies' Football",
 "competition": "All-Ireland Junior Club Championship",
@@ -9549,25 +9554,96 @@
 "round": "Semi-Final",
 "home": {
 "id": null,
-"name": null
+"name": "Sperrin Óg"
 },
 "away": {
 "id": null,
-"name": null
+"name": "St Brigids"
 },
-"venueId": "86c49f73-0cfd-4d2e-8a31-0f3ba9c58707",
-"venue": "TBC",
-"result": false,
-"score": null,
+"venueId": "lgfa-st-patrick-s-gfc-greencastle",
+"venue": "St. Patrick's GFC, Greencastle",
+"result": true,
+"score": {
+"hg": 0,
+"hp": 7,
+"ag": 0,
+"ap": 4
+},
 "tickets": null,
 "tv": null,
-"url": "https://ladiesgaelic.ie/fixtures-results/upcoming-fixtures/"
+"url": "https://ladiesgaelic.ie/fixtures-results/results/"
 },
 {
-"id": "lgfa:2026-11-29T00:00:00+00:00|All-Ireland Intermediate Club Championship|Semi-Final|None|None",
-"date": "2026-11-29T00:00:00+00:00",
-"time": null,
-"tbc": true,
+"id": "lgfa:2026-11-29T13:00:00+00:00|All-Ireland Junior Club Championship|Semi-Final|Ratoath|Ballymacelligott",
+"date": "2026-11-29T13:00:00+00:00",
+"time": "13:00",
+"tbc": false,
+"status": "active",
+"sport": "Ladies' Football",
+"competition": "All-Ireland Junior Club Championship",
+"competitionId": null,
+"rank": null,
+"group": null,
+"round": "Semi-Final",
+"home": {
+"id": null,
+"name": "Ratoath"
+},
+"away": {
+"id": null,
+"name": "Ballymacelligott"
+},
+"venueId": "lgfa-sean-eiffe-park-ratoath",
+"venue": "Sean Eiffe Park, Ratoath",
+"result": true,
+"score": {
+"hg": 1,
+"hp": 4,
+"ag": 5,
+"ap": 10
+},
+"tickets": null,
+"tv": null,
+"url": "https://ladiesgaelic.ie/fixtures-results/results/"
+},
+{
+"id": "lgfa:2026-11-29T13:00:00+00:00|All-Ireland Senior Club Championship|Semi-Final|Áth Fhada|Donaghmoyne",
+"date": "2026-11-29T13:00:00+00:00",
+"time": "13:00",
+"tbc": false,
+"status": "active",
+"sport": "Ladies' Football",
+"competition": "All-Ireland Senior Club Championship",
+"competitionId": null,
+"rank": null,
+"group": null,
+"round": "Semi-Final",
+"home": {
+"id": null,
+"name": "Áth Fhada"
+},
+"away": {
+"id": null,
+"name": "Donaghmoyne"
+},
+"venueId": "ee3fcdb3-7292-4b30-81d5-6d9f89977c70",
+"venue": "Munster Technological University Arena",
+"result": true,
+"score": {
+"hg": 4,
+"hp": 10,
+"ag": 3,
+"ap": 18
+},
+"tickets": null,
+"tv": null,
+"url": "https://ladiesgaelic.ie/fixtures-results/results/"
+},
+{
+"id": "lgfa:2026-11-29T14:00:00+00:00|All-Ireland Intermediate Club Championship|Semi-Final|Tuam Cortoon|Dunedin Connollys",
+"date": "2026-11-29T14:00:00+00:00",
+"time": "14:00",
+"tbc": false,
 "status": "active",
 "sport": "Ladies' Football",
 "competition": "All-Ireland Intermediate Club Championship",
@@ -9577,14 +9653,80 @@
 "round": "Semi-Final",
 "home": {
 "id": null,
+"name": "Tuam Cortoon"
+},
+"away": {
+"id": null,
+"name": "Dunedin Connollys"
+},
+"venueId": null,
+"venue": null,
+"result": true,
+"score": {
+"hg": 3,
+"hp": 16,
+"ag": 2,
+"ap": 6
+},
+"tickets": null,
+"tv": null,
+"url": "https://ladiesgaelic.ie/fixtures-results/results/"
+},
+{
+"id": "lgfa:2026-11-29T14:00:00+00:00|All-Ireland Senior Club Championship|Semi-Final|Kilkerrin/Clonberne|Kilmacud Crokes",
+"date": "2026-11-29T14:00:00+00:00",
+"time": "14:00",
+"tbc": false,
+"status": "active",
+"sport": "Ladies' Football",
+"competition": "All-Ireland Senior Club Championship",
+"competitionId": null,
+"rank": null,
+"group": null,
+"round": "Semi-Final",
+"home": {
+"id": null,
+"name": "Kilkerrin/Clonberne"
+},
+"away": {
+"id": null,
+"name": "Kilmacud Crokes"
+},
+"venueId": "lgfa-fr-stephen-s-park",
+"venue": "Father Stephen's Park",
+"result": true,
+"score": {
+"hg": 0,
+"hp": 13,
+"ag": 3,
+"ap": 6
+},
+"tickets": null,
+"tv": null,
+"url": "https://ladiesgaelic.ie/fixtures-results/results/"
+},
+{
+"id": "lgfa:2026-12-12T00:00:00+00:00|All-Ireland Intermediate Club Championship|Final|None|None",
+"date": "2026-12-12T00:00:00+00:00",
+"time": null,
+"tbc": true,
+"status": "active",
+"sport": "Ladies' Football",
+"competition": "All-Ireland Intermediate Club Championship",
+"competitionId": null,
+"rank": null,
+"group": null,
+"round": "Final",
+"home": {
+"id": null,
 "name": null
 },
 "away": {
 "id": null,
 "name": null
 },
-"venueId": "86c49f73-0cfd-4d2e-8a31-0f3ba9c58707",
-"venue": "TBC",
+"venueId": "5c72d530-e7a7-4106-a9bf-64c67109a0ad",
+"venue": "Páirc an Chrócaigh",
 "result": false,
 "score": null,
 "tickets": null,
@@ -9592,8 +9734,36 @@
 "url": "https://ladiesgaelic.ie/fixtures-results/upcoming-fixtures/"
 },
 {
-"id": "lgfa:2026-11-29T00:00:00+00:00|All-Ireland Junior Club Championship|Semi-Final|None|None",
-"date": "2026-11-29T00:00:00+00:00",
+"id": "lgfa:2026-12-12T00:00:00+00:00|All-Ireland Senior Club Championship|Final|None|None",
+"date": "2026-12-12T00:00:00+00:00",
+"time": null,
+"tbc": true,
+"status": "active",
+"sport": "Ladies' Football",
+"competition": "All-Ireland Senior Club Championship",
+"competitionId": null,
+"rank": null,
+"group": null,
+"round": "Final",
+"home": {
+"id": null,
+"name": null
+},
+"away": {
+"id": null,
+"name": null
+},
+"venueId": "5c72d530-e7a7-4106-a9bf-64c67109a0ad",
+"venue": "Páirc an Chrócaigh",
+"result": false,
+"score": null,
+"tickets": null,
+"tv": null,
+"url": "https://ladiesgaelic.ie/fixtures-results/upcoming-fixtures/"
+},
+{
+"id": "lgfa:2026-12-13T00:00:00+00:00|All-Ireland Junior Club Championship|Final|None|None",
+"date": "2026-12-13T00:00:00+00:00",
 "time": null,
 "tbc": true,
 "status": "active",
@@ -9602,7 +9772,7 @@
 "competitionId": null,
 "rank": null,
 "group": null,
-"round": "Semi-Final",
+"round": "Final",
 "home": {
 "id": null,
 "name": null
@@ -9611,64 +9781,8 @@
 "id": null,
 "name": null
 },
-"venueId": "lgfa-sean-eiffe-park-ratoath",
-"venue": "Sean Eiffe Park, Ratoath",
-"result": false,
-"score": null,
-"tickets": null,
-"tv": null,
-"url": "https://ladiesgaelic.ie/fixtures-results/upcoming-fixtures/"
-},
-{
-"id": "lgfa:2026-11-29T00:00:00+00:00|All-Ireland Senior Club Championship|Semi-Final|None|None",
-"date": "2026-11-29T00:00:00+00:00",
-"time": null,
-"tbc": true,
-"status": "active",
-"sport": "Ladies' Football",
-"competition": "All-Ireland Senior Club Championship",
-"competitionId": null,
-"rank": null,
-"group": null,
-"round": "Semi-Final",
-"home": {
-"id": null,
-"name": null
-},
-"away": {
-"id": null,
-"name": null
-},
-"venueId": "ee3fcdb3-7292-4b30-81d5-6d9f89977c70",
-"venue": "Munster Technological University Arena",
-"result": false,
-"score": null,
-"tickets": null,
-"tv": null,
-"url": "https://ladiesgaelic.ie/fixtures-results/upcoming-fixtures/"
-},
-{
-"id": "lgfa:2026-11-29T00:00:00+00:00|All-Ireland Senior Club Championship|Semi-Final|None|None#1",
-"date": "2026-11-29T00:00:00+00:00",
-"time": null,
-"tbc": true,
-"status": "active",
-"sport": "Ladies' Football",
-"competition": "All-Ireland Senior Club Championship",
-"competitionId": null,
-"rank": null,
-"group": null,
-"round": "Semi-Final",
-"home": {
-"id": null,
-"name": null
-},
-"away": {
-"id": null,
-"name": null
-},
-"venueId": "lgfa-fr-stephen-s-park",
-"venue": "Father Stephen's Park",
+"venueId": "36e39056-a119-4f14-81ed-49bb9691b04c",
+"venue": "Parnell Park, Dublin",
 "result": false,
 "score": null,
 "tickets": null,

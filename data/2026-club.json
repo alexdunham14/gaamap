@@ -1,7 +1,7 @@
 {
 "season": 2026,
 "source": "county board and provincial council websites, listed in scripts/club_sites.json",
-"fetched": "2026-11-23T16:00:47Z",
+"fetched": "2026-11-30T16:56:26Z",
 "fixtures": [
 {
 "id": "club:tyrone:2026-08-27:fianna-oilean-an-ghuail-clg-v-errigal-ciaran",
@@ -236,45 +236,6 @@
 "county": "Tyrone",
 "site": "tyrone",
 "referee": null
-},
-{
-"id": "club:ulster:2026-10-18:aodh-ruadh-ballyshannon-v-letterkenny-gaels",
-"date": "2026-10-18T10:00:00+00:00",
-"time": "11:00",
-"tbc": false,
-"status": "active",
-"sport": "Hurling",
-"competition": "Ulster Junior Hurling B Club Championship",
-"competitionId": null,
-"rank": null,
-"title": "2026 Ulster GAA Hurling Junior B Club - Ballyshannon Group - 1",
-"group": null,
-"round": "Round 1",
-"home": {
-"id": null,
-"name": "Aodh Ruadh Ballyshannon"
-},
-"away": {
-"id": null,
-"name": "Letterkenny Gaels"
-},
-"venueId": "c6778b91-d8d8-43e8-8561-af473a8651dc",
-"venue": "Father Tierney Park, Ballyshannon",
-"result": true,
-"score": {
-"hg": 3,
-"hp": 6,
-"ag": 2,
-"ap": 4
-},
-"tickets": null,
-"tv": null,
-"url": "https://ulster.gaa.ie/fixtures-results/hurling/club/junior/2026-ulster-gaa-hurling-junior-b-club-tournament/0075189d-9307-488c-a960-ebfe8086b08a/",
-"club": "provincial",
-"grade": "junior",
-"county": null,
-"site": "ulster",
-"referee": "james Callaghan"
 },
 {
 "id": "club:ulster:2026-10-18:loch-mor-dal-gcais-gac-v-all-sts-gac-ballymena",
@@ -782,708 +743,6 @@
 "county": "Clare",
 "site": "clare",
 "referee": "Jarlath Donnellan"
-},
-{
-"id": "club:cavan:2026-11-12:lacken-gaa-v-denn",
-"date": "2026-11-12T20:00:00+00:00",
-"time": "20:00",
-"tbc": false,
-"status": "active",
-"sport": "Football",
-"competition": "Cavan Division 3 Ruddens Services Station Football Championship",
-"competitionId": null,
-"rank": null,
-"title": "Breffni Cup Division 3 Ruddens Services Station - Play off 2",
-"group": null,
-"round": "Play off 2",
-"home": {
-"id": null,
-"name": "Lacken GAA"
-},
-"away": {
-"id": null,
-"name": "Denn"
-},
-"venueId": "6d9bee04-6893-48c2-a03d-2681693b24d6",
-"venue": "3G Pitch",
-"result": true,
-"score": {
-"hg": 4,
-"hp": 6,
-"ag": 2,
-"ap": 11
-},
-"tickets": null,
-"tv": null,
-"url": "https://cavangaa.ie/fixtures-results/football/club/senior/breffni-cup-2026/947a358a-19a7-4d92-a339-01af92a793fa/",
-"club": "county",
-"grade": "senior",
-"county": "Cavan",
-"site": "cavan",
-"referee": "John Power"
-},
-{
-"id": "club:connacht:2026-11-14:fulham-irish-v-castlebar-mitchels",
-"date": "2026-11-14T13:00:00+00:00",
-"time": "13:00",
-"tbc": false,
-"status": "active",
-"sport": "Football",
-"competition": "Connacht Senior Football Championship",
-"competitionId": null,
-"rank": null,
-"title": "Connacht GAA Club Senior Football Championship - Semi Final 2",
-"group": null,
-"round": "Semi Final 2",
-"home": {
-"id": null,
-"name": "Fulham Irish"
-},
-"away": {
-"id": null,
-"name": "Castlebar Mitchels"
-},
-"venueId": "593966c8-66d2-46b9-8e06-0bd56e1fea96",
-"venue": "McGovern Park, Ruislip",
-"result": true,
-"score": {
-"hg": 1,
-"hp": 9,
-"ag": 1,
-"ap": 22
-},
-"tickets": null,
-"tv": null,
-"url": "https://connachtgaa.ie/fixtures-results/football/club/senior/connacht-gaa-club-senior-football-championship/d1f86322-38e7-4f06-a129-a9673573c334/",
-"club": "provincial",
-"grade": "senior",
-"county": null,
-"site": "connacht",
-"referee": null
-},
-{
-"id": "club:connacht:2026-11-14:naomh-eoin-v-carrick-hurling-club-st-marys",
-"date": "2026-11-14T13:30:00+00:00",
-"time": "13:30",
-"tbc": false,
-"status": "active",
-"sport": "Hurling",
-"competition": "Connacht Junior Hurling Championship",
-"competitionId": null,
-"rank": null,
-"title": "Connacht GAA Club Junior Hurling Championship - Cup Division 1 - Semi-Final 1",
-"group": "Cup Division 1",
-"round": "Semi-Final 1",
-"home": {
-"id": null,
-"name": "Naomh Eoin"
-},
-"away": {
-"id": null,
-"name": "Carrick Hurling Club (St Marys)"
-},
-"venueId": "3c397a67-9d3c-4e40-9420-d5258b32b555",
-"venue": "Markievicz Park, Sligo",
-"result": true,
-"score": {
-"hg": 2,
-"hp": 15,
-"ag": 0,
-"ap": 17
-},
-"tickets": null,
-"tv": null,
-"url": "https://connachtgaa.ie/fixtures-results/hurling/club/junior/connacht-gaa-club-junior-hurling-championship-2026/fbd194e2-375d-4282-91fb-07b61355472e/",
-"club": "provincial",
-"grade": "junior",
-"county": null,
-"site": "connacht",
-"referee": null
-},
-{
-"id": "club:connacht:2026-11-14:sylane-v-moytura-hurling",
-"date": "2026-11-14T13:30:00+00:00",
-"time": "13:30",
-"tbc": false,
-"status": "active",
-"sport": "Hurling",
-"competition": "Connacht Junior Hurling Championship",
-"competitionId": null,
-"rank": null,
-"title": "Connacht GAA Club Junior Hurling Championship - Cup Division 1 - Semi-Final 2",
-"group": "Cup Division 1",
-"round": "Semi-Final 2",
-"home": {
-"id": null,
-"name": "Sylane"
-},
-"away": {
-"id": null,
-"name": "Moytura Hurling"
-},
-"venueId": "dbdb6266-a4fb-4693-a48b-68aa7cfbb73a",
-"venue": "Tuam Stadium",
-"result": true,
-"score": {
-"hg": 5,
-"hp": 23,
-"ag": 1,
-"ap": 6
-},
-"tickets": null,
-"tv": null,
-"url": "https://connachtgaa.ie/fixtures-results/hurling/club/junior/connacht-gaa-club-junior-hurling-championship-2026/fbd194e2-375d-4282-91fb-07b61355472e/",
-"club": "provincial",
-"grade": "junior",
-"county": null,
-"site": "connacht",
-"referee": null
-},
-{
-"id": "club:ulster:2026-11-14:fionntamhnach-na-piarsaigh-v-lacken-gaa",
-"date": "2026-11-14T13:30:00+00:00",
-"time": "13:30",
-"tbc": false,
-"status": "active",
-"sport": "Football",
-"competition": "Ulster Junior Club Football Championship",
-"competitionId": null,
-"rank": null,
-"title": "2026 Ulster GAA Football Junior Club Championship - Semi Final 2",
-"group": null,
-"round": "Semi Final 2",
-"home": {
-"id": null,
-"name": "Fionntamhnach Na Piarsaigh"
-},
-"away": {
-"id": null,
-"name": "Lacken GAA"
-},
-"venueId": "79cf7d93-9483-44a4-ada5-af8d8e6060ab",
-"venue": "Shamrock Park, Roslea",
-"result": true,
-"score": {
-"hg": 0,
-"hp": 17,
-"ag": 0,
-"ap": 13
-},
-"tickets": null,
-"tv": null,
-"url": "https://ulster.gaa.ie/fixtures-results/football/club/junior/2026-ulster-gaa-football-junior-club-championship/bb70af5d-5fe0-4d99-91c1-eb3377783caa/",
-"club": "provincial",
-"grade": "junior",
-"county": null,
-"site": "ulster",
-"referee": "Christopher Brady"
-},
-{
-"id": "club:tipperary:2026-11-14:beal-an-atha-v-burgess",
-"date": "2026-11-14T14:00:00+00:00",
-"time": "14:00",
-"tbc": false,
-"status": "active",
-"sport": "Hurling",
-"competition": "Tipperary Junior B Hurling League",
-"competitionId": null,
-"rank": null,
-"title": "Junior B Div 1 - League Division 2 - FINAL",
-"group": "League Division 2",
-"round": "Final",
-"home": {
-"id": null,
-"name": "Béal An Átha"
-},
-"away": {
-"id": null,
-"name": "Burgess"
-},
-"venueId": "c8db2b52-99b7-409f-a209-308629930cb4",
-"venue": "Portroe",
-"result": true,
-"score": {
-"hg": 1,
-"hp": 19,
-"ag": 1,
-"ap": 16
-},
-"tickets": null,
-"tv": null,
-"url": "https://tipperary.gaa.ie/fixtures-results/hurling/club/senior/north-junior-b-league/52028b07-6a6e-46e5-aef1-b0cce1f2d9de/",
-"club": "county",
-"grade": "senior",
-"county": "Tipperary",
-"site": "tipperary",
-"referee": "John Cleary"
-},
-{
-"id": "club:ulster:2026-11-14:clg-naomh-maolmhaodhog-caislean-uidhilin-v-swatragh",
-"date": "2026-11-14T15:00:00+00:00",
-"time": "15:00",
-"tbc": false,
-"status": "active",
-"sport": "Hurling",
-"competition": "Ulster Junior Club Hurling Championship",
-"competitionId": null,
-"rank": null,
-"title": "2026 Ulster GAA Hurling Junior Club Championship - Cup Division 1 - Final",
-"group": "Cup Division 1",
-"round": "Final",
-"home": {
-"id": null,
-"name": "CLG Naomh Maolmhaodhóg Caisleán Uidhilín"
-},
-"away": {
-"id": null,
-"name": "Swatragh"
-},
-"venueId": "16c4c960-6f91-4497-a0e3-389437e44b17",
-"venue": "Mullaghmoyle Park, Stewartstown",
-"result": true,
-"score": {
-"hg": 0,
-"hp": 8,
-"ag": 3,
-"ap": 18
-},
-"tickets": null,
-"tv": null,
-"url": "https://ulster.gaa.ie/fixtures-results/hurling/club/junior/2026-ulster-gaa-hurling-junior-club-championship/ce47439c-940c-49da-bad9-ff7b7ebfbbd0/",
-"club": "provincial",
-"grade": "junior",
-"county": null,
-"site": "ulster",
-"referee": "Aiden Mc Aleer"
-},
-{
-"id": "club:ulster:2026-11-14:drumhowan-v-newtownbutler-first-fermanaghs",
-"date": "2026-11-14T16:00:00+00:00",
-"time": "16:00",
-"tbc": false,
-"status": "active",
-"sport": "Football",
-"competition": "Ulster Junior Club Football Championship",
-"competitionId": null,
-"rank": null,
-"title": "2026 Ulster GAA Football Junior Club Championship - Semi Final 1",
-"group": null,
-"round": "Semi Final 1",
-"home": {
-"id": null,
-"name": "Drumhowan"
-},
-"away": {
-"id": null,
-"name": "Newtownbutler First Fermanaghs"
-},
-"venueId": "edb4d5a9-2ef6-4bec-92cd-2d4dfde3895c",
-"venue": "Kingspan Breffni, Cavan",
-"result": true,
-"score": {
-"hg": 1,
-"hp": 22,
-"ag": 3,
-"ap": 10
-},
-"tickets": null,
-"tv": null,
-"url": "https://ulster.gaa.ie/fixtures-results/football/club/junior/2026-ulster-gaa-football-junior-club-championship/bb70af5d-5fe0-4d99-91c1-eb3377783caa/",
-"club": "provincial",
-"grade": "junior",
-"county": null,
-"site": "ulster",
-"referee": "Mark Dorrian"
-},
-{
-"id": "club:kerry:2026-11-14:ballyduff-v-duagh",
-"date": "2026-11-14T18:30:00+00:00",
-"time": "18:30",
-"tbc": false,
-"status": "active",
-"sport": "Football",
-"competition": "Kerry McMunn's Bar & Restaurant Bernard O' Callaghan North Kerry Senior Football Championship",
-"competitionId": null,
-"rank": null,
-"title": "McMunn's Bar & Restaurant Bernard O' Callaghan North Kerry Senior Football Championship - Semi-Final",
-"group": null,
-"round": "Semi-Final",
-"home": {
-"id": null,
-"name": "Ballyduff"
-},
-"away": {
-"id": null,
-"name": "Duagh"
-},
-"venueId": "9f5b59ee-9124-4577-b1f9-69511de17f5e",
-"venue": "Páirc Mhic Shithigh (Listowel Emmets)",
-"result": true,
-"score": {
-"hg": 0,
-"hp": 10,
-"ag": 1,
-"ap": 10
-},
-"tickets": null,
-"tv": null,
-"url": "https://kerrygaa.ie/fixtures-results/football/club/senior/mcmunns-bar-restaurant-bernard-o-callaghan-north-kerry-senior-football-championship/3a487ce9-0882-4ce0-b335-35ee6493c06a/",
-"club": "county",
-"grade": "senior",
-"county": "Kerry",
-"site": "kerry",
-"referee": "Brendan Griffin"
-},
-{
-"id": "club:clare:2026-11-15:dromin-athlacca-an-dromainn-an-tath-leacach-v-clar-atha-an-da-choradh",
-"date": "2026-11-15T13:15:00+00:00",
-"time": "13:15",
-"tbc": false,
-"status": "active",
-"sport": "Hurling",
-"competition": "Munster Intermediate Hurling Championship Club Championship",
-"competitionId": null,
-"rank": null,
-"title": "A.I.B. Munster IHC Club Championship - Cup Division 1 - Semi Final",
-"group": "Cup Division 1",
-"round": "Semi Final",
-"home": {
-"id": null,
-"name": "Dromin Athlacca/An Dromainn An tÁth Leacach"
-},
-"away": {
-"id": null,
-"name": "Clár Átha an Dá Choradh"
-},
-"venueId": "72748512-d85a-4d39-a7d9-09dba1cad970",
-"venue": "Kilmallock",
-"result": true,
-"score": {
-"hg": 1,
-"hp": 20,
-"ag": 0,
-"ap": 22
-},
-"tickets": null,
-"tv": null,
-"url": "https://clare.gaa.ie/fixtures-results/hurling/club/intermediate/munster-ihc-club-championship/2fb70ab7-dd6f-40a7-bd6f-052a740d4302/",
-"club": "provincial",
-"grade": "intermediate",
-"county": "Clare",
-"site": "clare",
-"referee": "Ciarán O'Donovan"
-},
-{
-"id": "club:clare:2026-11-15:eidhneach-cill-na-mona-v-thurles-sarsfields",
-"date": "2026-11-15T13:15:00+00:00",
-"time": "13:15",
-"tbc": false,
-"status": "active",
-"sport": "Hurling",
-"competition": "Munster SH Club Hurling Championship",
-"competitionId": null,
-"rank": null,
-"title": "A.I.B. Munster SH Club Championship - Cup Division 1 - Semi Final",
-"group": "Cup Division 1",
-"round": "Semi Final",
-"home": {
-"id": null,
-"name": "Eidhneach-Cill na Mona"
-},
-"away": {
-"id": null,
-"name": "Thurles Sarsfields"
-},
-"venueId": "7564a8dd-4a61-494b-a180-bf2a1db7ac27",
-"venue": "Cusack Park",
-"result": true,
-"score": {
-"hg": 0,
-"hp": 22,
-"ag": 0,
-"ap": 23
-},
-"tickets": null,
-"tv": null,
-"url": "https://clare.gaa.ie/fixtures-results/hurling/club/senior/munster-sh-club-championship/fa407ae7-6425-422e-b55d-3f50012fcf8d/",
-"club": "provincial",
-"grade": "senior",
-"county": "Clare",
-"site": "clare",
-"referee": "Thomas Walsh"
-},
-{
-"id": "club:donegal:2026-11-15:lisbellaw-st-patrick-s-v-naomh-adhamhnain-st-eunan-s",
-"date": "2026-11-15T13:30:00+00:00",
-"time": "13:30",
-"tbc": false,
-"status": "active",
-"sport": "Hurling",
-"competition": "Ulster Intermediate Club Hurling Championship",
-"competitionId": null,
-"rank": null,
-"title": "2026 Ulster GAA Hurling Intermediate Club Championship - Cup Division 1 - Semi Final 1",
-"group": "Cup Division 1",
-"round": "Semi Final 1",
-"home": {
-"id": null,
-"name": "Lisbellaw St Patrick's"
-},
-"away": {
-"id": null,
-"name": "Naomh Adhamhnáin/St Eunan's"
-},
-"venueId": "8ccafc9e-352f-4efc-8861-881246eadab9",
-"venue": "O'Neills Healy Park, Omagh",
-"result": true,
-"score": {
-"hg": 0,
-"hp": 14,
-"ag": 0,
-"ap": 15
-},
-"tickets": null,
-"tv": null,
-"url": "https://donegalgaa.ie/fixtures-results/hurling/club/intermediate/2026-ulster-gaa-hurling-intermediate-club-championship/a5881399-51de-40b4-a4d5-0efda5a20933/",
-"club": "provincial",
-"grade": "intermediate",
-"county": "Donegal",
-"site": "donegal",
-"referee": "Kevin Parke"
-},
-{
-"id": "club:ulster:2026-11-15:robert-emmets-cushendun-v-ceide-lamh-dhearg",
-"date": "2026-11-15T13:30:00+00:00",
-"time": "13:30",
-"tbc": false,
-"status": "active",
-"sport": "Hurling",
-"competition": "Ulster Intermediate Club Hurling Championship",
-"competitionId": null,
-"rank": null,
-"title": "2026 Ulster GAA Hurling Intermediate Club Championship - Cup Division 1 - Semi Final 2",
-"group": "Cup Division 1",
-"round": "Semi Final 2",
-"home": {
-"id": null,
-"name": "Robert Emmets Cushendun"
-},
-"away": {
-"id": null,
-"name": "Céide Lámh Dhearg"
-},
-"venueId": "1c8da3e9-88d3-4685-8520-2280df10c5e8",
-"venue": "St Colm's Ballinascreen",
-"result": true,
-"score": {
-"hg": 0,
-"hp": 17,
-"ag": 0,
-"ap": 17
-},
-"tickets": null,
-"tv": null,
-"url": "https://ulster.gaa.ie/fixtures-results/hurling/club/intermediate/2026-ulster-gaa-hurling-intermediate-club-championship/a5881399-51de-40b4-a4d5-0efda5a20933/",
-"club": "provincial",
-"grade": "intermediate",
-"county": null,
-"site": "ulster",
-"referee": "Derek Argue"
-},
-{
-"id": "club:monaghan:2026-11-15:truagh-v-carrickmacross",
-"date": "2026-11-15T14:00:00+00:00",
-"time": "14:00",
-"tbc": false,
-"status": "active",
-"sport": "Ladies' Football",
-"competition": "Monaghan Intermediate Ladies' Football League",
-"competitionId": null,
-"rank": null,
-"title": "Intermediate League Semi Final - League Division 1 - Semi Final",
-"group": "League Division 1",
-"round": "Semi Final",
-"home": {
-"id": null,
-"name": "Truagh"
-},
-"away": {
-"id": null,
-"name": "Carrickmacross"
-},
-"venueId": "f4bf63ef-45f6-4154-b74c-7351eead6ab7",
-"venue": "Truagh",
-"result": true,
-"score": {
-"hg": 0,
-"hp": 4,
-"ag": 0,
-"ap": 13
-},
-"tickets": null,
-"tv": null,
-"url": "https://monaghangaa.ie/fixtures-results/ladies_football/club/intermediate/intermediate-league-semi-final/6f4893d9-b98e-4694-be22-d3c3d3c9d28d/",
-"club": "county",
-"grade": "intermediate",
-"county": "Monaghan",
-"site": "monaghan",
-"referee": "Colin Murphy"
-},
-{
-"id": "club:kerry:2026-11-15:abbeydorney-v-st-mary-s",
-"date": "2026-11-15T14:00:00+00:00",
-"time": "14:00",
-"tbc": false,
-"status": "active",
-"sport": "Hurling",
-"competition": "Munster Intermediate Hurling Championship Club Championship",
-"competitionId": null,
-"rank": null,
-"title": "Munster IHC Club Championship - Cup Division 1 - Semi Final",
-"group": "Cup Division 1",
-"round": "Semi Final",
-"home": {
-"id": null,
-"name": "Abbeydorney"
-},
-"away": {
-"id": null,
-"name": "St Mary's"
-},
-"venueId": "595e1c18-f56d-4ab3-a75f-9b38db3e3d8b",
-"venue": "Austin Stack Park, Tralee",
-"result": true,
-"score": {
-"hg": 0,
-"hp": 12,
-"ag": 2,
-"ap": 24
-},
-"tickets": null,
-"tv": null,
-"url": "https://kerrygaa.ie/fixtures-results/hurling/club/intermediate/munster-ihc-club-championship/2fb70ab7-dd6f-40a7-bd6f-052a740d4302/",
-"club": "provincial",
-"grade": "intermediate",
-"county": "Kerry",
-"site": "kerry",
-"referee": "Shane Scanlon"
-},
-{
-"id": "club:kerry:2026-11-15:listowel-emmets-v-beale",
-"date": "2026-11-15T14:30:00+00:00",
-"time": "14:30",
-"tbc": false,
-"status": "active",
-"sport": "Football",
-"competition": "Kerry McMunn's Bar & Restaurant Bernard O' Callaghan North Kerry Senior Football Championship",
-"competitionId": null,
-"rank": null,
-"title": "McMunn's Bar & Restaurant Bernard O' Callaghan North Kerry Senior Football Championship - Semi-Final",
-"group": null,
-"round": "Semi-Final",
-"home": {
-"id": null,
-"name": "Listowel Emmets"
-},
-"away": {
-"id": null,
-"name": "Beale"
-},
-"venueId": "59df6e95-f6ce-4321-a4db-9e771e71dc42",
-"venue": "Moyvane",
-"result": true,
-"score": {
-"hg": 3,
-"hp": 18,
-"ag": 0,
-"ap": 13
-},
-"tickets": null,
-"tv": null,
-"url": "https://kerrygaa.ie/fixtures-results/football/club/senior/mcmunns-bar-restaurant-bernard-o-callaghan-north-kerry-senior-football-championship/3a487ce9-0882-4ce0-b335-35ee6493c06a/",
-"club": "county",
-"grade": "senior",
-"county": "Kerry",
-"site": "kerry",
-"referee": "Patrick Dowling"
-},
-{
-"id": "club:connacht:2026-11-15:st-brigids-v-salthill-knocknacarra",
-"date": "2026-11-15T15:15:00+00:00",
-"time": "15:15",
-"tbc": false,
-"status": "active",
-"sport": "Football",
-"competition": "Connacht Senior Football Championship",
-"competitionId": null,
-"rank": null,
-"title": "Connacht GAA Club Senior Football Championship - Semi Final 1",
-"group": null,
-"round": "Semi Final 1",
-"home": {
-"id": null,
-"name": "St Brigids"
-},
-"away": {
-"id": null,
-"name": "Salthill-Knocknacarra"
-},
-"venueId": "f721c625-53a3-4231-ad7b-7059d8da7db3",
-"venue": "Pearse Stadium, Salthill",
-"result": true,
-"score": {
-"hg": 1,
-"hp": 10,
-"ag": 0,
-"ap": 14
-},
-"tickets": null,
-"tv": null,
-"url": "https://connachtgaa.ie/fixtures-results/football/club/senior/connacht-gaa-club-senior-football-championship/d1f86322-38e7-4f06-a129-a9673573c334/",
-"club": "provincial",
-"grade": "senior",
-"county": null,
-"site": "connacht",
-"referee": null
-},
-{
-"id": "club:down:2026-11-15:st-patrick-s-gac-portaferry-v-cuchullains-dun-lathai",
-"date": "2026-11-15T15:30:00+00:00",
-"time": "15:30",
-"tbc": false,
-"status": "active",
-"sport": "Hurling",
-"competition": "Ulster Senior Club Hurling Championship",
-"competitionId": null,
-"rank": null,
-"title": "2026 Ulster GAA Hurling Senior Club Championship - Cup Division 1 - Semi Final",
-"group": "Cup Division 1",
-"round": "Semi Final",
-"home": {
-"id": null,
-"name": "St.Patrick's GAC, Portaferry"
-},
-"away": {
-"id": null,
-"name": "Cuchullains Dun Lathaí"
-},
-"venueId": "5f1167b6-0656-4f1c-894f-8c03e9d90378",
-"venue": "BOX-IT Athletic Grounds, Armagh",
-"result": true,
-"score": {
-"hg": 1,
-"hp": 25,
-"ag": 2,
-"ap": 14
-},
-"tickets": null,
-"tv": null,
-"url": "https://downgaa.net/fixtures-results/hurling/club/senior/2026-ulster-gaa-hurling-senior-club-championship/86d34c43-4298-4c8b-9679-322406c02338/",
-"club": "provincial",
-"grade": "senior",
-"county": "Down",
-"site": "down",
-"referee": "Tarlach Conway"
 },
 {
 "id": "club:clare:2026-11-21:fossa-v-an-bratach-inis",
@@ -2327,8 +1586,13 @@
 },
 "venueId": "3c397a67-9d3c-4e40-9420-d5258b32b555",
 "venue": "Markievicz Park, Sligo",
-"result": false,
-"score": null,
+"result": true,
+"score": {
+"hg": 1,
+"hp": 11,
+"ag": 1,
+"ap": 12
+},
 "tickets": null,
 "tv": null,
 "url": "https://connachtgaa.ie/fixtures-results/football/club/intermediate/connacht-gaa-club-intermediate-football-championship/f6329ac6-a735-4869-bdaa-876d9023fbc7/",
@@ -2337,6 +1601,45 @@
 "county": null,
 "site": "connacht",
 "referee": null
+},
+{
+"id": "club:kerry:2026-11-28:st-senan-s-b-v-ballydonoghue-b",
+"date": "2026-11-28T14:00:00+00:00",
+"time": "14:00",
+"tbc": false,
+"status": "active",
+"sport": "Football",
+"competition": "Kerry South of Ireland Waste Disposal North Kerry Intermediate Football Cup",
+"competitionId": null,
+"rank": null,
+"title": "South of Ireland Waste Disposal North Kerry Intermediate Football Cup - Final",
+"group": null,
+"round": "Final",
+"home": {
+"id": null,
+"name": "St. Senan's B"
+},
+"away": {
+"id": null,
+"name": "Ballydonoghue B"
+},
+"venueId": "4eac7345-e69e-481d-9596-4088e526acc1",
+"venue": "Mountcoal (St Senans)",
+"result": true,
+"score": {
+"hg": 2,
+"hp": 21,
+"ag": 2,
+"ap": 15
+},
+"tickets": null,
+"tv": null,
+"url": "https://kerrygaa.ie/fixtures-results/football/club/intermediate/south-of-ireland-waste-disposal-north-kerry-intermediate-football-cup/65669eb4-b8af-44ea-8516-7d3110af51bb/",
+"club": "county",
+"grade": "intermediate",
+"county": "Kerry",
+"site": "kerry",
+"referee": "Joe Murphy"
 },
 {
 "id": "club:down:2026-11-28:st-patrick-s-gac-portaferry-v-clg-roibeard-eimeid-sleacht-neill",
@@ -2361,8 +1664,13 @@
 },
 "venueId": "5f1167b6-0656-4f1c-894f-8c03e9d90378",
 "venue": "BOX-IT Athletic Grounds, Armagh",
-"result": false,
-"score": null,
+"result": true,
+"score": {
+"hg": 1,
+"hp": 24,
+"ag": 2,
+"ap": 22
+},
 "tickets": null,
 "tv": null,
 "url": "https://downgaa.net/fixtures-results/hurling/club/senior/2026-ulster-gaa-hurling-senior-club-championship/86d34c43-4298-4c8b-9679-322406c02338/",
@@ -2395,8 +1703,13 @@
 },
 "venueId": "a5650f69-1117-4df1-a64f-5e649e392a46",
 "venue": "Hastings Insurance MacHale Park, Castlebar",
-"result": false,
-"score": null,
+"result": true,
+"score": {
+"hg": 0,
+"hp": 13,
+"ag": 1,
+"ap": 17
+},
 "tickets": null,
 "tv": null,
 "url": "https://connachtgaa.ie/fixtures-results/football/club/senior/connacht-gaa-club-senior-football-championship/d1f86322-38e7-4f06-a129-a9673573c334/",
@@ -2429,8 +1742,13 @@
 },
 "venueId": "ee3fcdb3-7292-4b30-81d5-6d9f89977c70",
 "venue": "Munster Technological University Arena",
-"result": false,
-"score": null,
+"result": true,
+"score": {
+"hg": 4,
+"hp": 10,
+"ag": 3,
+"ap": 18
+},
 "tickets": null,
 "tv": null,
 "url": "https://monaghangaa.ie/fixtures-results/ladies_football/club/senior/all-ireland-senior-club-championship/44cf1a16-06a6-49cd-a0a5-94e3510180a8/",
@@ -2463,8 +1781,13 @@
 },
 "venueId": "60c72f2f-4eb1-4a6c-9522-51383dfb33f9",
 "venue": "Mallow GAA Sports Complex",
-"result": false,
-"score": null,
+"result": true,
+"score": {
+"hg": 0,
+"hp": 18,
+"ag": 1,
+"ap": 14
+},
 "tickets": null,
 "tv": null,
 "url": "https://tipperary.gaa.ie/fixtures-results/hurling/club/intermediate/munster-ihc-club-championship/2fb70ab7-dd6f-40a7-bd6f-052a740d4302/",
@@ -2473,6 +1796,84 @@
 "county": "Tipperary",
 "site": "tipperary",
 "referee": "Shane Scanlon"
+},
+{
+"id": "club:tipperary:2026-11-29:liam-mellows-v-boherlahan-dualla",
+"date": "2026-11-29T13:00:00+00:00",
+"time": "13:00",
+"tbc": false,
+"status": "active",
+"sport": "Camogie",
+"competition": "Tipperary Intermediate Club Camogie Championship",
+"competitionId": null,
+"rank": null,
+"title": "AIB Intermediate Club Championship - Semi-final",
+"group": null,
+"round": "Semi-final",
+"home": {
+"id": null,
+"name": "Liam Mellows"
+},
+"away": {
+"id": null,
+"name": "Boherlahan-Dualla"
+},
+"venueId": "83ae4436-761c-4618-9d2c-57591f410646",
+"venue": "Cratloe GAA",
+"result": true,
+"score": {
+"hg": 1,
+"hp": 10,
+"ag": 3,
+"ap": 16
+},
+"tickets": null,
+"tv": null,
+"url": "https://tipperary.gaa.ie/fixtures-results/camogie/club/intermediate/aib-intermediate-club-championship/c8139228-fadf-4fa7-ba3d-84ce50cbf9ce/",
+"club": "county",
+"grade": "intermediate",
+"county": "Tipperary",
+"site": "tipperary",
+"referee": "Brian Kearney"
+},
+{
+"id": "club:tyrone:2026-11-29:clonkill-camogie-club-v-eglish",
+"date": "2026-11-29T13:00:00+00:00",
+"time": "13:00",
+"tbc": false,
+"status": "active",
+"sport": "Camogie",
+"competition": "Tyrone Intermediate Club Camogie Championship",
+"competitionId": null,
+"rank": null,
+"title": "AIB Intermediate Club Championship - Semi-final",
+"group": null,
+"round": "Semi-final",
+"home": {
+"id": null,
+"name": "Clonkill Camogie Club"
+},
+"away": {
+"id": null,
+"name": "Eglish"
+},
+"venueId": "acc06fbc-c693-445b-8fbf-727cbb1fe3d5",
+"venue": "Donaghmore Ashbourne GAA",
+"result": true,
+"score": {
+"hg": 3,
+"hp": 11,
+"ag": 1,
+"ap": 3
+},
+"tickets": null,
+"tv": null,
+"url": "https://tyronegaa.ie/fixtures-results/camogie/club/intermediate/aib-intermediate-club-championship/c8139228-fadf-4fa7-ba3d-84ce50cbf9ce/",
+"club": "county",
+"grade": "intermediate",
+"county": "Tyrone",
+"site": "tyrone",
+"referee": null
 },
 {
 "id": "club:donegal:2026-11-29:ceide-lamh-dhearg-v-naomh-adhamhnain-st-eunan-s",
@@ -2497,8 +1898,13 @@
 },
 "venueId": "92c87598-59f1-437c-8b7a-fee53dad16dc",
 "venue": "Killyclogher",
-"result": false,
-"score": null,
+"result": true,
+"score": {
+"hg": 1,
+"hp": 10,
+"ag": 1,
+"ap": 9
+},
 "tickets": null,
 "tv": null,
 "url": "https://donegalgaa.ie/fixtures-results/hurling/club/intermediate/2026-ulster-gaa-hurling-intermediate-club-championship/a5881399-51de-40b4-a4d5-0efda5a20933/",
@@ -2506,41 +1912,7 @@
 "grade": "intermediate",
 "county": "Donegal",
 "site": "donegal",
-"referee": "James Clarke"
-},
-{
-"id": "club:kerry:2026-11-29:ballydonoghue-b-v-st-senan-s-b-or-beale-b",
-"date": "2026-11-29T14:00:00+00:00",
-"time": "14:00",
-"tbc": false,
-"status": "active",
-"sport": "Football",
-"competition": "Kerry South of Ireland Waste Disposal North Kerry Intermediate Football Cup",
-"competitionId": null,
-"rank": null,
-"title": "South of Ireland Waste Disposal North Kerry Intermediate Football Cup - Final",
-"group": null,
-"round": "Final",
-"home": {
-"id": null,
-"name": "Ballydonoghue B"
-},
-"away": {
-"id": null,
-"name": "St. Senan's B or Beale B"
-},
-"venueId": null,
-"venue": null,
-"result": false,
-"score": null,
-"tickets": null,
-"tv": null,
-"url": "https://kerrygaa.ie/fixtures-results/football/club/intermediate/south-of-ireland-waste-disposal-north-kerry-intermediate-football-cup/65669eb4-b8af-44ea-8516-7d3110af51bb/",
-"club": "county",
-"grade": "intermediate",
-"county": "Kerry",
-"site": "kerry",
-"referee": "TBC"
+"referee": "Peter Owens"
 },
 {
 "id": "club:tipperary:2026-11-29:thurles-sarsfields-v-ballygunner",
@@ -2565,8 +1937,13 @@
 },
 "venueId": "81d41026-8e61-4377-89ea-a31fd0c41383",
 "venue": "SuperValu Páirc Uí Chaoimh, Cork",
-"result": false,
-"score": null,
+"result": true,
+"score": {
+"hg": 0,
+"hp": 15,
+"ag": 1,
+"ap": 19
+},
 "tickets": null,
 "tv": null,
 "url": "https://tipperary.gaa.ie/fixtures-results/hurling/club/senior/munster-sh-club-championship/fa407ae7-6425-422e-b55d-3f50012fcf8d/",
@@ -2577,37 +1954,37 @@
 "referee": "Johnny Murphy"
 },
 {
-"id": "club:donegal:2026-12-05:naomh-padraig-uisce-chaoin-v-naomh-peadar",
-"date": "2026-12-05T00:00:00+00:00",
-"time": null,
-"tbc": true,
+"id": "club:cavan:2026-12-04:lavey-v-lacken-gaa",
+"date": "2026-12-04T20:00:00+00:00",
+"time": "20:00",
+"tbc": false,
 "status": "active",
 "sport": "Football",
-"competition": "Ulster Intermediate Club Football Championship",
+"competition": "Cavan Division 3 Ruddens Services Station Football Championship",
 "competitionId": null,
 "rank": null,
-"title": "2026 Ulster GAA Football Intermediate Club Championship - Final",
+"title": "Breffni Cup Division 3 Ruddens Services Station - Final",
 "group": null,
 "round": "Final",
 "home": {
 "id": null,
-"name": "Naomh Pádraig Uisce Chaoin"
+"name": "Lavey"
 },
 "away": {
 "id": null,
-"name": "Naomh Peadar"
+"name": "Lacken GAA"
 },
-"venueId": null,
-"venue": null,
+"venueId": "6d9bee04-6893-48c2-a03d-2681693b24d6",
+"venue": "3G Pitch",
 "result": false,
 "score": null,
 "tickets": null,
 "tv": null,
-"url": "https://donegalgaa.ie/fixtures-results/football/club/intermediate/2026-ulster-gaa-football-intermediate-club-championship/1e715bd1-7cac-41fe-8ba3-b5945b46705c/",
-"club": "provincial",
-"grade": "intermediate",
-"county": "Donegal",
-"site": "donegal",
+"url": "https://cavangaa.ie/fixtures-results/football/club/senior/breffni-cup-2026/947a358a-19a7-4d92-a339-01af92a793fa/",
+"club": "county",
+"grade": "senior",
+"county": "Cavan",
+"site": "cavan",
 "referee": "TBC"
 },
 {
@@ -2645,6 +2022,108 @@
 "referee": null
 },
 {
+"id": "club:donegal:2026-12-05:naomh-padraig-uisce-chaoin-v-naomh-peadar",
+"date": "2026-12-05T17:00:00+00:00",
+"time": "17:00",
+"tbc": false,
+"status": "active",
+"sport": "Football",
+"competition": "Ulster Intermediate Club Football Championship",
+"competitionId": null,
+"rank": null,
+"title": "2026 Ulster GAA Football Intermediate Club Championship - Final",
+"group": null,
+"round": "Final",
+"home": {
+"id": null,
+"name": "Naomh Pádraig Uisce Chaoin"
+},
+"away": {
+"id": null,
+"name": "Naomh Peadar"
+},
+"venueId": "8ccafc9e-352f-4efc-8861-881246eadab9",
+"venue": "O'Neills Healy Park, Omagh",
+"result": false,
+"score": null,
+"tickets": null,
+"tv": null,
+"url": "https://donegalgaa.ie/fixtures-results/football/club/intermediate/2026-ulster-gaa-football-intermediate-club-championship/1e715bd1-7cac-41fe-8ba3-b5945b46705c/",
+"club": "provincial",
+"grade": "intermediate",
+"county": "Donegal",
+"site": "donegal",
+"referee": "Mark Loughran"
+},
+{
+"id": "club:kerry:2026-12-06:iveleary-v-fossa",
+"date": "2026-12-06T13:00:00+00:00",
+"time": "13:00",
+"tbc": false,
+"status": "active",
+"sport": "Football",
+"competition": "Kerry Football Cup",
+"competitionId": null,
+"rank": null,
+"title": "Munster IF Club Championships - Cup Division 1 - FINAL",
+"group": "Division 1",
+"round": "Final",
+"home": {
+"id": null,
+"name": "Iveleary"
+},
+"away": {
+"id": null,
+"name": "Fossa"
+},
+"venueId": "60c72f2f-4eb1-4a6c-9522-51383dfb33f9",
+"venue": "Mallow GAA Sports Complex",
+"result": false,
+"score": null,
+"tickets": null,
+"tv": null,
+"url": "https://kerrygaa.ie/fixtures-results/football/club/intermediate/munster-if-club-championships/156fe129-e09d-46dc-8d75-a4a7d66c137c/",
+"club": "county",
+"grade": "intermediate",
+"county": "Kerry",
+"site": "kerry",
+"referee": "Eoin Morrissey"
+},
+{
+"id": "club:ulster:2026-12-06:sean-mcdermotts-v-drumhowan",
+"date": "2026-12-06T13:00:00+00:00",
+"time": "13:00",
+"tbc": false,
+"status": "active",
+"sport": "Football",
+"competition": "Ulster Junior Club Football Championship",
+"competitionId": null,
+"rank": null,
+"title": "2026 Ulster GAA Football Junior Club Championship - Twinning Football Final",
+"group": null,
+"round": "Twinning Football Final",
+"home": {
+"id": null,
+"name": "Sean McDermotts"
+},
+"away": {
+"id": null,
+"name": "Drumhowan"
+},
+"venueId": null,
+"venue": null,
+"result": false,
+"score": null,
+"tickets": null,
+"tv": null,
+"url": "https://ulster.gaa.ie/fixtures-results/football/club/junior/2026-ulster-gaa-football-junior-club-championship/bb70af5d-5fe0-4d99-91c1-eb3377783caa/",
+"club": "provincial",
+"grade": "junior",
+"county": null,
+"site": "ulster",
+"referee": "Kevin Faloon"
+},
+{
 "id": "club:monaghan:2026-12-06:crossmaglen-rangers-v-scotstown",
 "date": "2026-12-06T15:30:00+00:00",
 "time": "15:30",
@@ -2665,8 +2144,8 @@
 "id": null,
 "name": "Scotstown"
 },
-"venueId": null,
-"venue": null,
+"venueId": "edb4d5a9-2ef6-4bec-92cd-2d4dfde3895c",
+"venue": "Kingspan Breffni, Cavan",
 "result": false,
 "score": null,
 "tickets": null,
@@ -2676,6 +2155,74 @@
 "grade": "senior",
 "county": "Monaghan",
 "site": "monaghan",
+"referee": "Paul Faloon"
+},
+{
+"id": "club:monaghan:2026-12-12:donaghmoyne-v-kilmacud-crokes",
+"date": "2026-12-12T17:15:00+00:00",
+"time": "17:15",
+"tbc": false,
+"status": "active",
+"sport": "Ladies' Football",
+"competition": "Monaghan Senior Club Ladies' Football Championship",
+"competitionId": null,
+"rank": null,
+"title": "All-Ireland Senior Club Championship - Final",
+"group": null,
+"round": "Final",
+"home": {
+"id": null,
+"name": "Donaghmoyne"
+},
+"away": {
+"id": null,
+"name": "Kilmacud Crokes"
+},
+"venueId": "7f4b346c-7c3c-4e1e-9de1-2ce262fb69fc",
+"venue": "Páirc an Chrócaigh",
+"result": false,
+"score": null,
+"tickets": null,
+"tv": null,
+"url": "https://monaghangaa.ie/fixtures-results/ladies_football/club/senior/all-ireland-senior-club-championship/44cf1a16-06a6-49cd-a0a5-94e3510180a8/",
+"club": "county",
+"grade": "senior",
+"county": "Monaghan",
+"site": "monaghan",
+"referee": "TBC"
+},
+{
+"id": "club:tipperary:2026-12-13:boherlahan-dualla-v-clonkill-camogie-club",
+"date": "2026-12-13T14:15:00+00:00",
+"time": "14:15",
+"tbc": false,
+"status": "active",
+"sport": "Camogie",
+"competition": "Tipperary Intermediate Club Camogie Championship",
+"competitionId": null,
+"rank": null,
+"title": "AIB Intermediate Club Championship - Final",
+"group": null,
+"round": "Final",
+"home": {
+"id": null,
+"name": "Boherlahan-Dualla"
+},
+"away": {
+"id": null,
+"name": "Clonkill Camogie Club"
+},
+"venueId": "5c72d530-e7a7-4106-a9bf-64c67109a0ad",
+"venue": "Croke Park",
+"result": false,
+"score": null,
+"tickets": null,
+"tv": null,
+"url": "https://tipperary.gaa.ie/fixtures-results/camogie/club/intermediate/aib-intermediate-club-championship/c8139228-fadf-4fa7-ba3d-84ce50cbf9ce/",
+"club": "county",
+"grade": "intermediate",
+"county": "Tipperary",
+"site": "tipperary",
 "referee": "TBC"
 }
 ]

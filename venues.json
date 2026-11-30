@@ -1494,6 +1494,12 @@
   "matched": "Cratloe, Shannon Municipal District, County Clare, Munster, V95 TH64, Éire / Ireland",
   "hint": "Clare"
  },
+ "83ae4436-761c-4618-9d2c-57591f410646": {
+  "name": "Cratloe GAA",
+  "lat": null,
+  "lon": null,
+  "hint": "Tipperary"
+ },
  "lgfa-crettyard-gaa": {
   "name": "Crettyard GAA",
   "lat": 52.84093,
@@ -5100,6 +5106,14 @@
   "hint": "Armagh",
   "query": "St Oliver Plunkett Park, Crossmaglen, UK",
   "matched": "Saint Oliver Plunkett Park GAA, Lismore, Crossmaglen ED, Crossmaglen, Newry, Mourne and Down District Council, Northern "
+ },
+ "lgfa-st-patrick-s-gfc-greencastle": {
+  "name": "St. Patrick's GFC, Greencastle",
+  "lat": 54.69272,
+  "lon": -7.06797,
+  "query": "St. Patrick's Greencastle, Ireland",
+  "matched": "St Patrick's, Greencastle Road, Greencastle, Fermanagh and Omagh District, Northern Ireland / Tuaisceart Éireann, BT79 7",
+  "hint": null
  },
  "lgfa-st-patrick-s-gfc-stamullen": {
   "name": "St. Patrick's GFC, Stamullen",
