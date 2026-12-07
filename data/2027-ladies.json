@@ -1,7 +1,7 @@
 {
 "season": 2027,
 "source": "https://ladiesgaelic.ie/fixtures-results/results/",
-"fetched": "2026-11-30T16:52:12Z",
+"fetched": "2026-12-07T16:56:55Z",
 "fixtures": [
 {
 "id": "lgfa:2027-01-17T00:00:00+00:00|National Football League Division 4|Round 1|None|None",
@@ -919,8 +919,8 @@
 "id": null,
 "name": null
 },
-"venueId": "86c49f73-0cfd-4d2e-8a31-0f3ba9c58707",
-"venue": "TBC",
+"venueId": "b9bd99d3-f4e4-4f47-8cba-bbe587eb37e5",
+"venue": "Páirc Uí Rinn",
 "result": false,
 "score": null,
 "tickets": null,
@@ -1843,8 +1843,8 @@
 "id": null,
 "name": null
 },
-"venueId": "86c49f73-0cfd-4d2e-8a31-0f3ba9c58707",
-"venue": "TBC",
+"venueId": "b9bd99d3-f4e4-4f47-8cba-bbe587eb37e5",
+"venue": "Páirc Uí Rinn",
 "result": false,
 "score": null,
 "tickets": null,
@@ -2711,8 +2711,8 @@
 "id": null,
 "name": null
 },
-"venueId": "86c49f73-0cfd-4d2e-8a31-0f3ba9c58707",
-"venue": "TBC",
+"venueId": "lgfa-cloughduv-gaa",
+"venue": "Cloughduv GAA",
 "result": false,
 "score": null,
 "tickets": null,

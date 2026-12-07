@@ -1,7 +1,7 @@
 {
 "season": 2026,
 "source": "https://www.gaa.ie/fixtures-results",
-"fetched": "2026-11-30T16:51:40Z",
+"fetched": "2026-12-07T16:56:23Z",
 "fixtures": [
 {
 "id": "74bd5a76-e4ef-4223-8fa6-c6688cbe660a",
@@ -9759,7 +9759,7 @@
 "name": "Kilkenny"
 },
 "venueId": "f721c625-53a3-4231-ad7b-7059d8da7db3",
-"venue": "Pearse Stadium, Salthill",
+"venue": "ECC Pearse Stadium, Salthill",
 "result": true,
 "score": {
 "hg": 3,
@@ -11112,7 +11112,7 @@
 "name": "Offaly"
 },
 "venueId": "f721c625-53a3-4231-ad7b-7059d8da7db3",
-"venue": "Pearse Stadium, Salthill",
+"venue": "ECC Pearse Stadium, Salthill",
 "result": true,
 "score": {
 "hg": 2,
@@ -12993,7 +12993,7 @@
 "name": "Dublin"
 },
 "venueId": "f721c625-53a3-4231-ad7b-7059d8da7db3",
-"venue": "Pearse Stadium, Salthill",
+"venue": "ECC Pearse Stadium, Salthill",
 "result": true,
 "score": {
 "hg": 0,
@@ -13851,7 +13851,7 @@
 "name": "Kildare"
 },
 "venueId": "f721c625-53a3-4231-ad7b-7059d8da7db3",
-"venue": "Pearse Stadium, Salthill",
+"venue": "ECC Pearse Stadium, Salthill",
 "result": true,
 "score": {
 "hg": 3,
@@ -15732,7 +15732,7 @@
 "name": "Westmeath"
 },
 "venueId": "f721c625-53a3-4231-ad7b-7059d8da7db3",
-"venue": "Pearse Stadium, Salthill",
+"venue": "ECC Pearse Stadium, Salthill",
 "result": true,
 "score": {
 "hg": 3,
@@ -16756,8 +16756,13 @@
 },
 "venueId": "e9ecc463-bc8a-4c62-b646-3b12e38e92ae",
 "venue": "Páirc na hÉireann, Birmingham",
-"result": false,
-"score": null,
+"result": true,
+"score": {
+"hg": 3,
+"hp": 11,
+"ag": 2,
+"ap": 16
+},
 "tickets": null,
 "tv": null,
 "url": "/football/aib-gaa-football-all-ireland-junior-club-championship/sean-mcdermott-s-drumhowan/f5ea1b93-a3da-4776-af0c-7f395a5e0d0f"
@@ -16779,8 +16784,8 @@
 "name": "Leinster"
 },
 "away": {
-"id": "37d097ca-f129-9d9a-a79c-2c2b843d2139",
-"name": "Ulster"
+"id": "0a87257e-5308-197d-f432-30edf4ad2190",
+"name": "Céide Lámh Dhearg"
 },
 "venueId": "86c49f73-0cfd-4d2e-8a31-0f3ba9c58707",
 "venue": "TBC",
@@ -16788,63 +16793,7 @@
 "score": null,
 "tickets": null,
 "tv": null,
-"url": "/hurling/aib-gaa-hurling-all-ireland-intermediate-club-championship/leinster-ulster/27e7f8fa-0839-4eec-96de-0c05b5d08eaf"
-},
-{
-"id": "5fd835d4-bb16-46e0-8526-f94b669f20ae",
-"date": "2026-12-19T00:00:00+00:00",
-"time": "00:00:00",
-"tbc": true,
-"status": "active",
-"sport": "Hurling",
-"competition": "AIB GAA Hurling All-Ireland Intermediate Club Championship",
-"competitionId": "55e4831f-8cc4-4c22-bf90-b0b352d849ca",
-"rank": 999,
-"group": "IntermediateClubH",
-"round": "Semi-FInal",
-"home": {
-"id": "2a34abd6-ebbd-7fcf-5a44-21229c942142",
-"name": "Connacht"
-},
-"away": {
-"id": "23c97e9c-b935-76e4-5d2f-eaf00d0e2140",
-"name": "Munster"
-},
-"venueId": "86c49f73-0cfd-4d2e-8a31-0f3ba9c58707",
-"venue": "TBC",
-"result": false,
-"score": null,
-"tickets": null,
-"tv": null,
-"url": "/hurling/aib-gaa-hurling-all-ireland-intermediate-club-championship/connacht-munster/5fd835d4-bb16-46e0-8526-f94b669f20ae"
-},
-{
-"id": "f06335c8-e86e-487b-a139-332e4820a565",
-"date": "2026-12-19T00:00:00+00:00",
-"time": "00:00:00",
-"tbc": true,
-"status": "active",
-"sport": "Hurling",
-"competition": "AIB GAA Hurling All-Ireland Junior Club Championship",
-"competitionId": "d8daaedf-5ce5-4265-9985-9aa9d36c8c29",
-"rank": 999,
-"group": "JuniorClubH",
-"round": "Semi-Final",
-"home": {
-"id": "2a34abd6-ebbd-7fcf-5a44-21229c942142",
-"name": "Connacht"
-},
-"away": {
-"id": "23c97e9c-b935-76e4-5d2f-eaf00d0e2140",
-"name": "Munster"
-},
-"venueId": "86c49f73-0cfd-4d2e-8a31-0f3ba9c58707",
-"venue": "TBC",
-"result": false,
-"score": null,
-"tickets": null,
-"tv": null,
-"url": "/hurling/aib-gaa-hurling-all-ireland-junior-club-championship/connacht-munster/f06335c8-e86e-487b-a139-332e4820a565"
+"url": "/hurling/aib-gaa-hurling-all-ireland-intermediate-club-championship/leinster-ceide-lamh-dhearg/27e7f8fa-0839-4eec-96de-0c05b5d08eaf"
 },
 {
 "id": "f72f3dde-d101-4fdd-aea4-ddf337966c6b",
@@ -16891,8 +16840,8 @@
 "name": "Leinster"
 },
 "away": {
-"id": "37d097ca-f129-9d9a-a79c-2c2b843d2139",
-"name": "Ulster"
+"id": "378a063b-8fdb-1db9-41e3-4f4bde581955",
+"name": "CLG Roibeard Eiméid Sleacht Néill"
 },
 "venueId": "86c49f73-0cfd-4d2e-8a31-0f3ba9c58707",
 "venue": "TBC",
@@ -16900,13 +16849,69 @@
 "score": null,
 "tickets": null,
 "tv": null,
-"url": "/hurling/aib-gaa-hurling-all-ireland-senior-club-championship/leinster-ulster/160f7d1a-2b45-403a-9593-2f731f09ce30"
+"url": "/hurling/aib-gaa-hurling-all-ireland-senior-club-championship/leinster-clg-roibeard-eimeid-sleacht-neill/160f7d1a-2b45-403a-9593-2f731f09ce30"
+},
+{
+"id": "5fd835d4-bb16-46e0-8526-f94b669f20ae",
+"date": "2026-12-19T12:45:00+00:00",
+"time": "12:45:00",
+"tbc": false,
+"status": "active",
+"sport": "Hurling",
+"competition": "AIB GAA Hurling All-Ireland Intermediate Club Championship",
+"competitionId": "55e4831f-8cc4-4c22-bf90-b0b352d849ca",
+"rank": 999,
+"group": "IntermediateClubH",
+"round": "Semi-FInal",
+"home": {
+"id": "b2ab0019-09a8-a6f0-4b51-920306042093",
+"name": "Tuairín"
+},
+"away": {
+"id": "b432f34c-5a99-7c8e-7c80-6a895ecc1915",
+"name": "St Mary's"
+},
+"venueId": "23baabb1-ff0d-4bf4-8176-38fbe315561e",
+"venue": "Glenisk O'Connor Park, Tullamore",
+"result": false,
+"score": null,
+"tickets": null,
+"tv": "Spórt TG4",
+"url": "/hurling/aib-gaa-hurling-all-ireland-intermediate-club-championship/tuairin-st-mary-s/5fd835d4-bb16-46e0-8526-f94b669f20ae"
+},
+{
+"id": "f06335c8-e86e-487b-a139-332e4820a565",
+"date": "2026-12-19T14:00:00+00:00",
+"time": "14:00:00",
+"tbc": false,
+"status": "active",
+"sport": "Hurling",
+"competition": "AIB GAA Hurling All-Ireland Junior Club Championship",
+"competitionId": "d8daaedf-5ce5-4265-9985-9aa9d36c8c29",
+"rank": 999,
+"group": "JuniorClubH",
+"round": "Semi-Final",
+"home": {
+"id": "f6185f0e-f02d-caec-414a-3171cd012690",
+"name": "Cill Seannaigh"
+},
+"away": {
+"id": "325995af-77a0-e8b0-6d12-04a171012069",
+"name": "Sylane"
+},
+"venueId": "aaafd3e2-bc96-412f-a9d9-00da90bf67e3",
+"venue": "TUS Gaelic Grounds",
+"result": false,
+"score": null,
+"tickets": null,
+"tv": "Spórt TG4",
+"url": "/hurling/aib-gaa-hurling-all-ireland-junior-club-championship/cill-seannaigh-sylane/f06335c8-e86e-487b-a139-332e4820a565"
 },
 {
 "id": "e66944db-ceff-42c4-bc6e-4bf0f80ed95a",
-"date": "2026-12-19T00:00:00+00:00",
-"time": "00:00:00",
-"tbc": true,
+"date": "2026-12-20T15:30:00+00:00",
+"time": "15:30:00",
+"tbc": false,
 "status": "active",
 "sport": "Hurling",
 "competition": "AIB GAA Hurling All-Ireland Senior Club Championship",
@@ -16915,20 +16920,20 @@
 "group": "SeniorClubH",
 "round": "Semi-Final",
 "home": {
-"id": "2a34abd6-ebbd-7fcf-5a44-21229c942142",
-"name": "Connacht"
+"id": "1896a3bf-7305-16dd-643b-a67b4c441175",
+"name": "Ballygunner"
 },
 "away": {
-"id": "23c97e9c-b935-76e4-5d2f-eaf00d0e2140",
-"name": "Munster"
+"id": "4fa53be9-1b49-33d5-3674-8a60458b1733",
+"name": "Loughrea"
 },
-"venueId": "86c49f73-0cfd-4d2e-8a31-0f3ba9c58707",
-"venue": "TBC",
+"venueId": "e51084a9-f839-4bca-84bb-3522f56694aa",
+"venue": "FBD Semple Stadium, Thurles",
 "result": false,
 "score": null,
 "tickets": null,
-"tv": null,
-"url": "/hurling/aib-gaa-hurling-all-ireland-senior-club-championship/connacht-munster/e66944db-ceff-42c4-bc6e-4bf0f80ed95a"
+"tv": "TG4",
+"url": "/hurling/aib-gaa-hurling-all-ireland-senior-club-championship/ballygunner-loughrea/e66944db-ceff-42c4-bc6e-4bf0f80ed95a"
 }
 ]
 }
