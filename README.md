@@ -35,8 +35,10 @@ For the traveller who wants to know what is on near them next week.
   ladies' football shares football's, so the third colour keeps meaning "more than
   one game at this ground" instead of multiplying with every code added.
 - Seasons accumulate rather than replace. Each source writes one file per season it
-  saw, `data/seasons.json` indexes them, and the site opens on the newest and
-  downloads only that one. A finished season is never overwritten by the next.
+  saw, `data/seasons.json` indexes them, and the site opens on the newest season
+  gaa.ie has published (not simply the newest: ladiesgaelic.ie puts out next year's
+  league weeks earlier) and downloads only that one. A finished season is never
+  overwritten by the next.
 - The season's shape is visible: every competition is classified into a level
   (senior championship, national league, under-23, under-20, under-18, minor,
   under-16, under-14, third level, club, schools) and,

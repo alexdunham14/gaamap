@@ -13,12 +13,15 @@
 
   // ---- Seasons ----------------------------------------------------------------------
   // data/seasons.json indexes one file per source per season (see scripts/data.py). Only
-  // the season being looked at is downloaded; the newest is the one that opens, because
-  // that is the season anyone arriving here is asking about. An older season is fetched
-  // when it is picked, and kept once fetched.
+  // the season being looked at is downloaded. The one that opens is the newest season the
+  // GAA has published on gaa.ie, because that is the season anyone arriving here is asking
+  // about. Newest alone is not enough: ladiesgaelic.ie puts out next year's league in
+  // November, weeks before gaa.ie does, and a season of ladies' football on its own is not
+  // the national schedule. Any other season is fetched when it is picked, and kept.
   const index = await fetch("data/seasons.json", { cache: "no-cache" }).then(r => r.json());
   const venues = await fetch("venues.json", { cache: "no-cache" }).then(r => r.json());
   const SEASONS = index.seasons;                       // newest first
+  const DEFAULT = (SEASONS.find(s => s.sources.some(src => src.key === "gaa")) || SEASONS[0]).year;
   const loaded = new Map();
   async function seasonRows(year) {
     if (!loaded.has(year)) {
@@ -471,7 +474,7 @@
     for (const k of ["level", "comp", "team"]) $(k).value.trim() ? u.searchParams.set(k, $(k).value.trim()) : u.searchParams.delete(k);
     $("results").checked ? u.searchParams.set("results", "") : u.searchParams.delete("results");
     withClub ? u.searchParams.set("club", "") : u.searchParams.delete("club");
-    year === index.latest ? u.searchParams.delete("season") : u.searchParams.set("season", year);
+    year === DEFAULT ? u.searchParams.delete("season") : u.searchParams.set("season", year);
     u.searchParams.delete("sport");
     const sports = [...document.querySelectorAll("input[name=sport]:checked")].map(cb => cb.value);
     if (sports.length !== SPORTS.length) for (const s of sports) u.searchParams.append("sport", s);
@@ -517,5 +520,5 @@
   }
 
   const asked = Number(p.get("season"));
-  await useSeason(SEASONS.some(s => s.year === asked) ? asked : index.latest, true);
+  await useSeason(SEASONS.some(s => s.year === asked) ? asked : DEFAULT, true);
 })();
