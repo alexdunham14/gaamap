@@ -367,7 +367,11 @@ def main():
         for r in old:
             if r.get("site") not in ok_sites or (r["result"] and r["id"] not in new):
                 keep[r["id"]] = r
-        known = set(keep)
+        # Every id written last time, not only the ones kept above: a result that is still in
+        # the results feed was skipped above (the feed's copy replaces it), and if it is older
+        # than CUTOFF it has to be recognised here or it is lost. Built from `keep`, this lost
+        # every result from two weeks back that a site still listed, 600 rows down to 38.
+        known = {r["id"] for r in old}
         for r in by_year.get(year, []):
             if not r["result"] or r["date"][:10] >= CUTOFF or r["id"] in known:
                 keep[r["id"]] = r

@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T17:00:57Z",
+ "generated": "2026-12-12T13:41:11Z",
  "latest": 2027,
  "seasons": [
   {
@@ -73,8 +73,8 @@
       "Hurling",
       "Ladies' Football"
      ],
-     "count": 38,
-     "from": "2026-08-27",
+     "count": 1371,
+     "from": "2026-08-25",
      "to": "2026-12-15",
      "fetched": "2026-12-07T17:00:57Z",
      "source": "county board and provincial council websites, listed in scripts/club_sites.json"
