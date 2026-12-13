@@ -84,8 +84,10 @@ def main():
     for f in fixtures:
         vid, home = f["venueId"], (f["home"] or {}).get("name", "")
         # ladiesgaelic.ie leaves the venue out of some rows altogether. A fixture with no
-        # venue has nothing to geocode and must not become a "null" entry in venues.json.
-        if not vid:
+        # venue has nothing to geocode and must not become a "null" entry in venues.json. Nor
+        # must a placeholder: data.venue() keeps "TBC" out of new rows, and an older season's
+        # file may still have one.
+        if data.venue(vid, f["venue"]) == (None, None):
             continue
         hints.setdefault(vid, {"name": f["venue"], "counties": collections.Counter(), "abroad": set()})
         if home in COUNTIES:

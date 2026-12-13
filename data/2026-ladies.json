@@ -1,7 +1,7 @@
 {
 "season": 2026,
 "source": "https://ladiesgaelic.ie/fixtures-results/results/",
-"fetched": "2026-12-07T16:56:55Z",
+"fetched": "2026-12-13T22:54:25Z",
 "fixtures": [
 {
 "id": "lgfa:2026-01-18T14:00:00+00:00|National Football League Division 4|Round 1|Carlow|Sligo",
@@ -9706,10 +9706,10 @@
 "url": "https://ladiesgaelic.ie/fixtures-results/results/"
 },
 {
-"id": "lgfa:2026-12-12T00:00:00+00:00|All-Ireland Intermediate Club Championship|Final|None|None",
-"date": "2026-12-12T00:00:00+00:00",
-"time": null,
-"tbc": true,
+"id": "lgfa:2026-12-12T15:00:00+00:00|All-Ireland Intermediate Club Championship|Final|Boardsmill|Tuam Cortoon",
+"date": "2026-12-12T15:00:00+00:00",
+"time": "15:00",
+"tbc": false,
 "status": "active",
 "sport": "Ladies' Football",
 "competition": "All-Ireland Intermediate Club Championship",
@@ -9719,25 +9719,30 @@
 "round": "Final",
 "home": {
 "id": null,
-"name": null
+"name": "Boardsmill"
 },
 "away": {
 "id": null,
-"name": null
+"name": "Tuam Cortoon"
 },
 "venueId": "5c72d530-e7a7-4106-a9bf-64c67109a0ad",
 "venue": "Páirc an Chrócaigh",
-"result": false,
-"score": null,
+"result": true,
+"score": {
+"hg": 2,
+"hp": 8,
+"ag": 0,
+"ap": 5
+},
 "tickets": null,
 "tv": null,
-"url": "https://ladiesgaelic.ie/fixtures-results/upcoming-fixtures/"
+"url": "https://ladiesgaelic.ie/fixtures-results/results/"
 },
 {
-"id": "lgfa:2026-12-12T00:00:00+00:00|All-Ireland Senior Club Championship|Final|None|None",
-"date": "2026-12-12T00:00:00+00:00",
-"time": null,
-"tbc": true,
+"id": "lgfa:2026-12-12T17:15:00+00:00|All-Ireland Senior Club Championship|Final|Donaghmoyne|Kilmacud Crokes",
+"date": "2026-12-12T17:15:00+00:00",
+"time": "17:15",
+"tbc": false,
 "status": "active",
 "sport": "Ladies' Football",
 "competition": "All-Ireland Senior Club Championship",
@@ -9747,25 +9752,30 @@
 "round": "Final",
 "home": {
 "id": null,
-"name": null
+"name": "Donaghmoyne"
 },
 "away": {
 "id": null,
-"name": null
+"name": "Kilmacud Crokes"
 },
 "venueId": "5c72d530-e7a7-4106-a9bf-64c67109a0ad",
 "venue": "Páirc an Chrócaigh",
-"result": false,
-"score": null,
+"result": true,
+"score": {
+"hg": 0,
+"hp": 7,
+"ag": 1,
+"ap": 9
+},
 "tickets": null,
 "tv": null,
-"url": "https://ladiesgaelic.ie/fixtures-results/upcoming-fixtures/"
+"url": "https://ladiesgaelic.ie/fixtures-results/results/"
 },
 {
-"id": "lgfa:2026-12-13T00:00:00+00:00|All-Ireland Junior Club Championship|Final|None|None",
-"date": "2026-12-13T00:00:00+00:00",
-"time": null,
-"tbc": true,
+"id": "lgfa:2026-12-13T14:00:00+00:00|All-Ireland Junior Club Championship|Final|Ballymacelligott|Sperrin Óg",
+"date": "2026-12-13T14:00:00+00:00",
+"time": "14:00",
+"tbc": false,
 "status": "active",
 "sport": "Ladies' Football",
 "competition": "All-Ireland Junior Club Championship",
@@ -9775,19 +9785,24 @@
 "round": "Final",
 "home": {
 "id": null,
-"name": null
+"name": "Ballymacelligott"
 },
 "away": {
 "id": null,
-"name": null
+"name": "Sperrin Óg"
 },
 "venueId": "36e39056-a119-4f14-81ed-49bb9691b04c",
 "venue": "Parnell Park, Dublin",
-"result": false,
-"score": null,
+"result": true,
+"score": {
+"hg": 1,
+"hp": 15,
+"ag": 0,
+"ap": 7
+},
 "tickets": null,
 "tv": null,
-"url": "https://ladiesgaelic.ie/fixtures-results/upcoming-fixtures/"
+"url": "https://ladiesgaelic.ie/fixtures-results/results/"
 }
 ]
 }

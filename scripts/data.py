@@ -12,11 +12,11 @@ one *source* (gaa.ie, camogie.ie, ladiesgaelic.ie) and writes one file per seaso
 
 Two properties this shape buys, both of which the single root-level fixtures.json lacked:
 
-  * A finished season is never thrown away. gaa.ie's fixtures page only ever shows the
-    season it is in, so when the 2027 fixtures replace the 2026 ones on their site, the
-    2026 file here is simply not written again. It stays as the record of that season.
-  * The site downloads one season, not all of them. app.js reads seasons.json, loads the
-    newest season's files, and fetches an older season only if the reader asks for it.
+  * A finished season is never thrown away. The fetches take this year and whatever next
+    year has published, so once 2026 is over its file is simply not written again. It
+    stays as the record of that season.
+  * The site downloads one season, not all of them. app.js reads seasons.json, loads one
+    season's files, and fetches an older season only if the reader asks for it.
 
 Nothing is ever merged across seasons on disk and no script writes another script's file,
 so a source being down costs that source's newest season and nothing else.
@@ -24,7 +24,10 @@ so a source being down costs that source's newest season and nothing else.
 import datetime as dt
 import json
 import os
+import re
+from zoneinfo import ZoneInfo
 
+IRELAND = ZoneInfo("Europe/Dublin")
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DIR = os.path.join(ROOT, "data")
 INDEX = os.path.join(DIR, "seasons.json")
@@ -41,10 +44,31 @@ SOURCES = {
 }
 
 
+def irish_day(instant):
+    """The Irish calendar day of a stored UTC instant, as YYYY-MM-DD. Not the first ten
+    characters of it: gaa.ie writes a match with no throw-in time as Irish midnight, which in
+    summer time is 23:00Z the day before, so the 2027 league finals on Saturday 3 April are
+    stored as 2027-04-02T23:00Z."""
+    return dt.datetime.fromisoformat(instant).astimezone(IRELAND).date().isoformat()
+
+
 def season_of(row):
-    """The calendar year a fixture belongs to. Throw-ins are stored as UTC instants and no
-    GAA match is played within an hour of midnight, so the date's own year is the season."""
-    return int(row["date"][:4])
+    """The calendar year a fixture belongs to."""
+    return int(irish_day(row["date"])[:4])
+
+
+# What the sites write in the venue's place when there is none yet. gaa.ie gives "TBC" a
+# venue id of its own, like any ground, and the geocoder duly found a TBC: a firm in a
+# business park in Athlone, where every undecided match then had its dot.
+NO_VENUE_RE = re.compile(r"\s*(tb[acd]|to be (confirmed|arranged|advised|decided|determined)|n/?a|-*)\s*", re.I)
+NO_VENUE_ID = "00000000-0000-0000-0000-000000000000"
+
+
+def venue(vid, name):
+    """(venue id, name) as they should be stored: (None, None) for a placeholder."""
+    if not name or NO_VENUE_RE.fullmatch(name):
+        return None, None
+    return (None if vid == NO_VENUE_ID else vid or None), name.strip()
 
 
 def path(year, key):
@@ -120,8 +144,8 @@ def reindex():
         seasons.setdefault(year, []).append({
             "key": key, "file": rel(year, key), "site": SOURCES[key]["site"],
             "sports": sports, "count": len(d["fixtures"]),
-            "from": min(r["date"][:10] for r in d["fixtures"]) if d["fixtures"] else None,
-            "to": max(r["date"][:10] for r in d["fixtures"]) if d["fixtures"] else None,
+            "from": min((irish_day(r["date"]) for r in d["fixtures"]), default=None),
+            "to": max((irish_day(r.get("until") or r["date"]) for r in d["fixtures"]), default=None),
             "fetched": d.get("fetched"), "source": d.get("source"),
         })
     order = list(SOURCES)

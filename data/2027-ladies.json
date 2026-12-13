@@ -1,13 +1,13 @@
 {
 "season": 2027,
 "source": "https://ladiesgaelic.ie/fixtures-results/results/",
-"fetched": "2026-12-07T16:56:55Z",
+"fetched": "2026-12-13T22:54:25Z",
 "fixtures": [
 {
-"id": "lgfa:2027-01-17T00:00:00+00:00|National Football League Division 4|Round 1|None|None",
-"date": "2027-01-17T00:00:00+00:00",
-"time": null,
-"tbc": true,
+"id": "lgfa:2027-01-17T14:00:00+00:00|National Football League Division 4|Round 1|Laois|Derry",
+"date": "2027-01-17T14:00:00+00:00",
+"time": "14:00",
+"tbc": false,
 "status": "active",
 "sport": "Ladies' Football",
 "competition": "National Football League Division 4",
@@ -17,14 +17,14 @@
 "round": "Round 1",
 "home": {
 "id": null,
-"name": null
+"name": "Laois"
 },
 "away": {
 "id": null,
-"name": null
+"name": "Derry"
 },
-"venueId": "86c49f73-0cfd-4d2e-8a31-0f3ba9c58707",
-"venue": "TBC",
+"venueId": "lgfa-annanough-gaa",
+"venue": "Annanough GAA",
 "result": false,
 "score": null,
 "tickets": null,
@@ -32,10 +32,10 @@
 "url": "https://ladiesgaelic.ie/fixtures-results/upcoming-fixtures/"
 },
 {
-"id": "lgfa:2027-01-17T00:00:00+00:00|National Football League Division 4|Round 1|None|None#1",
-"date": "2027-01-17T00:00:00+00:00",
-"time": null,
-"tbc": true,
+"id": "lgfa:2027-01-17T14:00:00+00:00|National Football League Division 4|Round 1|Limerick|Offaly",
+"date": "2027-01-17T14:00:00+00:00",
+"time": "14:00",
+"tbc": false,
 "status": "active",
 "sport": "Ladies' Football",
 "competition": "National Football League Division 4",
@@ -45,14 +45,14 @@
 "round": "Round 1",
 "home": {
 "id": null,
-"name": null
+"name": "Limerick"
 },
 "away": {
 "id": null,
-"name": null
+"name": "Offaly"
 },
-"venueId": "86c49f73-0cfd-4d2e-8a31-0f3ba9c58707",
-"venue": "TBC",
+"venueId": null,
+"venue": null,
 "result": false,
 "score": null,
 "tickets": null,
@@ -60,10 +60,10 @@
 "url": "https://ladiesgaelic.ie/fixtures-results/upcoming-fixtures/"
 },
 {
-"id": "lgfa:2027-01-17T00:00:00+00:00|National Football League Division 4|Round 1|None|None#2",
-"date": "2027-01-17T00:00:00+00:00",
-"time": null,
-"tbc": true,
+"id": "lgfa:2027-01-17T14:00:00+00:00|National Football League Division 4|Round 1|Wicklow|Longford",
+"date": "2027-01-17T14:00:00+00:00",
+"time": "14:00",
+"tbc": false,
 "status": "active",
 "sport": "Ladies' Football",
 "competition": "National Football League Division 4",
@@ -73,14 +73,14 @@
 "round": "Round 1",
 "home": {
 "id": null,
-"name": null
+"name": "Wicklow"
 },
 "away": {
 "id": null,
-"name": null
+"name": "Longford"
 },
-"venueId": "86c49f73-0cfd-4d2e-8a31-0f3ba9c58707",
-"venue": "TBC",
+"venueId": null,
+"venue": null,
 "result": false,
 "score": null,
 "tickets": null,
@@ -88,10 +88,10 @@
 "url": "https://ladiesgaelic.ie/fixtures-results/upcoming-fixtures/"
 },
 {
-"id": "lgfa:2027-01-23T00:00:00+00:00|National Football League Division 1|Round 1|None|None",
-"date": "2027-01-23T00:00:00+00:00",
-"time": null,
-"tbc": true,
+"id": "lgfa:2027-01-23T12:00:00+00:00|National Football League Division 1|Round 1|Waterford|Cork",
+"date": "2027-01-23T12:00:00+00:00",
+"time": "12:00",
+"tbc": false,
 "status": "active",
 "sport": "Ladies' Football",
 "competition": "National Football League Division 1",
@@ -101,14 +101,14 @@
 "round": "Round 1",
 "home": {
 "id": null,
-"name": null
+"name": "Waterford"
 },
 "away": {
 "id": null,
-"name": null
+"name": "Cork"
 },
-"venueId": "86c49f73-0cfd-4d2e-8a31-0f3ba9c58707",
-"venue": "TBC",
+"venueId": null,
+"venue": null,
 "result": false,
 "score": null,
 "tickets": null,
@@ -116,10 +116,10 @@
 "url": "https://ladiesgaelic.ie/fixtures-results/upcoming-fixtures/"
 },
 {
-"id": "lgfa:2027-01-24T00:00:00+00:00|National Football League Division 1|Round 1|None|None",
-"date": "2027-01-24T00:00:00+00:00",
-"time": null,
-"tbc": true,
+"id": "lgfa:2027-01-24T14:00:00+00:00|National Football League Division 1|Round 1|Armagh|Donegal",
+"date": "2027-01-24T14:00:00+00:00",
+"time": "14:00",
+"tbc": false,
 "status": "active",
 "sport": "Ladies' Football",
 "competition": "National Football League Division 1",
@@ -129,14 +129,14 @@
 "round": "Round 1",
 "home": {
 "id": null,
-"name": null
+"name": "Armagh"
 },
 "away": {
 "id": null,
-"name": null
+"name": "Donegal"
 },
-"venueId": "86c49f73-0cfd-4d2e-8a31-0f3ba9c58707",
-"venue": "TBC",
+"venueId": null,
+"venue": null,
 "result": false,
 "score": null,
 "tickets": null,
@@ -144,10 +144,10 @@
 "url": "https://ladiesgaelic.ie/fixtures-results/upcoming-fixtures/"
 },
 {
-"id": "lgfa:2027-01-24T00:00:00+00:00|National Football League Division 1|Round 1|None|None#1",
-"date": "2027-01-24T00:00:00+00:00",
-"time": null,
-"tbc": true,
+"id": "lgfa:2027-01-24T14:00:00+00:00|National Football League Division 1|Round 1|Galway|Kerry",
+"date": "2027-01-24T14:00:00+00:00",
+"time": "14:00",
+"tbc": false,
 "status": "active",
 "sport": "Ladies' Football",
 "competition": "National Football League Division 1",
@@ -157,14 +157,14 @@
 "round": "Round 1",
 "home": {
 "id": null,
-"name": null
+"name": "Galway"
 },
 "away": {
 "id": null,
-"name": null
+"name": "Kerry"
 },
-"venueId": "86c49f73-0cfd-4d2e-8a31-0f3ba9c58707",
-"venue": "TBC",
+"venueId": null,
+"venue": null,
 "result": false,
 "score": null,
 "tickets": null,
@@ -172,10 +172,10 @@
 "url": "https://ladiesgaelic.ie/fixtures-results/upcoming-fixtures/"
 },
 {
-"id": "lgfa:2027-01-24T00:00:00+00:00|National Football League Division 1|Round 1|None|None#2",
-"date": "2027-01-24T00:00:00+00:00",
-"time": null,
-"tbc": true,
+"id": "lgfa:2027-01-24T14:00:00+00:00|National Football League Division 1|Round 1|Meath|Cavan",
+"date": "2027-01-24T14:00:00+00:00",
+"time": "14:00",
+"tbc": false,
 "status": "active",
 "sport": "Ladies' Football",
 "competition": "National Football League Division 1",
@@ -185,14 +185,14 @@
 "round": "Round 1",
 "home": {
 "id": null,
-"name": null
+"name": "Meath"
 },
 "away": {
 "id": null,
-"name": null
+"name": "Cavan"
 },
-"venueId": "86c49f73-0cfd-4d2e-8a31-0f3ba9c58707",
-"venue": "TBC",
+"venueId": null,
+"venue": null,
 "result": false,
 "score": null,
 "tickets": null,
@@ -200,10 +200,10 @@
 "url": "https://ladiesgaelic.ie/fixtures-results/upcoming-fixtures/"
 },
 {
-"id": "lgfa:2027-01-24T00:00:00+00:00|National Football League Division 2|Round 1|None|None",
-"date": "2027-01-24T00:00:00+00:00",
-"time": null,
-"tbc": true,
+"id": "lgfa:2027-01-24T14:00:00+00:00|National Football League Division 2|Round 1|Antrim|Tyrone",
+"date": "2027-01-24T14:00:00+00:00",
+"time": "14:00",
+"tbc": false,
 "status": "active",
 "sport": "Ladies' Football",
 "competition": "National Football League Division 2",
@@ -213,14 +213,14 @@
 "round": "Round 1",
 "home": {
 "id": null,
-"name": null
+"name": "Antrim"
 },
 "away": {
 "id": null,
-"name": null
+"name": "Tyrone"
 },
-"venueId": "86c49f73-0cfd-4d2e-8a31-0f3ba9c58707",
-"venue": "TBC",
+"venueId": null,
+"venue": null,
 "result": false,
 "score": null,
 "tickets": null,
@@ -228,10 +228,10 @@
 "url": "https://ladiesgaelic.ie/fixtures-results/upcoming-fixtures/"
 },
 {
-"id": "lgfa:2027-01-24T00:00:00+00:00|National Football League Division 2|Round 1|None|None#1",
-"date": "2027-01-24T00:00:00+00:00",
-"time": null,
-"tbc": true,
+"id": "lgfa:2027-01-24T14:00:00+00:00|National Football League Division 2|Round 1|Dublin|Louth",
+"date": "2027-01-24T14:00:00+00:00",
+"time": "14:00",
+"tbc": false,
 "status": "active",
 "sport": "Ladies' Football",
 "competition": "National Football League Division 2",
@@ -241,14 +241,14 @@
 "round": "Round 1",
 "home": {
 "id": null,
-"name": null
+"name": "Dublin"
 },
 "away": {
 "id": null,
-"name": null
+"name": "Louth"
 },
-"venueId": "86c49f73-0cfd-4d2e-8a31-0f3ba9c58707",
-"venue": "TBC",
+"venueId": null,
+"venue": null,
 "result": false,
 "score": null,
 "tickets": null,
@@ -256,10 +256,10 @@
 "url": "https://ladiesgaelic.ie/fixtures-results/upcoming-fixtures/"
 },
 {
-"id": "lgfa:2027-01-24T00:00:00+00:00|National Football League Division 2|Round 1|None|None#2",
-"date": "2027-01-24T00:00:00+00:00",
-"time": null,
-"tbc": true,
+"id": "lgfa:2027-01-24T14:00:00+00:00|National Football League Division 2|Round 1|Kildare|Mayo",
+"date": "2027-01-24T14:00:00+00:00",
+"time": "14:00",
+"tbc": false,
 "status": "active",
 "sport": "Ladies' Football",
 "competition": "National Football League Division 2",
@@ -269,14 +269,14 @@
 "round": "Round 1",
 "home": {
 "id": null,
-"name": null
+"name": "Kildare"
 },
 "away": {
 "id": null,
-"name": null
+"name": "Mayo"
 },
-"venueId": "86c49f73-0cfd-4d2e-8a31-0f3ba9c58707",
-"venue": "TBC",
+"venueId": null,
+"venue": null,
 "result": false,
 "score": null,
 "tickets": null,
@@ -284,10 +284,10 @@
 "url": "https://ladiesgaelic.ie/fixtures-results/upcoming-fixtures/"
 },
 {
-"id": "lgfa:2027-01-24T00:00:00+00:00|National Football League Division 2|Round 1|None|None#3",
-"date": "2027-01-24T00:00:00+00:00",
-"time": null,
-"tbc": true,
+"id": "lgfa:2027-01-24T14:00:00+00:00|National Football League Division 2|Round 1|Monaghan|Tipperary",
+"date": "2027-01-24T14:00:00+00:00",
+"time": "14:00",
+"tbc": false,
 "status": "active",
 "sport": "Ladies' Football",
 "competition": "National Football League Division 2",
@@ -297,14 +297,14 @@
 "round": "Round 1",
 "home": {
 "id": null,
-"name": null
+"name": "Monaghan"
 },
 "away": {
 "id": null,
-"name": null
+"name": "Tipperary"
 },
-"venueId": "86c49f73-0cfd-4d2e-8a31-0f3ba9c58707",
-"venue": "TBC",
+"venueId": null,
+"venue": null,
 "result": false,
 "score": null,
 "tickets": null,
@@ -312,10 +312,10 @@
 "url": "https://ladiesgaelic.ie/fixtures-results/upcoming-fixtures/"
 },
 {
-"id": "lgfa:2027-01-24T00:00:00+00:00|National Football League Division 3|Round 1|None|None",
-"date": "2027-01-24T00:00:00+00:00",
-"time": null,
-"tbc": true,
+"id": "lgfa:2027-01-24T14:00:00+00:00|National Football League Division 3|Round 1|Carlow|Clare",
+"date": "2027-01-24T14:00:00+00:00",
+"time": "14:00",
+"tbc": false,
 "status": "active",
 "sport": "Ladies' Football",
 "competition": "National Football League Division 3",
@@ -325,14 +325,14 @@
 "round": "Round 1",
 "home": {
 "id": null,
-"name": null
+"name": "Carlow"
 },
 "away": {
 "id": null,
-"name": null
+"name": "Clare"
 },
-"venueId": "86c49f73-0cfd-4d2e-8a31-0f3ba9c58707",
-"venue": "TBC",
+"venueId": null,
+"venue": null,
 "result": false,
 "score": null,
 "tickets": null,
@@ -340,10 +340,10 @@
 "url": "https://ladiesgaelic.ie/fixtures-results/upcoming-fixtures/"
 },
 {
-"id": "lgfa:2027-01-24T00:00:00+00:00|National Football League Division 3|Round 1|None|None#1",
-"date": "2027-01-24T00:00:00+00:00",
-"time": null,
-"tbc": true,
+"id": "lgfa:2027-01-24T14:00:00+00:00|National Football League Division 3|Round 1|Down|Wexford",
+"date": "2027-01-24T14:00:00+00:00",
+"time": "14:00",
+"tbc": false,
 "status": "active",
 "sport": "Ladies' Football",
 "competition": "National Football League Division 3",
@@ -353,14 +353,14 @@
 "round": "Round 1",
 "home": {
 "id": null,
-"name": null
+"name": "Down"
 },
 "away": {
 "id": null,
-"name": null
+"name": "Wexford"
 },
-"venueId": "86c49f73-0cfd-4d2e-8a31-0f3ba9c58707",
-"venue": "TBC",
+"venueId": null,
+"venue": null,
 "result": false,
 "score": null,
 "tickets": null,
@@ -368,10 +368,10 @@
 "url": "https://ladiesgaelic.ie/fixtures-results/upcoming-fixtures/"
 },
 {
-"id": "lgfa:2027-01-24T00:00:00+00:00|National Football League Division 3|Round 1|None|None#2",
-"date": "2027-01-24T00:00:00+00:00",
-"time": null,
-"tbc": true,
+"id": "lgfa:2027-01-24T14:00:00+00:00|National Football League Division 3|Round 1|Roscommon|Fermanagh",
+"date": "2027-01-24T14:00:00+00:00",
+"time": "14:00",
+"tbc": false,
 "status": "active",
 "sport": "Ladies' Football",
 "competition": "National Football League Division 3",
@@ -381,14 +381,14 @@
 "round": "Round 1",
 "home": {
 "id": null,
-"name": null
+"name": "Roscommon"
 },
 "away": {
 "id": null,
-"name": null
+"name": "Fermanagh"
 },
-"venueId": "86c49f73-0cfd-4d2e-8a31-0f3ba9c58707",
-"venue": "TBC",
+"venueId": null,
+"venue": null,
 "result": false,
 "score": null,
 "tickets": null,
@@ -396,10 +396,10 @@
 "url": "https://ladiesgaelic.ie/fixtures-results/upcoming-fixtures/"
 },
 {
-"id": "lgfa:2027-01-24T00:00:00+00:00|National Football League Division 3|Round 1|None|None#3",
-"date": "2027-01-24T00:00:00+00:00",
-"time": null,
-"tbc": true,
+"id": "lgfa:2027-01-24T14:00:00+00:00|National Football League Division 3|Round 1|Westmeath|Leitrim",
+"date": "2027-01-24T14:00:00+00:00",
+"time": "14:00",
+"tbc": false,
 "status": "active",
 "sport": "Ladies' Football",
 "competition": "National Football League Division 3",
@@ -409,14 +409,14 @@
 "round": "Round 1",
 "home": {
 "id": null,
-"name": null
+"name": "Westmeath"
 },
 "away": {
 "id": null,
-"name": null
+"name": "Leitrim"
 },
-"venueId": "86c49f73-0cfd-4d2e-8a31-0f3ba9c58707",
-"venue": "TBC",
+"venueId": null,
+"venue": null,
 "result": false,
 "score": null,
 "tickets": null,
@@ -424,10 +424,10 @@
 "url": "https://ladiesgaelic.ie/fixtures-results/upcoming-fixtures/"
 },
 {
-"id": "lgfa:2027-01-24T00:00:00+00:00|National Football League Division 4|Round 2|None|None",
-"date": "2027-01-24T00:00:00+00:00",
-"time": null,
-"tbc": true,
+"id": "lgfa:2027-01-24T14:00:00+00:00|National Football League Division 4|Round 2|Derry|Limerick",
+"date": "2027-01-24T14:00:00+00:00",
+"time": "14:00",
+"tbc": false,
 "status": "active",
 "sport": "Ladies' Football",
 "competition": "National Football League Division 4",
@@ -437,14 +437,14 @@
 "round": "Round 2",
 "home": {
 "id": null,
-"name": null
+"name": "Derry"
 },
 "away": {
 "id": null,
-"name": null
+"name": "Limerick"
 },
-"venueId": "86c49f73-0cfd-4d2e-8a31-0f3ba9c58707",
-"venue": "TBC",
+"venueId": null,
+"venue": null,
 "result": false,
 "score": null,
 "tickets": null,
@@ -452,10 +452,10 @@
 "url": "https://ladiesgaelic.ie/fixtures-results/upcoming-fixtures/"
 },
 {
-"id": "lgfa:2027-01-24T00:00:00+00:00|National Football League Division 4|Round 2|None|None#1",
-"date": "2027-01-24T00:00:00+00:00",
-"time": null,
-"tbc": true,
+"id": "lgfa:2027-01-24T14:00:00+00:00|National Football League Division 4|Round 2|Offaly|Laois",
+"date": "2027-01-24T14:00:00+00:00",
+"time": "14:00",
+"tbc": false,
 "status": "active",
 "sport": "Ladies' Football",
 "competition": "National Football League Division 4",
@@ -465,14 +465,14 @@
 "round": "Round 2",
 "home": {
 "id": null,
-"name": null
+"name": "Offaly"
 },
 "away": {
 "id": null,
-"name": null
+"name": "Laois"
 },
-"venueId": "86c49f73-0cfd-4d2e-8a31-0f3ba9c58707",
-"venue": "TBC",
+"venueId": null,
+"venue": null,
 "result": false,
 "score": null,
 "tickets": null,
@@ -480,10 +480,10 @@
 "url": "https://ladiesgaelic.ie/fixtures-results/upcoming-fixtures/"
 },
 {
-"id": "lgfa:2027-01-24T00:00:00+00:00|National Football League Division 4|Round 2|None|None#2",
-"date": "2027-01-24T00:00:00+00:00",
-"time": null,
-"tbc": true,
+"id": "lgfa:2027-01-24T14:00:00+00:00|National Football League Division 4|Round 2|Sligo|Wicklow",
+"date": "2027-01-24T14:00:00+00:00",
+"time": "14:00",
+"tbc": false,
 "status": "active",
 "sport": "Ladies' Football",
 "competition": "National Football League Division 4",
@@ -493,14 +493,14 @@
 "round": "Round 2",
 "home": {
 "id": null,
-"name": null
+"name": "Sligo"
 },
 "away": {
 "id": null,
-"name": null
+"name": "Wicklow"
 },
-"venueId": "86c49f73-0cfd-4d2e-8a31-0f3ba9c58707",
-"venue": "TBC",
+"venueId": null,
+"venue": null,
 "result": false,
 "score": null,
 "tickets": null,
@@ -508,10 +508,10 @@
 "url": "https://ladiesgaelic.ie/fixtures-results/upcoming-fixtures/"
 },
 {
-"id": "lgfa:2027-01-31T00:00:00+00:00|National Football League Division 1|Round 2|None|None",
-"date": "2027-01-31T00:00:00+00:00",
-"time": null,
-"tbc": true,
+"id": "lgfa:2027-01-31T14:00:00+00:00|National Football League Division 1|Round 2|Galway|Meath",
+"date": "2027-01-31T14:00:00+00:00",
+"time": "14:00",
+"tbc": false,
 "status": "active",
 "sport": "Ladies' Football",
 "competition": "National Football League Division 1",
@@ -521,14 +521,14 @@
 "round": "Round 2",
 "home": {
 "id": null,
-"name": null
+"name": "Galway"
 },
 "away": {
 "id": null,
-"name": null
+"name": "Meath"
 },
-"venueId": "86c49f73-0cfd-4d2e-8a31-0f3ba9c58707",
-"venue": "TBC",
+"venueId": null,
+"venue": null,
 "result": false,
 "score": null,
 "tickets": null,
@@ -536,10 +536,10 @@
 "url": "https://ladiesgaelic.ie/fixtures-results/upcoming-fixtures/"
 },
 {
-"id": "lgfa:2027-01-31T00:00:00+00:00|National Football League Division 1|Round 2|None|None#1",
-"date": "2027-01-31T00:00:00+00:00",
-"time": null,
-"tbc": true,
+"id": "lgfa:2027-01-31T14:00:00+00:00|National Football League Division 1|Round 2|Waterford|Armagh",
+"date": "2027-01-31T14:00:00+00:00",
+"time": "14:00",
+"tbc": false,
 "status": "active",
 "sport": "Ladies' Football",
 "competition": "National Football League Division 1",
@@ -549,14 +549,14 @@
 "round": "Round 2",
 "home": {
 "id": null,
-"name": null
+"name": "Waterford"
 },
 "away": {
 "id": null,
-"name": null
+"name": "Armagh"
 },
-"venueId": "86c49f73-0cfd-4d2e-8a31-0f3ba9c58707",
-"venue": "TBC",
+"venueId": null,
+"venue": null,
 "result": false,
 "score": null,
 "tickets": null,
@@ -564,10 +564,10 @@
 "url": "https://ladiesgaelic.ie/fixtures-results/upcoming-fixtures/"
 },
 {
-"id": "lgfa:2027-01-31T00:00:00+00:00|National Football League Division 2|Round 2|None|None",
-"date": "2027-01-31T00:00:00+00:00",
-"time": null,
-"tbc": true,
+"id": "lgfa:2027-01-31T14:00:00+00:00|National Football League Division 2|Round 2|Louth|Monaghan",
+"date": "2027-01-31T14:00:00+00:00",
+"time": "14:00",
+"tbc": false,
 "status": "active",
 "sport": "Ladies' Football",
 "competition": "National Football League Division 2",
@@ -577,14 +577,14 @@
 "round": "Round 2",
 "home": {
 "id": null,
-"name": null
+"name": "Louth"
 },
 "away": {
 "id": null,
-"name": null
+"name": "Monaghan"
 },
-"venueId": "86c49f73-0cfd-4d2e-8a31-0f3ba9c58707",
-"venue": "TBC",
+"venueId": null,
+"venue": null,
 "result": false,
 "score": null,
 "tickets": null,
@@ -592,10 +592,10 @@
 "url": "https://ladiesgaelic.ie/fixtures-results/upcoming-fixtures/"
 },
 {
-"id": "lgfa:2027-01-31T00:00:00+00:00|National Football League Division 2|Round 2|None|None#1",
-"date": "2027-01-31T00:00:00+00:00",
-"time": null,
-"tbc": true,
+"id": "lgfa:2027-01-31T14:00:00+00:00|National Football League Division 2|Round 2|Mayo|Dublin",
+"date": "2027-01-31T14:00:00+00:00",
+"time": "14:00",
+"tbc": false,
 "status": "active",
 "sport": "Ladies' Football",
 "competition": "National Football League Division 2",
@@ -605,14 +605,14 @@
 "round": "Round 2",
 "home": {
 "id": null,
-"name": null
+"name": "Mayo"
 },
 "away": {
 "id": null,
-"name": null
+"name": "Dublin"
 },
-"venueId": "86c49f73-0cfd-4d2e-8a31-0f3ba9c58707",
-"venue": "TBC",
+"venueId": null,
+"venue": null,
 "result": false,
 "score": null,
 "tickets": null,
@@ -620,10 +620,10 @@
 "url": "https://ladiesgaelic.ie/fixtures-results/upcoming-fixtures/"
 },
 {
-"id": "lgfa:2027-01-31T00:00:00+00:00|National Football League Division 2|Round 2|None|None#2",
-"date": "2027-01-31T00:00:00+00:00",
-"time": null,
-"tbc": true,
+"id": "lgfa:2027-01-31T14:00:00+00:00|National Football League Division 2|Round 2|Tipperary|Antrim",
+"date": "2027-01-31T14:00:00+00:00",
+"time": "14:00",
+"tbc": false,
 "status": "active",
 "sport": "Ladies' Football",
 "competition": "National Football League Division 2",
@@ -633,14 +633,14 @@
 "round": "Round 2",
 "home": {
 "id": null,
-"name": null
+"name": "Tipperary"
 },
 "away": {
 "id": null,
-"name": null
+"name": "Antrim"
 },
-"venueId": "86c49f73-0cfd-4d2e-8a31-0f3ba9c58707",
-"venue": "TBC",
+"venueId": null,
+"venue": null,
 "result": false,
 "score": null,
 "tickets": null,
@@ -648,10 +648,10 @@
 "url": "https://ladiesgaelic.ie/fixtures-results/upcoming-fixtures/"
 },
 {
-"id": "lgfa:2027-01-31T00:00:00+00:00|National Football League Division 2|Round 2|None|None#3",
-"date": "2027-01-31T00:00:00+00:00",
-"time": null,
-"tbc": true,
+"id": "lgfa:2027-01-31T14:00:00+00:00|National Football League Division 2|Round 2|Tyrone|Kildare",
+"date": "2027-01-31T14:00:00+00:00",
+"time": "14:00",
+"tbc": false,
 "status": "active",
 "sport": "Ladies' Football",
 "competition": "National Football League Division 2",
@@ -661,14 +661,14 @@
 "round": "Round 2",
 "home": {
 "id": null,
-"name": null
+"name": "Tyrone"
 },
 "away": {
 "id": null,
-"name": null
+"name": "Kildare"
 },
-"venueId": "86c49f73-0cfd-4d2e-8a31-0f3ba9c58707",
-"venue": "TBC",
+"venueId": null,
+"venue": null,
 "result": false,
 "score": null,
 "tickets": null,
@@ -676,10 +676,10 @@
 "url": "https://ladiesgaelic.ie/fixtures-results/upcoming-fixtures/"
 },
 {
-"id": "lgfa:2027-01-31T00:00:00+00:00|National Football League Division 3|Round 2|None|None",
-"date": "2027-01-31T00:00:00+00:00",
-"time": null,
-"tbc": true,
+"id": "lgfa:2027-01-31T14:00:00+00:00|National Football League Division 3|Round 2|Carlow|Down",
+"date": "2027-01-31T14:00:00+00:00",
+"time": "14:00",
+"tbc": false,
 "status": "active",
 "sport": "Ladies' Football",
 "competition": "National Football League Division 3",
@@ -689,14 +689,14 @@
 "round": "Round 2",
 "home": {
 "id": null,
-"name": null
+"name": "Carlow"
 },
 "away": {
 "id": null,
-"name": null
+"name": "Down"
 },
-"venueId": "86c49f73-0cfd-4d2e-8a31-0f3ba9c58707",
-"venue": "TBC",
+"venueId": null,
+"venue": null,
 "result": false,
 "score": null,
 "tickets": null,
@@ -704,10 +704,10 @@
 "url": "https://ladiesgaelic.ie/fixtures-results/upcoming-fixtures/"
 },
 {
-"id": "lgfa:2027-01-31T00:00:00+00:00|National Football League Division 3|Round 2|None|None#1",
-"date": "2027-01-31T00:00:00+00:00",
-"time": null,
-"tbc": true,
+"id": "lgfa:2027-01-31T14:00:00+00:00|National Football League Division 3|Round 2|Clare|Westmeath",
+"date": "2027-01-31T14:00:00+00:00",
+"time": "14:00",
+"tbc": false,
 "status": "active",
 "sport": "Ladies' Football",
 "competition": "National Football League Division 3",
@@ -717,14 +717,14 @@
 "round": "Round 2",
 "home": {
 "id": null,
-"name": null
+"name": "Clare"
 },
 "away": {
 "id": null,
-"name": null
+"name": "Westmeath"
 },
-"venueId": "86c49f73-0cfd-4d2e-8a31-0f3ba9c58707",
-"venue": "TBC",
+"venueId": null,
+"venue": null,
 "result": false,
 "score": null,
 "tickets": null,
@@ -732,10 +732,10 @@
 "url": "https://ladiesgaelic.ie/fixtures-results/upcoming-fixtures/"
 },
 {
-"id": "lgfa:2027-01-31T00:00:00+00:00|National Football League Division 3|Round 2|None|None#2",
-"date": "2027-01-31T00:00:00+00:00",
-"time": null,
-"tbc": true,
+"id": "lgfa:2027-01-31T14:00:00+00:00|National Football League Division 3|Round 2|Fermanagh|Leitrim",
+"date": "2027-01-31T14:00:00+00:00",
+"time": "14:00",
+"tbc": false,
 "status": "active",
 "sport": "Ladies' Football",
 "competition": "National Football League Division 3",
@@ -745,14 +745,14 @@
 "round": "Round 2",
 "home": {
 "id": null,
-"name": null
+"name": "Fermanagh"
 },
 "away": {
 "id": null,
-"name": null
+"name": "Leitrim"
 },
-"venueId": "86c49f73-0cfd-4d2e-8a31-0f3ba9c58707",
-"venue": "TBC",
+"venueId": null,
+"venue": null,
 "result": false,
 "score": null,
 "tickets": null,
@@ -760,10 +760,10 @@
 "url": "https://ladiesgaelic.ie/fixtures-results/upcoming-fixtures/"
 },
 {
-"id": "lgfa:2027-01-31T00:00:00+00:00|National Football League Division 3|Round 2|None|None#3",
-"date": "2027-01-31T00:00:00+00:00",
-"time": null,
-"tbc": true,
+"id": "lgfa:2027-01-31T14:00:00+00:00|National Football League Division 3|Round 2|Wexford|Roscommon",
+"date": "2027-01-31T14:00:00+00:00",
+"time": "14:00",
+"tbc": false,
 "status": "active",
 "sport": "Ladies' Football",
 "competition": "National Football League Division 3",
@@ -773,14 +773,14 @@
 "round": "Round 2",
 "home": {
 "id": null,
-"name": null
+"name": "Wexford"
 },
 "away": {
 "id": null,
-"name": null
+"name": "Roscommon"
 },
-"venueId": "86c49f73-0cfd-4d2e-8a31-0f3ba9c58707",
-"venue": "TBC",
+"venueId": null,
+"venue": null,
 "result": false,
 "score": null,
 "tickets": null,
@@ -788,10 +788,10 @@
 "url": "https://ladiesgaelic.ie/fixtures-results/upcoming-fixtures/"
 },
 {
-"id": "lgfa:2027-01-31T00:00:00+00:00|National Football League Division 4|Round 3|None|None",
-"date": "2027-01-31T00:00:00+00:00",
-"time": null,
-"tbc": true,
+"id": "lgfa:2027-01-31T14:00:00+00:00|National Football League Division 4|Round 3|Limerick|Sligo",
+"date": "2027-01-31T14:00:00+00:00",
+"time": "14:00",
+"tbc": false,
 "status": "active",
 "sport": "Ladies' Football",
 "competition": "National Football League Division 4",
@@ -801,14 +801,14 @@
 "round": "Round 3",
 "home": {
 "id": null,
-"name": null
+"name": "Limerick"
 },
 "away": {
 "id": null,
-"name": null
+"name": "Sligo"
 },
-"venueId": "86c49f73-0cfd-4d2e-8a31-0f3ba9c58707",
-"venue": "TBC",
+"venueId": null,
+"venue": null,
 "result": false,
 "score": null,
 "tickets": null,
@@ -816,10 +816,10 @@
 "url": "https://ladiesgaelic.ie/fixtures-results/upcoming-fixtures/"
 },
 {
-"id": "lgfa:2027-01-31T00:00:00+00:00|National Football League Division 4|Round 3|None|None#1",
-"date": "2027-01-31T00:00:00+00:00",
-"time": null,
-"tbc": true,
+"id": "lgfa:2027-01-31T14:00:00+00:00|National Football League Division 4|Round 3|Longford|Offaly",
+"date": "2027-01-31T14:00:00+00:00",
+"time": "14:00",
+"tbc": false,
 "status": "active",
 "sport": "Ladies' Football",
 "competition": "National Football League Division 4",
@@ -829,14 +829,14 @@
 "round": "Round 3",
 "home": {
 "id": null,
-"name": null
+"name": "Longford"
 },
 "away": {
 "id": null,
-"name": null
+"name": "Offaly"
 },
-"venueId": "86c49f73-0cfd-4d2e-8a31-0f3ba9c58707",
-"venue": "TBC",
+"venueId": null,
+"venue": null,
 "result": false,
 "score": null,
 "tickets": null,
@@ -844,10 +844,10 @@
 "url": "https://ladiesgaelic.ie/fixtures-results/upcoming-fixtures/"
 },
 {
-"id": "lgfa:2027-01-31T00:00:00+00:00|National Football League Division 4|Round 3|None|None#2",
-"date": "2027-01-31T00:00:00+00:00",
-"time": null,
-"tbc": true,
+"id": "lgfa:2027-01-31T14:00:00+00:00|National Football League Division 4|Round 3|Wicklow|Derry",
+"date": "2027-01-31T14:00:00+00:00",
+"time": "14:00",
+"tbc": false,
 "status": "active",
 "sport": "Ladies' Football",
 "competition": "National Football League Division 4",
@@ -857,14 +857,14 @@
 "round": "Round 3",
 "home": {
 "id": null,
-"name": null
+"name": "Wicklow"
 },
 "away": {
 "id": null,
-"name": null
+"name": "Derry"
 },
-"venueId": "86c49f73-0cfd-4d2e-8a31-0f3ba9c58707",
-"venue": "TBC",
+"venueId": null,
+"venue": null,
 "result": false,
 "score": null,
 "tickets": null,
@@ -872,10 +872,10 @@
 "url": "https://ladiesgaelic.ie/fixtures-results/upcoming-fixtures/"
 },
 {
-"id": "lgfa:2027-02-01T00:00:00+00:00|National Football League Division 1|Round 2|None|None",
-"date": "2027-02-01T00:00:00+00:00",
-"time": null,
-"tbc": true,
+"id": "lgfa:2027-02-01T14:00:00+00:00|National Football League Division 1|Round 2|Cavan|Donegal",
+"date": "2027-02-01T14:00:00+00:00",
+"time": "14:00",
+"tbc": false,
 "status": "active",
 "sport": "Ladies' Football",
 "competition": "National Football League Division 1",
@@ -885,14 +885,14 @@
 "round": "Round 2",
 "home": {
 "id": null,
-"name": null
+"name": "Cavan"
 },
 "away": {
 "id": null,
-"name": null
+"name": "Donegal"
 },
-"venueId": "86c49f73-0cfd-4d2e-8a31-0f3ba9c58707",
-"venue": "TBC",
+"venueId": null,
+"venue": null,
 "result": false,
 "score": null,
 "tickets": null,
@@ -900,10 +900,10 @@
 "url": "https://ladiesgaelic.ie/fixtures-results/upcoming-fixtures/"
 },
 {
-"id": "lgfa:2027-02-01T00:00:00+00:00|National Football League Division 1|Round 2|None|None#1",
-"date": "2027-02-01T00:00:00+00:00",
-"time": null,
-"tbc": true,
+"id": "lgfa:2027-02-01T15:45:00+00:00|National Football League Division 1|Round 2|Cork|Kerry",
+"date": "2027-02-01T15:45:00+00:00",
+"time": "15:45",
+"tbc": false,
 "status": "active",
 "sport": "Ladies' Football",
 "competition": "National Football League Division 1",
@@ -913,11 +913,11 @@
 "round": "Round 2",
 "home": {
 "id": null,
-"name": null
+"name": "Cork"
 },
 "away": {
 "id": null,
-"name": null
+"name": "Kerry"
 },
 "venueId": "b9bd99d3-f4e4-4f47-8cba-bbe587eb37e5",
 "venue": "Páirc Uí Rinn",
@@ -928,10 +928,10 @@
 "url": "https://ladiesgaelic.ie/fixtures-results/upcoming-fixtures/"
 },
 {
-"id": "lgfa:2027-02-06T00:00:00+00:00|National Football League Division 1|Round 3|None|None",
-"date": "2027-02-06T00:00:00+00:00",
-"time": null,
-"tbc": true,
+"id": "lgfa:2027-02-06T14:45:00+00:00|National Football League Division 1|Round 3|Armagh|Galway",
+"date": "2027-02-06T14:45:00+00:00",
+"time": "14:45",
+"tbc": false,
 "status": "active",
 "sport": "Ladies' Football",
 "competition": "National Football League Division 1",
@@ -941,14 +941,14 @@
 "round": "Round 3",
 "home": {
 "id": null,
-"name": null
+"name": "Armagh"
 },
 "away": {
 "id": null,
-"name": null
+"name": "Galway"
 },
-"venueId": "86c49f73-0cfd-4d2e-8a31-0f3ba9c58707",
-"venue": "TBC",
+"venueId": null,
+"venue": null,
 "result": false,
 "score": null,
 "tickets": null,
@@ -956,10 +956,10 @@
 "url": "https://ladiesgaelic.ie/fixtures-results/upcoming-fixtures/"
 },
 {
-"id": "lgfa:2027-02-07T00:00:00+00:00|National Football League Division 1|Round 3|None|None",
-"date": "2027-02-07T00:00:00+00:00",
-"time": null,
-"tbc": true,
+"id": "lgfa:2027-02-07T14:00:00+00:00|National Football League Division 1|Round 3|Donegal|Cork",
+"date": "2027-02-07T14:00:00+00:00",
+"time": "14:00",
+"tbc": false,
 "status": "active",
 "sport": "Ladies' Football",
 "competition": "National Football League Division 1",
@@ -969,14 +969,14 @@
 "round": "Round 3",
 "home": {
 "id": null,
-"name": null
+"name": "Donegal"
 },
 "away": {
 "id": null,
-"name": null
+"name": "Cork"
 },
-"venueId": "86c49f73-0cfd-4d2e-8a31-0f3ba9c58707",
-"venue": "TBC",
+"venueId": null,
+"venue": null,
 "result": false,
 "score": null,
 "tickets": null,
@@ -984,10 +984,10 @@
 "url": "https://ladiesgaelic.ie/fixtures-results/upcoming-fixtures/"
 },
 {
-"id": "lgfa:2027-02-07T00:00:00+00:00|National Football League Division 1|Round 3|None|None#1",
-"date": "2027-02-07T00:00:00+00:00",
-"time": null,
-"tbc": true,
+"id": "lgfa:2027-02-07T14:00:00+00:00|National Football League Division 1|Round 3|Kerry|Cavan",
+"date": "2027-02-07T14:00:00+00:00",
+"time": "14:00",
+"tbc": false,
 "status": "active",
 "sport": "Ladies' Football",
 "competition": "National Football League Division 1",
@@ -997,14 +997,14 @@
 "round": "Round 3",
 "home": {
 "id": null,
-"name": null
+"name": "Kerry"
 },
 "away": {
 "id": null,
-"name": null
+"name": "Cavan"
 },
-"venueId": "86c49f73-0cfd-4d2e-8a31-0f3ba9c58707",
-"venue": "TBC",
+"venueId": null,
+"venue": null,
 "result": false,
 "score": null,
 "tickets": null,
@@ -1012,10 +1012,10 @@
 "url": "https://ladiesgaelic.ie/fixtures-results/upcoming-fixtures/"
 },
 {
-"id": "lgfa:2027-02-07T00:00:00+00:00|National Football League Division 1|Round 3|None|None#2",
-"date": "2027-02-07T00:00:00+00:00",
-"time": null,
-"tbc": true,
+"id": "lgfa:2027-02-07T14:00:00+00:00|National Football League Division 1|Round 3|Meath|Waterford",
+"date": "2027-02-07T14:00:00+00:00",
+"time": "14:00",
+"tbc": false,
 "status": "active",
 "sport": "Ladies' Football",
 "competition": "National Football League Division 1",
@@ -1025,14 +1025,14 @@
 "round": "Round 3",
 "home": {
 "id": null,
-"name": null
+"name": "Meath"
 },
 "away": {
 "id": null,
-"name": null
+"name": "Waterford"
 },
-"venueId": "86c49f73-0cfd-4d2e-8a31-0f3ba9c58707",
-"venue": "TBC",
+"venueId": null,
+"venue": null,
 "result": false,
 "score": null,
 "tickets": null,
@@ -1040,10 +1040,10 @@
 "url": "https://ladiesgaelic.ie/fixtures-results/upcoming-fixtures/"
 },
 {
-"id": "lgfa:2027-02-07T00:00:00+00:00|National Football League Division 2|Round 3|None|None",
-"date": "2027-02-07T00:00:00+00:00",
-"time": null,
-"tbc": true,
+"id": "lgfa:2027-02-07T14:00:00+00:00|National Football League Division 2|Round 3|Dublin|Tipperary",
+"date": "2027-02-07T14:00:00+00:00",
+"time": "14:00",
+"tbc": false,
 "status": "active",
 "sport": "Ladies' Football",
 "competition": "National Football League Division 2",
@@ -1053,14 +1053,14 @@
 "round": "Round 3",
 "home": {
 "id": null,
-"name": null
+"name": "Dublin"
 },
 "away": {
 "id": null,
-"name": null
+"name": "Tipperary"
 },
-"venueId": "86c49f73-0cfd-4d2e-8a31-0f3ba9c58707",
-"venue": "TBC",
+"venueId": null,
+"venue": null,
 "result": false,
 "score": null,
 "tickets": null,
@@ -1068,10 +1068,10 @@
 "url": "https://ladiesgaelic.ie/fixtures-results/upcoming-fixtures/"
 },
 {
-"id": "lgfa:2027-02-07T00:00:00+00:00|National Football League Division 2|Round 3|None|None#1",
-"date": "2027-02-07T00:00:00+00:00",
-"time": null,
-"tbc": true,
+"id": "lgfa:2027-02-07T14:00:00+00:00|National Football League Division 2|Round 3|Louth|Kildare",
+"date": "2027-02-07T14:00:00+00:00",
+"time": "14:00",
+"tbc": false,
 "status": "active",
 "sport": "Ladies' Football",
 "competition": "National Football League Division 2",
@@ -1081,14 +1081,14 @@
 "round": "Round 3",
 "home": {
 "id": null,
-"name": null
+"name": "Louth"
 },
 "away": {
 "id": null,
-"name": null
+"name": "Kildare"
 },
-"venueId": "86c49f73-0cfd-4d2e-8a31-0f3ba9c58707",
-"venue": "TBC",
+"venueId": null,
+"venue": null,
 "result": false,
 "score": null,
 "tickets": null,
@@ -1096,10 +1096,10 @@
 "url": "https://ladiesgaelic.ie/fixtures-results/upcoming-fixtures/"
 },
 {
-"id": "lgfa:2027-02-07T00:00:00+00:00|National Football League Division 2|Round 3|None|None#2",
-"date": "2027-02-07T00:00:00+00:00",
-"time": null,
-"tbc": true,
+"id": "lgfa:2027-02-07T14:00:00+00:00|National Football League Division 2|Round 3|Mayo|Antrim",
+"date": "2027-02-07T14:00:00+00:00",
+"time": "14:00",
+"tbc": false,
 "status": "active",
 "sport": "Ladies' Football",
 "competition": "National Football League Division 2",
@@ -1109,14 +1109,14 @@
 "round": "Round 3",
 "home": {
 "id": null,
-"name": null
+"name": "Mayo"
 },
 "away": {
 "id": null,
-"name": null
+"name": "Antrim"
 },
-"venueId": "86c49f73-0cfd-4d2e-8a31-0f3ba9c58707",
-"venue": "TBC",
+"venueId": null,
+"venue": null,
 "result": false,
 "score": null,
 "tickets": null,
@@ -1124,10 +1124,10 @@
 "url": "https://ladiesgaelic.ie/fixtures-results/upcoming-fixtures/"
 },
 {
-"id": "lgfa:2027-02-07T00:00:00+00:00|National Football League Division 2|Round 3|None|None#3",
-"date": "2027-02-07T00:00:00+00:00",
-"time": null,
-"tbc": true,
+"id": "lgfa:2027-02-07T14:00:00+00:00|National Football League Division 2|Round 3|Monaghan|Tyrone",
+"date": "2027-02-07T14:00:00+00:00",
+"time": "14:00",
+"tbc": false,
 "status": "active",
 "sport": "Ladies' Football",
 "competition": "National Football League Division 2",
@@ -1137,14 +1137,14 @@
 "round": "Round 3",
 "home": {
 "id": null,
-"name": null
+"name": "Monaghan"
 },
 "away": {
 "id": null,
-"name": null
+"name": "Tyrone"
 },
-"venueId": "86c49f73-0cfd-4d2e-8a31-0f3ba9c58707",
-"venue": "TBC",
+"venueId": null,
+"venue": null,
 "result": false,
 "score": null,
 "tickets": null,
@@ -1152,10 +1152,10 @@
 "url": "https://ladiesgaelic.ie/fixtures-results/upcoming-fixtures/"
 },
 {
-"id": "lgfa:2027-02-07T00:00:00+00:00|National Football League Division 3|Round 3|None|None",
-"date": "2027-02-07T00:00:00+00:00",
-"time": null,
-"tbc": true,
+"id": "lgfa:2027-02-07T14:00:00+00:00|National Football League Division 3|Round 3|Leitrim|Clare",
+"date": "2027-02-07T14:00:00+00:00",
+"time": "14:00",
+"tbc": false,
 "status": "active",
 "sport": "Ladies' Football",
 "competition": "National Football League Division 3",
@@ -1165,14 +1165,14 @@
 "round": "Round 3",
 "home": {
 "id": null,
-"name": null
+"name": "Leitrim"
 },
 "away": {
 "id": null,
-"name": null
+"name": "Clare"
 },
-"venueId": "86c49f73-0cfd-4d2e-8a31-0f3ba9c58707",
-"venue": "TBC",
+"venueId": null,
+"venue": null,
 "result": false,
 "score": null,
 "tickets": null,
@@ -1180,10 +1180,10 @@
 "url": "https://ladiesgaelic.ie/fixtures-results/upcoming-fixtures/"
 },
 {
-"id": "lgfa:2027-02-07T00:00:00+00:00|National Football League Division 3|Round 3|None|None#1",
-"date": "2027-02-07T00:00:00+00:00",
-"time": null,
-"tbc": true,
+"id": "lgfa:2027-02-07T14:00:00+00:00|National Football League Division 3|Round 3|Roscommon|Down",
+"date": "2027-02-07T14:00:00+00:00",
+"time": "14:00",
+"tbc": false,
 "status": "active",
 "sport": "Ladies' Football",
 "competition": "National Football League Division 3",
@@ -1193,14 +1193,14 @@
 "round": "Round 3",
 "home": {
 "id": null,
-"name": null
+"name": "Roscommon"
 },
 "away": {
 "id": null,
-"name": null
+"name": "Down"
 },
-"venueId": "86c49f73-0cfd-4d2e-8a31-0f3ba9c58707",
-"venue": "TBC",
+"venueId": null,
+"venue": null,
 "result": false,
 "score": null,
 "tickets": null,
@@ -1208,10 +1208,10 @@
 "url": "https://ladiesgaelic.ie/fixtures-results/upcoming-fixtures/"
 },
 {
-"id": "lgfa:2027-02-07T00:00:00+00:00|National Football League Division 3|Round 3|None|None#2",
-"date": "2027-02-07T00:00:00+00:00",
-"time": null,
-"tbc": true,
+"id": "lgfa:2027-02-07T14:00:00+00:00|National Football League Division 3|Round 3|Westmeath|Carlow",
+"date": "2027-02-07T14:00:00+00:00",
+"time": "14:00",
+"tbc": false,
 "status": "active",
 "sport": "Ladies' Football",
 "competition": "National Football League Division 3",
@@ -1221,14 +1221,14 @@
 "round": "Round 3",
 "home": {
 "id": null,
-"name": null
+"name": "Westmeath"
 },
 "away": {
 "id": null,
-"name": null
+"name": "Carlow"
 },
-"venueId": "86c49f73-0cfd-4d2e-8a31-0f3ba9c58707",
-"venue": "TBC",
+"venueId": null,
+"venue": null,
 "result": false,
 "score": null,
 "tickets": null,
@@ -1236,10 +1236,10 @@
 "url": "https://ladiesgaelic.ie/fixtures-results/upcoming-fixtures/"
 },
 {
-"id": "lgfa:2027-02-07T00:00:00+00:00|National Football League Division 3|Round 3|None|None#3",
-"date": "2027-02-07T00:00:00+00:00",
-"time": null,
-"tbc": true,
+"id": "lgfa:2027-02-07T14:00:00+00:00|National Football League Division 3|Round 3|Wexford|Fermanagh",
+"date": "2027-02-07T14:00:00+00:00",
+"time": "14:00",
+"tbc": false,
 "status": "active",
 "sport": "Ladies' Football",
 "competition": "National Football League Division 3",
@@ -1249,14 +1249,14 @@
 "round": "Round 3",
 "home": {
 "id": null,
-"name": null
+"name": "Wexford"
 },
 "away": {
 "id": null,
-"name": null
+"name": "Fermanagh"
 },
-"venueId": "86c49f73-0cfd-4d2e-8a31-0f3ba9c58707",
-"venue": "TBC",
+"venueId": null,
+"venue": null,
 "result": false,
 "score": null,
 "tickets": null,
@@ -1264,10 +1264,10 @@
 "url": "https://ladiesgaelic.ie/fixtures-results/upcoming-fixtures/"
 },
 {
-"id": "lgfa:2027-02-14T00:00:00+00:00|National Football League Division 4|Round 4|None|None",
-"date": "2027-02-14T00:00:00+00:00",
-"time": null,
-"tbc": true,
+"id": "lgfa:2027-02-14T14:00:00+00:00|National Football League Division 4|Round 4|Laois|Limerick",
+"date": "2027-02-14T14:00:00+00:00",
+"time": "14:00",
+"tbc": false,
 "status": "active",
 "sport": "Ladies' Football",
 "competition": "National Football League Division 4",
@@ -1277,14 +1277,14 @@
 "round": "Round 4",
 "home": {
 "id": null,
-"name": null
+"name": "Laois"
 },
 "away": {
 "id": null,
-"name": null
+"name": "Limerick"
 },
-"venueId": "86c49f73-0cfd-4d2e-8a31-0f3ba9c58707",
-"venue": "TBC",
+"venueId": null,
+"venue": null,
 "result": false,
 "score": null,
 "tickets": null,
@@ -1292,10 +1292,10 @@
 "url": "https://ladiesgaelic.ie/fixtures-results/upcoming-fixtures/"
 },
 {
-"id": "lgfa:2027-02-14T00:00:00+00:00|National Football League Division 4|Round 4|None|None#1",
-"date": "2027-02-14T00:00:00+00:00",
-"time": null,
-"tbc": true,
+"id": "lgfa:2027-02-14T14:00:00+00:00|National Football League Division 4|Round 4|Offaly|Wicklow",
+"date": "2027-02-14T14:00:00+00:00",
+"time": "14:00",
+"tbc": false,
 "status": "active",
 "sport": "Ladies' Football",
 "competition": "National Football League Division 4",
@@ -1305,14 +1305,14 @@
 "round": "Round 4",
 "home": {
 "id": null,
-"name": null
+"name": "Offaly"
 },
 "away": {
 "id": null,
-"name": null
+"name": "Wicklow"
 },
-"venueId": "86c49f73-0cfd-4d2e-8a31-0f3ba9c58707",
-"venue": "TBC",
+"venueId": null,
+"venue": null,
 "result": false,
 "score": null,
 "tickets": null,
@@ -1320,10 +1320,10 @@
 "url": "https://ladiesgaelic.ie/fixtures-results/upcoming-fixtures/"
 },
 {
-"id": "lgfa:2027-02-14T00:00:00+00:00|National Football League Division 4|Round 4|None|None#2",
-"date": "2027-02-14T00:00:00+00:00",
-"time": null,
-"tbc": true,
+"id": "lgfa:2027-02-14T14:00:00+00:00|National Football League Division 4|Round 4|Sligo|Longford",
+"date": "2027-02-14T14:00:00+00:00",
+"time": "14:00",
+"tbc": false,
 "status": "active",
 "sport": "Ladies' Football",
 "competition": "National Football League Division 4",
@@ -1333,14 +1333,14 @@
 "round": "Round 4",
 "home": {
 "id": null,
-"name": null
+"name": "Sligo"
 },
 "away": {
 "id": null,
-"name": null
+"name": "Longford"
 },
-"venueId": "86c49f73-0cfd-4d2e-8a31-0f3ba9c58707",
-"venue": "TBC",
+"venueId": null,
+"venue": null,
 "result": false,
 "score": null,
 "tickets": null,
@@ -1348,10 +1348,10 @@
 "url": "https://ladiesgaelic.ie/fixtures-results/upcoming-fixtures/"
 },
 {
-"id": "lgfa:2027-02-21T00:00:00+00:00|National Football League Division 1|Round 4|None|None",
-"date": "2027-02-21T00:00:00+00:00",
-"time": null,
-"tbc": true,
+"id": "lgfa:2027-02-21T14:00:00+00:00|National Football League Division 1|Round 4|Armagh|Cavan",
+"date": "2027-02-21T14:00:00+00:00",
+"time": "14:00",
+"tbc": false,
 "status": "active",
 "sport": "Ladies' Football",
 "competition": "National Football League Division 1",
@@ -1361,14 +1361,14 @@
 "round": "Round 4",
 "home": {
 "id": null,
-"name": null
+"name": "Armagh"
 },
 "away": {
 "id": null,
-"name": null
+"name": "Cavan"
 },
-"venueId": "86c49f73-0cfd-4d2e-8a31-0f3ba9c58707",
-"venue": "TBC",
+"venueId": null,
+"venue": null,
 "result": false,
 "score": null,
 "tickets": null,
@@ -1376,10 +1376,10 @@
 "url": "https://ladiesgaelic.ie/fixtures-results/upcoming-fixtures/"
 },
 {
-"id": "lgfa:2027-02-21T00:00:00+00:00|National Football League Division 1|Round 4|None|None#1",
-"date": "2027-02-21T00:00:00+00:00",
-"time": null,
-"tbc": true,
+"id": "lgfa:2027-02-21T14:00:00+00:00|National Football League Division 1|Round 4|Kerry|Meath",
+"date": "2027-02-21T14:00:00+00:00",
+"time": "14:00",
+"tbc": false,
 "status": "active",
 "sport": "Ladies' Football",
 "competition": "National Football League Division 1",
@@ -1389,14 +1389,14 @@
 "round": "Round 4",
 "home": {
 "id": null,
-"name": null
+"name": "Kerry"
 },
 "away": {
 "id": null,
-"name": null
+"name": "Meath"
 },
-"venueId": "86c49f73-0cfd-4d2e-8a31-0f3ba9c58707",
-"venue": "TBC",
+"venueId": null,
+"venue": null,
 "result": false,
 "score": null,
 "tickets": null,
@@ -1404,10 +1404,10 @@
 "url": "https://ladiesgaelic.ie/fixtures-results/upcoming-fixtures/"
 },
 {
-"id": "lgfa:2027-02-21T00:00:00+00:00|National Football League Division 1|Round 4|None|None#2",
-"date": "2027-02-21T00:00:00+00:00",
-"time": null,
-"tbc": true,
+"id": "lgfa:2027-02-21T14:00:00+00:00|National Football League Division 1|Round 4|Waterford|Donegal",
+"date": "2027-02-21T14:00:00+00:00",
+"time": "14:00",
+"tbc": false,
 "status": "active",
 "sport": "Ladies' Football",
 "competition": "National Football League Division 1",
@@ -1417,14 +1417,14 @@
 "round": "Round 4",
 "home": {
 "id": null,
-"name": null
+"name": "Waterford"
 },
 "away": {
 "id": null,
-"name": null
+"name": "Donegal"
 },
-"venueId": "86c49f73-0cfd-4d2e-8a31-0f3ba9c58707",
-"venue": "TBC",
+"venueId": null,
+"venue": null,
 "result": false,
 "score": null,
 "tickets": null,
@@ -1432,38 +1432,10 @@
 "url": "https://ladiesgaelic.ie/fixtures-results/upcoming-fixtures/"
 },
 {
-"id": "lgfa:2027-02-21T00:00:00+00:00|National Football League Division 1|Round 4|None|None#3",
-"date": "2027-02-21T00:00:00+00:00",
-"time": null,
-"tbc": true,
-"status": "active",
-"sport": "Ladies' Football",
-"competition": "National Football League Division 1",
-"competitionId": null,
-"rank": null,
-"group": null,
-"round": "Round 4",
-"home": {
-"id": null,
-"name": null
-},
-"away": {
-"id": null,
-"name": null
-},
-"venueId": "86c49f73-0cfd-4d2e-8a31-0f3ba9c58707",
-"venue": "TBC",
-"result": false,
-"score": null,
-"tickets": null,
-"tv": null,
-"url": "https://ladiesgaelic.ie/fixtures-results/upcoming-fixtures/"
-},
-{
-"id": "lgfa:2027-02-21T00:00:00+00:00|National Football League Division 2|Round 4|None|None",
-"date": "2027-02-21T00:00:00+00:00",
-"time": null,
-"tbc": true,
+"id": "lgfa:2027-02-21T14:00:00+00:00|National Football League Division 2|Round 4|Antrim|Dublin",
+"date": "2027-02-21T14:00:00+00:00",
+"time": "14:00",
+"tbc": false,
 "status": "active",
 "sport": "Ladies' Football",
 "competition": "National Football League Division 2",
@@ -1473,14 +1445,14 @@
 "round": "Round 4",
 "home": {
 "id": null,
-"name": null
+"name": "Antrim"
 },
 "away": {
 "id": null,
-"name": null
+"name": "Dublin"
 },
-"venueId": "86c49f73-0cfd-4d2e-8a31-0f3ba9c58707",
-"venue": "TBC",
+"venueId": null,
+"venue": null,
 "result": false,
 "score": null,
 "tickets": null,
@@ -1488,10 +1460,10 @@
 "url": "https://ladiesgaelic.ie/fixtures-results/upcoming-fixtures/"
 },
 {
-"id": "lgfa:2027-02-21T00:00:00+00:00|National Football League Division 2|Round 4|None|None#1",
-"date": "2027-02-21T00:00:00+00:00",
-"time": null,
-"tbc": true,
+"id": "lgfa:2027-02-21T14:00:00+00:00|National Football League Division 2|Round 4|Kildare|Tipperary",
+"date": "2027-02-21T14:00:00+00:00",
+"time": "14:00",
+"tbc": false,
 "status": "active",
 "sport": "Ladies' Football",
 "competition": "National Football League Division 2",
@@ -1501,14 +1473,14 @@
 "round": "Round 4",
 "home": {
 "id": null,
-"name": null
+"name": "Kildare"
 },
 "away": {
 "id": null,
-"name": null
+"name": "Tipperary"
 },
-"venueId": "86c49f73-0cfd-4d2e-8a31-0f3ba9c58707",
-"venue": "TBC",
+"venueId": null,
+"venue": null,
 "result": false,
 "score": null,
 "tickets": null,
@@ -1516,10 +1488,10 @@
 "url": "https://ladiesgaelic.ie/fixtures-results/upcoming-fixtures/"
 },
 {
-"id": "lgfa:2027-02-21T00:00:00+00:00|National Football League Division 2|Round 4|None|None#2",
-"date": "2027-02-21T00:00:00+00:00",
-"time": null,
-"tbc": true,
+"id": "lgfa:2027-02-21T14:00:00+00:00|National Football League Division 2|Round 4|Monaghan|Mayo",
+"date": "2027-02-21T14:00:00+00:00",
+"time": "14:00",
+"tbc": false,
 "status": "active",
 "sport": "Ladies' Football",
 "competition": "National Football League Division 2",
@@ -1529,14 +1501,14 @@
 "round": "Round 4",
 "home": {
 "id": null,
-"name": null
+"name": "Monaghan"
 },
 "away": {
 "id": null,
-"name": null
+"name": "Mayo"
 },
-"venueId": "86c49f73-0cfd-4d2e-8a31-0f3ba9c58707",
-"venue": "TBC",
+"venueId": null,
+"venue": null,
 "result": false,
 "score": null,
 "tickets": null,
@@ -1544,10 +1516,10 @@
 "url": "https://ladiesgaelic.ie/fixtures-results/upcoming-fixtures/"
 },
 {
-"id": "lgfa:2027-02-21T00:00:00+00:00|National Football League Division 2|Round 4|None|None#3",
-"date": "2027-02-21T00:00:00+00:00",
-"time": null,
-"tbc": true,
+"id": "lgfa:2027-02-21T14:00:00+00:00|National Football League Division 2|Round 4|Tyrone|Louth",
+"date": "2027-02-21T14:00:00+00:00",
+"time": "14:00",
+"tbc": false,
 "status": "active",
 "sport": "Ladies' Football",
 "competition": "National Football League Division 2",
@@ -1557,14 +1529,14 @@
 "round": "Round 4",
 "home": {
 "id": null,
-"name": null
+"name": "Tyrone"
 },
 "away": {
 "id": null,
-"name": null
+"name": "Louth"
 },
-"venueId": "86c49f73-0cfd-4d2e-8a31-0f3ba9c58707",
-"venue": "TBC",
+"venueId": null,
+"venue": null,
 "result": false,
 "score": null,
 "tickets": null,
@@ -1572,10 +1544,10 @@
 "url": "https://ladiesgaelic.ie/fixtures-results/upcoming-fixtures/"
 },
 {
-"id": "lgfa:2027-02-21T00:00:00+00:00|National Football League Division 3|Round 4|None|None",
-"date": "2027-02-21T00:00:00+00:00",
-"time": null,
-"tbc": true,
+"id": "lgfa:2027-02-21T14:00:00+00:00|National Football League Division 3|Round 4|Down|Clare",
+"date": "2027-02-21T14:00:00+00:00",
+"time": "14:00",
+"tbc": false,
 "status": "active",
 "sport": "Ladies' Football",
 "competition": "National Football League Division 3",
@@ -1585,14 +1557,14 @@
 "round": "Round 4",
 "home": {
 "id": null,
-"name": null
+"name": "Down"
 },
 "away": {
 "id": null,
-"name": null
+"name": "Clare"
 },
-"venueId": "86c49f73-0cfd-4d2e-8a31-0f3ba9c58707",
-"venue": "TBC",
+"venueId": null,
+"venue": null,
 "result": false,
 "score": null,
 "tickets": null,
@@ -1600,10 +1572,10 @@
 "url": "https://ladiesgaelic.ie/fixtures-results/upcoming-fixtures/"
 },
 {
-"id": "lgfa:2027-02-21T00:00:00+00:00|National Football League Division 3|Round 4|None|None#1",
-"date": "2027-02-21T00:00:00+00:00",
-"time": null,
-"tbc": true,
+"id": "lgfa:2027-02-21T14:00:00+00:00|National Football League Division 3|Round 4|Fermanagh|Carlow",
+"date": "2027-02-21T14:00:00+00:00",
+"time": "14:00",
+"tbc": false,
 "status": "active",
 "sport": "Ladies' Football",
 "competition": "National Football League Division 3",
@@ -1613,14 +1585,14 @@
 "round": "Round 4",
 "home": {
 "id": null,
-"name": null
+"name": "Fermanagh"
 },
 "away": {
 "id": null,
-"name": null
+"name": "Carlow"
 },
-"venueId": "86c49f73-0cfd-4d2e-8a31-0f3ba9c58707",
-"venue": "TBC",
+"venueId": null,
+"venue": null,
 "result": false,
 "score": null,
 "tickets": null,
@@ -1628,10 +1600,10 @@
 "url": "https://ladiesgaelic.ie/fixtures-results/upcoming-fixtures/"
 },
 {
-"id": "lgfa:2027-02-21T00:00:00+00:00|National Football League Division 3|Round 4|None|None#2",
-"date": "2027-02-21T00:00:00+00:00",
-"time": null,
-"tbc": true,
+"id": "lgfa:2027-02-21T14:00:00+00:00|National Football League Division 3|Round 4|Leitrim|Wexford",
+"date": "2027-02-21T14:00:00+00:00",
+"time": "14:00",
+"tbc": false,
 "status": "active",
 "sport": "Ladies' Football",
 "competition": "National Football League Division 3",
@@ -1641,14 +1613,14 @@
 "round": "Round 4",
 "home": {
 "id": null,
-"name": null
+"name": "Leitrim"
 },
 "away": {
 "id": null,
-"name": null
+"name": "Wexford"
 },
-"venueId": "86c49f73-0cfd-4d2e-8a31-0f3ba9c58707",
-"venue": "TBC",
+"venueId": null,
+"venue": null,
 "result": false,
 "score": null,
 "tickets": null,
@@ -1656,10 +1628,10 @@
 "url": "https://ladiesgaelic.ie/fixtures-results/upcoming-fixtures/"
 },
 {
-"id": "lgfa:2027-02-21T00:00:00+00:00|National Football League Division 3|Round 4|None|None#3",
-"date": "2027-02-21T00:00:00+00:00",
-"time": null,
-"tbc": true,
+"id": "lgfa:2027-02-21T14:00:00+00:00|National Football League Division 3|Round 4|Roscommon|Westmeath",
+"date": "2027-02-21T14:00:00+00:00",
+"time": "14:00",
+"tbc": false,
 "status": "active",
 "sport": "Ladies' Football",
 "competition": "National Football League Division 3",
@@ -1669,14 +1641,14 @@
 "round": "Round 4",
 "home": {
 "id": null,
-"name": null
+"name": "Roscommon"
 },
 "away": {
 "id": null,
-"name": null
+"name": "Westmeath"
 },
-"venueId": "86c49f73-0cfd-4d2e-8a31-0f3ba9c58707",
-"venue": "TBC",
+"venueId": null,
+"venue": null,
 "result": false,
 "score": null,
 "tickets": null,
@@ -1684,10 +1656,10 @@
 "url": "https://ladiesgaelic.ie/fixtures-results/upcoming-fixtures/"
 },
 {
-"id": "lgfa:2027-02-21T00:00:00+00:00|National Football League Division 4|Round 5|None|None",
-"date": "2027-02-21T00:00:00+00:00",
-"time": null,
-"tbc": true,
+"id": "lgfa:2027-02-21T14:00:00+00:00|National Football League Division 4|Round 5|Derry|Sligo",
+"date": "2027-02-21T14:00:00+00:00",
+"time": "14:00",
+"tbc": false,
 "status": "active",
 "sport": "Ladies' Football",
 "competition": "National Football League Division 4",
@@ -1697,14 +1669,14 @@
 "round": "Round 5",
 "home": {
 "id": null,
-"name": null
+"name": "Derry"
 },
 "away": {
 "id": null,
-"name": null
+"name": "Sligo"
 },
-"venueId": "86c49f73-0cfd-4d2e-8a31-0f3ba9c58707",
-"venue": "TBC",
+"venueId": null,
+"venue": null,
 "result": false,
 "score": null,
 "tickets": null,
@@ -1712,10 +1684,10 @@
 "url": "https://ladiesgaelic.ie/fixtures-results/upcoming-fixtures/"
 },
 {
-"id": "lgfa:2027-02-21T00:00:00+00:00|National Football League Division 4|Round 5|None|None#1",
-"date": "2027-02-21T00:00:00+00:00",
-"time": null,
-"tbc": true,
+"id": "lgfa:2027-02-21T14:00:00+00:00|National Football League Division 4|Round 5|Longford|Laois",
+"date": "2027-02-21T14:00:00+00:00",
+"time": "14:00",
+"tbc": false,
 "status": "active",
 "sport": "Ladies' Football",
 "competition": "National Football League Division 4",
@@ -1725,14 +1697,14 @@
 "round": "Round 5",
 "home": {
 "id": null,
-"name": null
+"name": "Longford"
 },
 "away": {
 "id": null,
-"name": null
+"name": "Laois"
 },
-"venueId": "86c49f73-0cfd-4d2e-8a31-0f3ba9c58707",
-"venue": "TBC",
+"venueId": null,
+"venue": null,
 "result": false,
 "score": null,
 "tickets": null,
@@ -1740,10 +1712,10 @@
 "url": "https://ladiesgaelic.ie/fixtures-results/upcoming-fixtures/"
 },
 {
-"id": "lgfa:2027-02-21T00:00:00+00:00|National Football League Division 4|Round 5|None|None#2",
-"date": "2027-02-21T00:00:00+00:00",
-"time": null,
-"tbc": true,
+"id": "lgfa:2027-02-21T14:00:00+00:00|National Football League Division 4|Round 5|Wicklow|Limerick",
+"date": "2027-02-21T14:00:00+00:00",
+"time": "14:00",
+"tbc": false,
 "status": "active",
 "sport": "Ladies' Football",
 "competition": "National Football League Division 4",
@@ -1753,14 +1725,14 @@
 "round": "Round 5",
 "home": {
 "id": null,
-"name": null
+"name": "Wicklow"
 },
 "away": {
 "id": null,
-"name": null
+"name": "Limerick"
 },
-"venueId": "86c49f73-0cfd-4d2e-8a31-0f3ba9c58707",
-"venue": "TBC",
+"venueId": null,
+"venue": null,
 "result": false,
 "score": null,
 "tickets": null,
@@ -1768,10 +1740,38 @@
 "url": "https://ladiesgaelic.ie/fixtures-results/upcoming-fixtures/"
 },
 {
-"id": "lgfa:2027-02-28T00:00:00+00:00|National Football League Division 1|Round 5|None|None",
-"date": "2027-02-28T00:00:00+00:00",
-"time": null,
-"tbc": true,
+"id": "lgfa:2027-02-21T14:45:00+00:00|National Football League Division 1|Round 4|Galway|Cork",
+"date": "2027-02-21T14:45:00+00:00",
+"time": "14:45",
+"tbc": false,
+"status": "active",
+"sport": "Ladies' Football",
+"competition": "National Football League Division 1",
+"competitionId": null,
+"rank": null,
+"group": null,
+"round": "Round 4",
+"home": {
+"id": null,
+"name": "Galway"
+},
+"away": {
+"id": null,
+"name": "Cork"
+},
+"venueId": null,
+"venue": null,
+"result": false,
+"score": null,
+"tickets": null,
+"tv": null,
+"url": "https://ladiesgaelic.ie/fixtures-results/upcoming-fixtures/"
+},
+{
+"id": "lgfa:2027-02-28T14:00:00+00:00|National Football League Division 1|Round 5|Cavan|Galway",
+"date": "2027-02-28T14:00:00+00:00",
+"time": "14:00",
+"tbc": false,
 "status": "active",
 "sport": "Ladies' Football",
 "competition": "National Football League Division 1",
@@ -1781,14 +1781,14 @@
 "round": "Round 5",
 "home": {
 "id": null,
-"name": null
+"name": "Cavan"
 },
 "away": {
 "id": null,
-"name": null
+"name": "Galway"
 },
-"venueId": "86c49f73-0cfd-4d2e-8a31-0f3ba9c58707",
-"venue": "TBC",
+"venueId": null,
+"venue": null,
 "result": false,
 "score": null,
 "tickets": null,
@@ -1796,10 +1796,10 @@
 "url": "https://ladiesgaelic.ie/fixtures-results/upcoming-fixtures/"
 },
 {
-"id": "lgfa:2027-02-28T00:00:00+00:00|National Football League Division 1|Round 5|None|None#1",
-"date": "2027-02-28T00:00:00+00:00",
-"time": null,
-"tbc": true,
+"id": "lgfa:2027-02-28T14:00:00+00:00|National Football League Division 1|Round 5|Cork|Armagh",
+"date": "2027-02-28T14:00:00+00:00",
+"time": "14:00",
+"tbc": false,
 "status": "active",
 "sport": "Ladies' Football",
 "competition": "National Football League Division 1",
@@ -1809,39 +1809,11 @@
 "round": "Round 5",
 "home": {
 "id": null,
-"name": null
+"name": "Cork"
 },
 "away": {
 "id": null,
-"name": null
-},
-"venueId": "86c49f73-0cfd-4d2e-8a31-0f3ba9c58707",
-"venue": "TBC",
-"result": false,
-"score": null,
-"tickets": null,
-"tv": null,
-"url": "https://ladiesgaelic.ie/fixtures-results/upcoming-fixtures/"
-},
-{
-"id": "lgfa:2027-02-28T00:00:00+00:00|National Football League Division 1|Round 5|None|None#2",
-"date": "2027-02-28T00:00:00+00:00",
-"time": null,
-"tbc": true,
-"status": "active",
-"sport": "Ladies' Football",
-"competition": "National Football League Division 1",
-"competitionId": null,
-"rank": null,
-"group": null,
-"round": "Round 5",
-"home": {
-"id": null,
-"name": null
-},
-"away": {
-"id": null,
-"name": null
+"name": "Armagh"
 },
 "venueId": "b9bd99d3-f4e4-4f47-8cba-bbe587eb37e5",
 "venue": "Páirc Uí Rinn",
@@ -1852,10 +1824,10 @@
 "url": "https://ladiesgaelic.ie/fixtures-results/upcoming-fixtures/"
 },
 {
-"id": "lgfa:2027-02-28T00:00:00+00:00|National Football League Division 1|Round 5|None|None#3",
-"date": "2027-02-28T00:00:00+00:00",
-"time": null,
-"tbc": true,
+"id": "lgfa:2027-02-28T14:00:00+00:00|National Football League Division 1|Round 5|Meath|Donegal",
+"date": "2027-02-28T14:00:00+00:00",
+"time": "14:00",
+"tbc": false,
 "status": "active",
 "sport": "Ladies' Football",
 "competition": "National Football League Division 1",
@@ -1865,14 +1837,14 @@
 "round": "Round 5",
 "home": {
 "id": null,
-"name": null
+"name": "Meath"
 },
 "away": {
 "id": null,
-"name": null
+"name": "Donegal"
 },
-"venueId": "86c49f73-0cfd-4d2e-8a31-0f3ba9c58707",
-"venue": "TBC",
+"venueId": null,
+"venue": null,
 "result": false,
 "score": null,
 "tickets": null,
@@ -1880,10 +1852,10 @@
 "url": "https://ladiesgaelic.ie/fixtures-results/upcoming-fixtures/"
 },
 {
-"id": "lgfa:2027-02-28T00:00:00+00:00|National Football League Division 2|Round 5|None|None",
-"date": "2027-02-28T00:00:00+00:00",
-"time": null,
-"tbc": true,
+"id": "lgfa:2027-02-28T14:00:00+00:00|National Football League Division 2|Round 5|Antrim|Monaghan",
+"date": "2027-02-28T14:00:00+00:00",
+"time": "14:00",
+"tbc": false,
 "status": "active",
 "sport": "Ladies' Football",
 "competition": "National Football League Division 2",
@@ -1893,14 +1865,14 @@
 "round": "Round 5",
 "home": {
 "id": null,
-"name": null
+"name": "Antrim"
 },
 "away": {
 "id": null,
-"name": null
+"name": "Monaghan"
 },
-"venueId": "86c49f73-0cfd-4d2e-8a31-0f3ba9c58707",
-"venue": "TBC",
+"venueId": null,
+"venue": null,
 "result": false,
 "score": null,
 "tickets": null,
@@ -1908,10 +1880,10 @@
 "url": "https://ladiesgaelic.ie/fixtures-results/upcoming-fixtures/"
 },
 {
-"id": "lgfa:2027-02-28T00:00:00+00:00|National Football League Division 2|Round 5|None|None#1",
-"date": "2027-02-28T00:00:00+00:00",
-"time": null,
-"tbc": true,
+"id": "lgfa:2027-02-28T14:00:00+00:00|National Football League Division 2|Round 5|Kildare|Dublin",
+"date": "2027-02-28T14:00:00+00:00",
+"time": "14:00",
+"tbc": false,
 "status": "active",
 "sport": "Ladies' Football",
 "competition": "National Football League Division 2",
@@ -1921,14 +1893,14 @@
 "round": "Round 5",
 "home": {
 "id": null,
-"name": null
+"name": "Kildare"
 },
 "away": {
 "id": null,
-"name": null
+"name": "Dublin"
 },
-"venueId": "86c49f73-0cfd-4d2e-8a31-0f3ba9c58707",
-"venue": "TBC",
+"venueId": null,
+"venue": null,
 "result": false,
 "score": null,
 "tickets": null,
@@ -1936,10 +1908,10 @@
 "url": "https://ladiesgaelic.ie/fixtures-results/upcoming-fixtures/"
 },
 {
-"id": "lgfa:2027-02-28T00:00:00+00:00|National Football League Division 2|Round 5|None|None#2",
-"date": "2027-02-28T00:00:00+00:00",
-"time": null,
-"tbc": true,
+"id": "lgfa:2027-02-28T14:00:00+00:00|National Football League Division 2|Round 5|Mayo|Tyrone",
+"date": "2027-02-28T14:00:00+00:00",
+"time": "14:00",
+"tbc": false,
 "status": "active",
 "sport": "Ladies' Football",
 "competition": "National Football League Division 2",
@@ -1949,14 +1921,14 @@
 "round": "Round 5",
 "home": {
 "id": null,
-"name": null
+"name": "Mayo"
 },
 "away": {
 "id": null,
-"name": null
+"name": "Tyrone"
 },
-"venueId": "86c49f73-0cfd-4d2e-8a31-0f3ba9c58707",
-"venue": "TBC",
+"venueId": null,
+"venue": null,
 "result": false,
 "score": null,
 "tickets": null,
@@ -1964,10 +1936,10 @@
 "url": "https://ladiesgaelic.ie/fixtures-results/upcoming-fixtures/"
 },
 {
-"id": "lgfa:2027-02-28T00:00:00+00:00|National Football League Division 2|Round 5|None|None#3",
-"date": "2027-02-28T00:00:00+00:00",
-"time": null,
-"tbc": true,
+"id": "lgfa:2027-02-28T14:00:00+00:00|National Football League Division 2|Round 5|Tipperary|Louth",
+"date": "2027-02-28T14:00:00+00:00",
+"time": "14:00",
+"tbc": false,
 "status": "active",
 "sport": "Ladies' Football",
 "competition": "National Football League Division 2",
@@ -1977,14 +1949,14 @@
 "round": "Round 5",
 "home": {
 "id": null,
-"name": null
+"name": "Tipperary"
 },
 "away": {
 "id": null,
-"name": null
+"name": "Louth"
 },
-"venueId": "86c49f73-0cfd-4d2e-8a31-0f3ba9c58707",
-"venue": "TBC",
+"venueId": null,
+"venue": null,
 "result": false,
 "score": null,
 "tickets": null,
@@ -1992,10 +1964,10 @@
 "url": "https://ladiesgaelic.ie/fixtures-results/upcoming-fixtures/"
 },
 {
-"id": "lgfa:2027-02-28T00:00:00+00:00|National Football League Division 3|Round 5|None|None",
-"date": "2027-02-28T00:00:00+00:00",
-"time": null,
-"tbc": true,
+"id": "lgfa:2027-02-28T14:00:00+00:00|National Football League Division 3|Round 5|Carlow|Roscommon",
+"date": "2027-02-28T14:00:00+00:00",
+"time": "14:00",
+"tbc": false,
 "status": "active",
 "sport": "Ladies' Football",
 "competition": "National Football League Division 3",
@@ -2005,14 +1977,14 @@
 "round": "Round 5",
 "home": {
 "id": null,
-"name": null
+"name": "Carlow"
 },
 "away": {
 "id": null,
-"name": null
+"name": "Roscommon"
 },
-"venueId": "86c49f73-0cfd-4d2e-8a31-0f3ba9c58707",
-"venue": "TBC",
+"venueId": null,
+"venue": null,
 "result": false,
 "score": null,
 "tickets": null,
@@ -2020,10 +1992,10 @@
 "url": "https://ladiesgaelic.ie/fixtures-results/upcoming-fixtures/"
 },
 {
-"id": "lgfa:2027-02-28T00:00:00+00:00|National Football League Division 3|Round 5|None|None#1",
-"date": "2027-02-28T00:00:00+00:00",
-"time": null,
-"tbc": true,
+"id": "lgfa:2027-02-28T14:00:00+00:00|National Football League Division 3|Round 5|Clare|Wexford",
+"date": "2027-02-28T14:00:00+00:00",
+"time": "14:00",
+"tbc": false,
 "status": "active",
 "sport": "Ladies' Football",
 "competition": "National Football League Division 3",
@@ -2033,14 +2005,14 @@
 "round": "Round 5",
 "home": {
 "id": null,
-"name": null
+"name": "Clare"
 },
 "away": {
 "id": null,
-"name": null
+"name": "Wexford"
 },
-"venueId": "86c49f73-0cfd-4d2e-8a31-0f3ba9c58707",
-"venue": "TBC",
+"venueId": null,
+"venue": null,
 "result": false,
 "score": null,
 "tickets": null,
@@ -2048,10 +2020,10 @@
 "url": "https://ladiesgaelic.ie/fixtures-results/upcoming-fixtures/"
 },
 {
-"id": "lgfa:2027-02-28T00:00:00+00:00|National Football League Division 3|Round 5|None|None#2",
-"date": "2027-02-28T00:00:00+00:00",
-"time": null,
-"tbc": true,
+"id": "lgfa:2027-02-28T14:00:00+00:00|National Football League Division 3|Round 5|Down|Leitrim",
+"date": "2027-02-28T14:00:00+00:00",
+"time": "14:00",
+"tbc": false,
 "status": "active",
 "sport": "Ladies' Football",
 "competition": "National Football League Division 3",
@@ -2061,14 +2033,14 @@
 "round": "Round 5",
 "home": {
 "id": null,
-"name": null
+"name": "Down"
 },
 "away": {
 "id": null,
-"name": null
+"name": "Leitrim"
 },
-"venueId": "86c49f73-0cfd-4d2e-8a31-0f3ba9c58707",
-"venue": "TBC",
+"venueId": null,
+"venue": null,
 "result": false,
 "score": null,
 "tickets": null,
@@ -2076,10 +2048,10 @@
 "url": "https://ladiesgaelic.ie/fixtures-results/upcoming-fixtures/"
 },
 {
-"id": "lgfa:2027-02-28T00:00:00+00:00|National Football League Division 3|Round 5|None|None#3",
-"date": "2027-02-28T00:00:00+00:00",
-"time": null,
-"tbc": true,
+"id": "lgfa:2027-02-28T14:00:00+00:00|National Football League Division 3|Round 5|Fermanagh|Westmeath",
+"date": "2027-02-28T14:00:00+00:00",
+"time": "14:00",
+"tbc": false,
 "status": "active",
 "sport": "Ladies' Football",
 "competition": "National Football League Division 3",
@@ -2089,14 +2061,14 @@
 "round": "Round 5",
 "home": {
 "id": null,
-"name": null
+"name": "Fermanagh"
 },
 "away": {
 "id": null,
-"name": null
+"name": "Westmeath"
 },
-"venueId": "86c49f73-0cfd-4d2e-8a31-0f3ba9c58707",
-"venue": "TBC",
+"venueId": null,
+"venue": null,
 "result": false,
 "score": null,
 "tickets": null,
@@ -2104,10 +2076,10 @@
 "url": "https://ladiesgaelic.ie/fixtures-results/upcoming-fixtures/"
 },
 {
-"id": "lgfa:2027-02-28T00:00:00+00:00|National Football League Division 4|Round 6|None|None",
-"date": "2027-02-28T00:00:00+00:00",
-"time": null,
-"tbc": true,
+"id": "lgfa:2027-02-28T14:00:00+00:00|National Football League Division 4|Round 6|Laois|Wicklow",
+"date": "2027-02-28T14:00:00+00:00",
+"time": "14:00",
+"tbc": false,
 "status": "active",
 "sport": "Ladies' Football",
 "competition": "National Football League Division 4",
@@ -2117,14 +2089,14 @@
 "round": "Round 6",
 "home": {
 "id": null,
-"name": null
+"name": "Laois"
 },
 "away": {
 "id": null,
-"name": null
+"name": "Wicklow"
 },
-"venueId": "86c49f73-0cfd-4d2e-8a31-0f3ba9c58707",
-"venue": "TBC",
+"venueId": null,
+"venue": null,
 "result": false,
 "score": null,
 "tickets": null,
@@ -2132,10 +2104,10 @@
 "url": "https://ladiesgaelic.ie/fixtures-results/upcoming-fixtures/"
 },
 {
-"id": "lgfa:2027-02-28T00:00:00+00:00|National Football League Division 4|Round 6|None|None#1",
-"date": "2027-02-28T00:00:00+00:00",
-"time": null,
-"tbc": true,
+"id": "lgfa:2027-02-28T14:00:00+00:00|National Football League Division 4|Round 6|Longford|Derry",
+"date": "2027-02-28T14:00:00+00:00",
+"time": "14:00",
+"tbc": false,
 "status": "active",
 "sport": "Ladies' Football",
 "competition": "National Football League Division 4",
@@ -2145,14 +2117,14 @@
 "round": "Round 6",
 "home": {
 "id": null,
-"name": null
+"name": "Longford"
 },
 "away": {
 "id": null,
-"name": null
+"name": "Derry"
 },
-"venueId": "86c49f73-0cfd-4d2e-8a31-0f3ba9c58707",
-"venue": "TBC",
+"venueId": null,
+"venue": null,
 "result": false,
 "score": null,
 "tickets": null,
@@ -2160,10 +2132,10 @@
 "url": "https://ladiesgaelic.ie/fixtures-results/upcoming-fixtures/"
 },
 {
-"id": "lgfa:2027-02-28T00:00:00+00:00|National Football League Division 4|Round 6|None|None#2",
-"date": "2027-02-28T00:00:00+00:00",
-"time": null,
-"tbc": true,
+"id": "lgfa:2027-02-28T14:00:00+00:00|National Football League Division 4|Round 6|Offaly|Sligo",
+"date": "2027-02-28T14:00:00+00:00",
+"time": "14:00",
+"tbc": false,
 "status": "active",
 "sport": "Ladies' Football",
 "competition": "National Football League Division 4",
@@ -2173,14 +2145,14 @@
 "round": "Round 6",
 "home": {
 "id": null,
-"name": null
+"name": "Offaly"
 },
 "away": {
 "id": null,
-"name": null
+"name": "Sligo"
 },
-"venueId": "86c49f73-0cfd-4d2e-8a31-0f3ba9c58707",
-"venue": "TBC",
+"venueId": null,
+"venue": null,
 "result": false,
 "score": null,
 "tickets": null,
@@ -2188,10 +2160,38 @@
 "url": "https://ladiesgaelic.ie/fixtures-results/upcoming-fixtures/"
 },
 {
-"id": "lgfa:2027-03-07T00:00:00+00:00|National Football League Division 4|Round 7|None|None",
-"date": "2027-03-07T00:00:00+00:00",
-"time": null,
-"tbc": true,
+"id": "lgfa:2027-02-28T15:30:00+00:00|National Football League Division 1|Round 5|Waterford|Kerry",
+"date": "2027-02-28T15:30:00+00:00",
+"time": "15:30",
+"tbc": false,
+"status": "active",
+"sport": "Ladies' Football",
+"competition": "National Football League Division 1",
+"competitionId": null,
+"rank": null,
+"group": null,
+"round": "Round 5",
+"home": {
+"id": null,
+"name": "Waterford"
+},
+"away": {
+"id": null,
+"name": "Kerry"
+},
+"venueId": null,
+"venue": null,
+"result": false,
+"score": null,
+"tickets": null,
+"tv": null,
+"url": "https://ladiesgaelic.ie/fixtures-results/upcoming-fixtures/"
+},
+{
+"id": "lgfa:2027-03-07T14:00:00+00:00|National Football League Division 4|Round 7|Derry|Offaly",
+"date": "2027-03-07T14:00:00+00:00",
+"time": "14:00",
+"tbc": false,
 "status": "active",
 "sport": "Ladies' Football",
 "competition": "National Football League Division 4",
@@ -2201,14 +2201,14 @@
 "round": "Round 7",
 "home": {
 "id": null,
-"name": null
+"name": "Derry"
 },
 "away": {
 "id": null,
-"name": null
+"name": "Offaly"
 },
-"venueId": "86c49f73-0cfd-4d2e-8a31-0f3ba9c58707",
-"venue": "TBC",
+"venueId": null,
+"venue": null,
 "result": false,
 "score": null,
 "tickets": null,
@@ -2216,10 +2216,10 @@
 "url": "https://ladiesgaelic.ie/fixtures-results/upcoming-fixtures/"
 },
 {
-"id": "lgfa:2027-03-07T00:00:00+00:00|National Football League Division 4|Round 7|None|None#1",
-"date": "2027-03-07T00:00:00+00:00",
-"time": null,
-"tbc": true,
+"id": "lgfa:2027-03-07T14:00:00+00:00|National Football League Division 4|Round 7|Limerick|Longford",
+"date": "2027-03-07T14:00:00+00:00",
+"time": "14:00",
+"tbc": false,
 "status": "active",
 "sport": "Ladies' Football",
 "competition": "National Football League Division 4",
@@ -2229,14 +2229,14 @@
 "round": "Round 7",
 "home": {
 "id": null,
-"name": null
+"name": "Limerick"
 },
 "away": {
 "id": null,
-"name": null
+"name": "Longford"
 },
-"venueId": "86c49f73-0cfd-4d2e-8a31-0f3ba9c58707",
-"venue": "TBC",
+"venueId": null,
+"venue": null,
 "result": false,
 "score": null,
 "tickets": null,
@@ -2244,10 +2244,10 @@
 "url": "https://ladiesgaelic.ie/fixtures-results/upcoming-fixtures/"
 },
 {
-"id": "lgfa:2027-03-07T00:00:00+00:00|National Football League Division 4|Round 7|None|None#2",
-"date": "2027-03-07T00:00:00+00:00",
-"time": null,
-"tbc": true,
+"id": "lgfa:2027-03-07T14:00:00+00:00|National Football League Division 4|Round 7|Sligo|Laois",
+"date": "2027-03-07T14:00:00+00:00",
+"time": "14:00",
+"tbc": false,
 "status": "active",
 "sport": "Ladies' Football",
 "competition": "National Football League Division 4",
@@ -2257,14 +2257,14 @@
 "round": "Round 7",
 "home": {
 "id": null,
-"name": null
+"name": "Sligo"
 },
 "away": {
 "id": null,
-"name": null
+"name": "Laois"
 },
-"venueId": "86c49f73-0cfd-4d2e-8a31-0f3ba9c58707",
-"venue": "TBC",
+"venueId": null,
+"venue": null,
 "result": false,
 "score": null,
 "tickets": null,
@@ -2272,10 +2272,10 @@
 "url": "https://ladiesgaelic.ie/fixtures-results/upcoming-fixtures/"
 },
 {
-"id": "lgfa:2027-03-13T00:00:00+00:00|National Football League Division 1|Round 6|None|None",
-"date": "2027-03-13T00:00:00+00:00",
-"time": null,
-"tbc": true,
+"id": "lgfa:2027-03-13T14:00:00+00:00|National Football League Division 1|Round 6|Cavan|Waterford",
+"date": "2027-03-13T14:00:00+00:00",
+"time": "14:00",
+"tbc": false,
 "status": "active",
 "sport": "Ladies' Football",
 "competition": "National Football League Division 1",
@@ -2285,14 +2285,14 @@
 "round": "Round 6",
 "home": {
 "id": null,
-"name": null
+"name": "Cavan"
 },
 "away": {
 "id": null,
-"name": null
+"name": "Waterford"
 },
-"venueId": "86c49f73-0cfd-4d2e-8a31-0f3ba9c58707",
-"venue": "TBC",
+"venueId": null,
+"venue": null,
 "result": false,
 "score": null,
 "tickets": null,
@@ -2300,10 +2300,10 @@
 "url": "https://ladiesgaelic.ie/fixtures-results/upcoming-fixtures/"
 },
 {
-"id": "lgfa:2027-03-13T00:00:00+00:00|National Football League Division 1|Round 6|None|None#1",
-"date": "2027-03-13T00:00:00+00:00",
-"time": null,
-"tbc": true,
+"id": "lgfa:2027-03-13T14:00:00+00:00|National Football League Division 1|Round 6|Donegal|Galway",
+"date": "2027-03-13T14:00:00+00:00",
+"time": "14:00",
+"tbc": false,
 "status": "active",
 "sport": "Ladies' Football",
 "competition": "National Football League Division 1",
@@ -2313,14 +2313,14 @@
 "round": "Round 6",
 "home": {
 "id": null,
-"name": null
+"name": "Donegal"
 },
 "away": {
 "id": null,
-"name": null
+"name": "Galway"
 },
-"venueId": "86c49f73-0cfd-4d2e-8a31-0f3ba9c58707",
-"venue": "TBC",
+"venueId": null,
+"venue": null,
 "result": false,
 "score": null,
 "tickets": null,
@@ -2328,10 +2328,10 @@
 "url": "https://ladiesgaelic.ie/fixtures-results/upcoming-fixtures/"
 },
 {
-"id": "lgfa:2027-03-13T00:00:00+00:00|National Football League Division 1|Round 6|None|None#2",
-"date": "2027-03-13T00:00:00+00:00",
-"time": null,
-"tbc": true,
+"id": "lgfa:2027-03-13T14:00:00+00:00|National Football League Division 1|Round 6|Kerry|Armagh",
+"date": "2027-03-13T14:00:00+00:00",
+"time": "14:00",
+"tbc": false,
 "status": "active",
 "sport": "Ladies' Football",
 "competition": "National Football League Division 1",
@@ -2341,14 +2341,14 @@
 "round": "Round 6",
 "home": {
 "id": null,
-"name": null
+"name": "Kerry"
 },
 "away": {
 "id": null,
-"name": null
+"name": "Armagh"
 },
-"venueId": "86c49f73-0cfd-4d2e-8a31-0f3ba9c58707",
-"venue": "TBC",
+"venueId": null,
+"venue": null,
 "result": false,
 "score": null,
 "tickets": null,
@@ -2356,10 +2356,10 @@
 "url": "https://ladiesgaelic.ie/fixtures-results/upcoming-fixtures/"
 },
 {
-"id": "lgfa:2027-03-13T00:00:00+00:00|National Football League Division 1|Round 6|None|None#3",
-"date": "2027-03-13T00:00:00+00:00",
-"time": null,
-"tbc": true,
+"id": "lgfa:2027-03-13T14:00:00+00:00|National Football League Division 1|Round 6|Meath|Cork",
+"date": "2027-03-13T14:00:00+00:00",
+"time": "14:00",
+"tbc": false,
 "status": "active",
 "sport": "Ladies' Football",
 "competition": "National Football League Division 1",
@@ -2369,14 +2369,14 @@
 "round": "Round 6",
 "home": {
 "id": null,
-"name": null
+"name": "Meath"
 },
 "away": {
 "id": null,
-"name": null
+"name": "Cork"
 },
-"venueId": "86c49f73-0cfd-4d2e-8a31-0f3ba9c58707",
-"venue": "TBC",
+"venueId": null,
+"venue": null,
 "result": false,
 "score": null,
 "tickets": null,
@@ -2384,10 +2384,10 @@
 "url": "https://ladiesgaelic.ie/fixtures-results/upcoming-fixtures/"
 },
 {
-"id": "lgfa:2027-03-14T00:00:00+00:00|National Football League Division 2|Round 6|None|None",
-"date": "2027-03-14T00:00:00+00:00",
-"time": null,
-"tbc": true,
+"id": "lgfa:2027-03-14T14:00:00+00:00|National Football League Division 2|Round 6|Dublin|Monaghan",
+"date": "2027-03-14T14:00:00+00:00",
+"time": "14:00",
+"tbc": false,
 "status": "active",
 "sport": "Ladies' Football",
 "competition": "National Football League Division 2",
@@ -2397,14 +2397,14 @@
 "round": "Round 6",
 "home": {
 "id": null,
-"name": null
+"name": "Dublin"
 },
 "away": {
 "id": null,
-"name": null
+"name": "Monaghan"
 },
-"venueId": "86c49f73-0cfd-4d2e-8a31-0f3ba9c58707",
-"venue": "TBC",
+"venueId": null,
+"venue": null,
 "result": false,
 "score": null,
 "tickets": null,
@@ -2412,10 +2412,10 @@
 "url": "https://ladiesgaelic.ie/fixtures-results/upcoming-fixtures/"
 },
 {
-"id": "lgfa:2027-03-14T00:00:00+00:00|National Football League Division 2|Round 6|None|None#1",
-"date": "2027-03-14T00:00:00+00:00",
-"time": null,
-"tbc": true,
+"id": "lgfa:2027-03-14T14:00:00+00:00|National Football League Division 2|Round 6|Kildare|Antrim",
+"date": "2027-03-14T14:00:00+00:00",
+"time": "14:00",
+"tbc": false,
 "status": "active",
 "sport": "Ladies' Football",
 "competition": "National Football League Division 2",
@@ -2425,14 +2425,14 @@
 "round": "Round 6",
 "home": {
 "id": null,
-"name": null
+"name": "Kildare"
 },
 "away": {
 "id": null,
-"name": null
+"name": "Antrim"
 },
-"venueId": "86c49f73-0cfd-4d2e-8a31-0f3ba9c58707",
-"venue": "TBC",
+"venueId": null,
+"venue": null,
 "result": false,
 "score": null,
 "tickets": null,
@@ -2440,10 +2440,10 @@
 "url": "https://ladiesgaelic.ie/fixtures-results/upcoming-fixtures/"
 },
 {
-"id": "lgfa:2027-03-14T00:00:00+00:00|National Football League Division 2|Round 6|None|None#2",
-"date": "2027-03-14T00:00:00+00:00",
-"time": null,
-"tbc": true,
+"id": "lgfa:2027-03-14T14:00:00+00:00|National Football League Division 2|Round 6|Louth|Mayo",
+"date": "2027-03-14T14:00:00+00:00",
+"time": "14:00",
+"tbc": false,
 "status": "active",
 "sport": "Ladies' Football",
 "competition": "National Football League Division 2",
@@ -2453,14 +2453,14 @@
 "round": "Round 6",
 "home": {
 "id": null,
-"name": null
+"name": "Louth"
 },
 "away": {
 "id": null,
-"name": null
+"name": "Mayo"
 },
-"venueId": "86c49f73-0cfd-4d2e-8a31-0f3ba9c58707",
-"venue": "TBC",
+"venueId": null,
+"venue": null,
 "result": false,
 "score": null,
 "tickets": null,
@@ -2468,10 +2468,10 @@
 "url": "https://ladiesgaelic.ie/fixtures-results/upcoming-fixtures/"
 },
 {
-"id": "lgfa:2027-03-14T00:00:00+00:00|National Football League Division 2|Round 6|None|None#3",
-"date": "2027-03-14T00:00:00+00:00",
-"time": null,
-"tbc": true,
+"id": "lgfa:2027-03-14T14:00:00+00:00|National Football League Division 2|Round 6|Tyrone|Tipperary",
+"date": "2027-03-14T14:00:00+00:00",
+"time": "14:00",
+"tbc": false,
 "status": "active",
 "sport": "Ladies' Football",
 "competition": "National Football League Division 2",
@@ -2481,14 +2481,14 @@
 "round": "Round 6",
 "home": {
 "id": null,
-"name": null
+"name": "Tyrone"
 },
 "away": {
 "id": null,
-"name": null
+"name": "Tipperary"
 },
-"venueId": "86c49f73-0cfd-4d2e-8a31-0f3ba9c58707",
-"venue": "TBC",
+"venueId": null,
+"venue": null,
 "result": false,
 "score": null,
 "tickets": null,
@@ -2496,10 +2496,10 @@
 "url": "https://ladiesgaelic.ie/fixtures-results/upcoming-fixtures/"
 },
 {
-"id": "lgfa:2027-03-14T00:00:00+00:00|National Football League Division 3|Round 6|None|None",
-"date": "2027-03-14T00:00:00+00:00",
-"time": null,
-"tbc": true,
+"id": "lgfa:2027-03-14T14:00:00+00:00|National Football League Division 3|Round 6|Clare|Fermanagh",
+"date": "2027-03-14T14:00:00+00:00",
+"time": "14:00",
+"tbc": false,
 "status": "active",
 "sport": "Ladies' Football",
 "competition": "National Football League Division 3",
@@ -2509,14 +2509,14 @@
 "round": "Round 6",
 "home": {
 "id": null,
-"name": null
+"name": "Clare"
 },
 "away": {
 "id": null,
-"name": null
+"name": "Fermanagh"
 },
-"venueId": "86c49f73-0cfd-4d2e-8a31-0f3ba9c58707",
-"venue": "TBC",
+"venueId": null,
+"venue": null,
 "result": false,
 "score": null,
 "tickets": null,
@@ -2524,10 +2524,10 @@
 "url": "https://ladiesgaelic.ie/fixtures-results/upcoming-fixtures/"
 },
 {
-"id": "lgfa:2027-03-14T00:00:00+00:00|National Football League Division 3|Round 6|None|None#1",
-"date": "2027-03-14T00:00:00+00:00",
-"time": null,
-"tbc": true,
+"id": "lgfa:2027-03-14T14:00:00+00:00|National Football League Division 3|Round 6|Leitrim|Roscommon",
+"date": "2027-03-14T14:00:00+00:00",
+"time": "14:00",
+"tbc": false,
 "status": "active",
 "sport": "Ladies' Football",
 "competition": "National Football League Division 3",
@@ -2537,14 +2537,14 @@
 "round": "Round 6",
 "home": {
 "id": null,
-"name": null
+"name": "Leitrim"
 },
 "away": {
 "id": null,
-"name": null
+"name": "Roscommon"
 },
-"venueId": "86c49f73-0cfd-4d2e-8a31-0f3ba9c58707",
-"venue": "TBC",
+"venueId": null,
+"venue": null,
 "result": false,
 "score": null,
 "tickets": null,
@@ -2552,10 +2552,10 @@
 "url": "https://ladiesgaelic.ie/fixtures-results/upcoming-fixtures/"
 },
 {
-"id": "lgfa:2027-03-14T00:00:00+00:00|National Football League Division 3|Round 6|None|None#2",
-"date": "2027-03-14T00:00:00+00:00",
-"time": null,
-"tbc": true,
+"id": "lgfa:2027-03-14T14:00:00+00:00|National Football League Division 3|Round 6|Westmeath|Down",
+"date": "2027-03-14T14:00:00+00:00",
+"time": "14:00",
+"tbc": false,
 "status": "active",
 "sport": "Ladies' Football",
 "competition": "National Football League Division 3",
@@ -2565,14 +2565,14 @@
 "round": "Round 6",
 "home": {
 "id": null,
-"name": null
+"name": "Westmeath"
 },
 "away": {
 "id": null,
-"name": null
+"name": "Down"
 },
-"venueId": "86c49f73-0cfd-4d2e-8a31-0f3ba9c58707",
-"venue": "TBC",
+"venueId": null,
+"venue": null,
 "result": false,
 "score": null,
 "tickets": null,
@@ -2580,10 +2580,10 @@
 "url": "https://ladiesgaelic.ie/fixtures-results/upcoming-fixtures/"
 },
 {
-"id": "lgfa:2027-03-14T00:00:00+00:00|National Football League Division 3|Round 6|None|None#3",
-"date": "2027-03-14T00:00:00+00:00",
-"time": null,
-"tbc": true,
+"id": "lgfa:2027-03-14T14:00:00+00:00|National Football League Division 3|Round 6|Wexford|Carlow",
+"date": "2027-03-14T14:00:00+00:00",
+"time": "14:00",
+"tbc": false,
 "status": "active",
 "sport": "Ladies' Football",
 "competition": "National Football League Division 3",
@@ -2593,14 +2593,14 @@
 "round": "Round 6",
 "home": {
 "id": null,
-"name": null
+"name": "Wexford"
 },
 "away": {
 "id": null,
-"name": null
+"name": "Carlow"
 },
-"venueId": "86c49f73-0cfd-4d2e-8a31-0f3ba9c58707",
-"venue": "TBC",
+"venueId": null,
+"venue": null,
 "result": false,
 "score": null,
 "tickets": null,
@@ -2608,10 +2608,10 @@
 "url": "https://ladiesgaelic.ie/fixtures-results/upcoming-fixtures/"
 },
 {
-"id": "lgfa:2027-03-20T00:00:00+00:00|National Football League Division 1|Round 7|None|None",
-"date": "2027-03-20T00:00:00+00:00",
-"time": null,
-"tbc": true,
+"id": "lgfa:2027-03-20T14:00:00+00:00|National Football League Division 1|Round 7|Armagh|Meath",
+"date": "2027-03-20T14:00:00+00:00",
+"time": "14:00",
+"tbc": false,
 "status": "active",
 "sport": "Ladies' Football",
 "competition": "National Football League Division 1",
@@ -2621,14 +2621,14 @@
 "round": "Round 7",
 "home": {
 "id": null,
-"name": null
+"name": "Armagh"
 },
 "away": {
 "id": null,
-"name": null
+"name": "Meath"
 },
-"venueId": "86c49f73-0cfd-4d2e-8a31-0f3ba9c58707",
-"venue": "TBC",
+"venueId": null,
+"venue": null,
 "result": false,
 "score": null,
 "tickets": null,
@@ -2636,10 +2636,10 @@
 "url": "https://ladiesgaelic.ie/fixtures-results/upcoming-fixtures/"
 },
 {
-"id": "lgfa:2027-03-20T00:00:00+00:00|National Football League Division 1|Round 7|None|None#1",
-"date": "2027-03-20T00:00:00+00:00",
-"time": null,
-"tbc": true,
+"id": "lgfa:2027-03-20T14:00:00+00:00|National Football League Division 1|Round 7|Cork|Cavan",
+"date": "2027-03-20T14:00:00+00:00",
+"time": "14:00",
+"tbc": false,
 "status": "active",
 "sport": "Ladies' Football",
 "competition": "National Football League Division 1",
@@ -2649,67 +2649,11 @@
 "round": "Round 7",
 "home": {
 "id": null,
-"name": null
+"name": "Cork"
 },
 "away": {
 "id": null,
-"name": null
-},
-"venueId": "86c49f73-0cfd-4d2e-8a31-0f3ba9c58707",
-"venue": "TBC",
-"result": false,
-"score": null,
-"tickets": null,
-"tv": null,
-"url": "https://ladiesgaelic.ie/fixtures-results/upcoming-fixtures/"
-},
-{
-"id": "lgfa:2027-03-20T00:00:00+00:00|National Football League Division 1|Round 7|None|None#2",
-"date": "2027-03-20T00:00:00+00:00",
-"time": null,
-"tbc": true,
-"status": "active",
-"sport": "Ladies' Football",
-"competition": "National Football League Division 1",
-"competitionId": null,
-"rank": null,
-"group": null,
-"round": "Round 7",
-"home": {
-"id": null,
-"name": null
-},
-"away": {
-"id": null,
-"name": null
-},
-"venueId": "86c49f73-0cfd-4d2e-8a31-0f3ba9c58707",
-"venue": "TBC",
-"result": false,
-"score": null,
-"tickets": null,
-"tv": null,
-"url": "https://ladiesgaelic.ie/fixtures-results/upcoming-fixtures/"
-},
-{
-"id": "lgfa:2027-03-20T00:00:00+00:00|National Football League Division 1|Round 7|None|None#3",
-"date": "2027-03-20T00:00:00+00:00",
-"time": null,
-"tbc": true,
-"status": "active",
-"sport": "Ladies' Football",
-"competition": "National Football League Division 1",
-"competitionId": null,
-"rank": null,
-"group": null,
-"round": "Round 7",
-"home": {
-"id": null,
-"name": null
-},
-"away": {
-"id": null,
-"name": null
+"name": "Cavan"
 },
 "venueId": "lgfa-cloughduv-gaa",
 "venue": "Cloughduv GAA",
@@ -2720,10 +2664,66 @@
 "url": "https://ladiesgaelic.ie/fixtures-results/upcoming-fixtures/"
 },
 {
-"id": "lgfa:2027-03-21T00:00:00+00:00|National Football League Division 2|Round 7|None|None",
-"date": "2027-03-21T00:00:00+00:00",
-"time": null,
-"tbc": true,
+"id": "lgfa:2027-03-20T14:00:00+00:00|National Football League Division 1|Round 7|Donegal|Kerry",
+"date": "2027-03-20T14:00:00+00:00",
+"time": "14:00",
+"tbc": false,
+"status": "active",
+"sport": "Ladies' Football",
+"competition": "National Football League Division 1",
+"competitionId": null,
+"rank": null,
+"group": null,
+"round": "Round 7",
+"home": {
+"id": null,
+"name": "Donegal"
+},
+"away": {
+"id": null,
+"name": "Kerry"
+},
+"venueId": null,
+"venue": null,
+"result": false,
+"score": null,
+"tickets": null,
+"tv": null,
+"url": "https://ladiesgaelic.ie/fixtures-results/upcoming-fixtures/"
+},
+{
+"id": "lgfa:2027-03-20T14:00:00+00:00|National Football League Division 1|Round 7|Galway|Waterford",
+"date": "2027-03-20T14:00:00+00:00",
+"time": "14:00",
+"tbc": false,
+"status": "active",
+"sport": "Ladies' Football",
+"competition": "National Football League Division 1",
+"competitionId": null,
+"rank": null,
+"group": null,
+"round": "Round 7",
+"home": {
+"id": null,
+"name": "Galway"
+},
+"away": {
+"id": null,
+"name": "Waterford"
+},
+"venueId": null,
+"venue": null,
+"result": false,
+"score": null,
+"tickets": null,
+"tv": null,
+"url": "https://ladiesgaelic.ie/fixtures-results/upcoming-fixtures/"
+},
+{
+"id": "lgfa:2027-03-21T14:00:00+00:00|National Football League Division 2|Round 7|Antrim|Louth",
+"date": "2027-03-21T14:00:00+00:00",
+"time": "14:00",
+"tbc": false,
 "status": "active",
 "sport": "Ladies' Football",
 "competition": "National Football League Division 2",
@@ -2733,14 +2733,14 @@
 "round": "Round 7",
 "home": {
 "id": null,
-"name": null
+"name": "Antrim"
 },
 "away": {
 "id": null,
-"name": null
+"name": "Louth"
 },
-"venueId": "86c49f73-0cfd-4d2e-8a31-0f3ba9c58707",
-"venue": "TBC",
+"venueId": null,
+"venue": null,
 "result": false,
 "score": null,
 "tickets": null,
@@ -2748,10 +2748,10 @@
 "url": "https://ladiesgaelic.ie/fixtures-results/upcoming-fixtures/"
 },
 {
-"id": "lgfa:2027-03-21T00:00:00+00:00|National Football League Division 2|Round 7|None|None#1",
-"date": "2027-03-21T00:00:00+00:00",
-"time": null,
-"tbc": true,
+"id": "lgfa:2027-03-21T14:00:00+00:00|National Football League Division 2|Round 7|Dublin|Tyrone",
+"date": "2027-03-21T14:00:00+00:00",
+"time": "14:00",
+"tbc": false,
 "status": "active",
 "sport": "Ladies' Football",
 "competition": "National Football League Division 2",
@@ -2761,14 +2761,14 @@
 "round": "Round 7",
 "home": {
 "id": null,
-"name": null
+"name": "Dublin"
 },
 "away": {
 "id": null,
-"name": null
+"name": "Tyrone"
 },
-"venueId": "86c49f73-0cfd-4d2e-8a31-0f3ba9c58707",
-"venue": "TBC",
+"venueId": null,
+"venue": null,
 "result": false,
 "score": null,
 "tickets": null,
@@ -2776,10 +2776,10 @@
 "url": "https://ladiesgaelic.ie/fixtures-results/upcoming-fixtures/"
 },
 {
-"id": "lgfa:2027-03-21T00:00:00+00:00|National Football League Division 2|Round 7|None|None#2",
-"date": "2027-03-21T00:00:00+00:00",
-"time": null,
-"tbc": true,
+"id": "lgfa:2027-03-21T14:00:00+00:00|National Football League Division 2|Round 7|Monaghan|Kildare",
+"date": "2027-03-21T14:00:00+00:00",
+"time": "14:00",
+"tbc": false,
 "status": "active",
 "sport": "Ladies' Football",
 "competition": "National Football League Division 2",
@@ -2789,14 +2789,14 @@
 "round": "Round 7",
 "home": {
 "id": null,
-"name": null
+"name": "Monaghan"
 },
 "away": {
 "id": null,
-"name": null
+"name": "Kildare"
 },
-"venueId": "86c49f73-0cfd-4d2e-8a31-0f3ba9c58707",
-"venue": "TBC",
+"venueId": null,
+"venue": null,
 "result": false,
 "score": null,
 "tickets": null,
@@ -2804,10 +2804,10 @@
 "url": "https://ladiesgaelic.ie/fixtures-results/upcoming-fixtures/"
 },
 {
-"id": "lgfa:2027-03-21T00:00:00+00:00|National Football League Division 2|Round 7|None|None#3",
-"date": "2027-03-21T00:00:00+00:00",
-"time": null,
-"tbc": true,
+"id": "lgfa:2027-03-21T14:00:00+00:00|National Football League Division 2|Round 7|Tipperary|Mayo",
+"date": "2027-03-21T14:00:00+00:00",
+"time": "14:00",
+"tbc": false,
 "status": "active",
 "sport": "Ladies' Football",
 "competition": "National Football League Division 2",
@@ -2817,14 +2817,14 @@
 "round": "Round 7",
 "home": {
 "id": null,
-"name": null
+"name": "Tipperary"
 },
 "away": {
 "id": null,
-"name": null
+"name": "Mayo"
 },
-"venueId": "86c49f73-0cfd-4d2e-8a31-0f3ba9c58707",
-"venue": "TBC",
+"venueId": null,
+"venue": null,
 "result": false,
 "score": null,
 "tickets": null,
@@ -2832,10 +2832,10 @@
 "url": "https://ladiesgaelic.ie/fixtures-results/upcoming-fixtures/"
 },
 {
-"id": "lgfa:2027-03-21T00:00:00+00:00|National Football League Division 3|Round 7|None|None",
-"date": "2027-03-21T00:00:00+00:00",
-"time": null,
-"tbc": true,
+"id": "lgfa:2027-03-21T14:00:00+00:00|National Football League Division 3|Round 7|Carlow|Leitrim",
+"date": "2027-03-21T14:00:00+00:00",
+"time": "14:00",
+"tbc": false,
 "status": "active",
 "sport": "Ladies' Football",
 "competition": "National Football League Division 3",
@@ -2845,14 +2845,14 @@
 "round": "Round 7",
 "home": {
 "id": null,
-"name": null
+"name": "Carlow"
 },
 "away": {
 "id": null,
-"name": null
+"name": "Leitrim"
 },
-"venueId": "86c49f73-0cfd-4d2e-8a31-0f3ba9c58707",
-"venue": "TBC",
+"venueId": null,
+"venue": null,
 "result": false,
 "score": null,
 "tickets": null,
@@ -2860,10 +2860,10 @@
 "url": "https://ladiesgaelic.ie/fixtures-results/upcoming-fixtures/"
 },
 {
-"id": "lgfa:2027-03-21T00:00:00+00:00|National Football League Division 3|Round 7|None|None#1",
-"date": "2027-03-21T00:00:00+00:00",
-"time": null,
-"tbc": true,
+"id": "lgfa:2027-03-21T14:00:00+00:00|National Football League Division 3|Round 7|Down|Fermanagh",
+"date": "2027-03-21T14:00:00+00:00",
+"time": "14:00",
+"tbc": false,
 "status": "active",
 "sport": "Ladies' Football",
 "competition": "National Football League Division 3",
@@ -2873,14 +2873,14 @@
 "round": "Round 7",
 "home": {
 "id": null,
-"name": null
+"name": "Down"
 },
 "away": {
 "id": null,
-"name": null
+"name": "Fermanagh"
 },
-"venueId": "86c49f73-0cfd-4d2e-8a31-0f3ba9c58707",
-"venue": "TBC",
+"venueId": null,
+"venue": null,
 "result": false,
 "score": null,
 "tickets": null,
@@ -2888,10 +2888,10 @@
 "url": "https://ladiesgaelic.ie/fixtures-results/upcoming-fixtures/"
 },
 {
-"id": "lgfa:2027-03-21T00:00:00+00:00|National Football League Division 3|Round 7|None|None#2",
-"date": "2027-03-21T00:00:00+00:00",
-"time": null,
-"tbc": true,
+"id": "lgfa:2027-03-21T14:00:00+00:00|National Football League Division 3|Round 7|Roscommon|Clare",
+"date": "2027-03-21T14:00:00+00:00",
+"time": "14:00",
+"tbc": false,
 "status": "active",
 "sport": "Ladies' Football",
 "competition": "National Football League Division 3",
@@ -2901,14 +2901,14 @@
 "round": "Round 7",
 "home": {
 "id": null,
-"name": null
+"name": "Roscommon"
 },
 "away": {
 "id": null,
-"name": null
+"name": "Clare"
 },
-"venueId": "86c49f73-0cfd-4d2e-8a31-0f3ba9c58707",
-"venue": "TBC",
+"venueId": null,
+"venue": null,
 "result": false,
 "score": null,
 "tickets": null,
@@ -2916,10 +2916,10 @@
 "url": "https://ladiesgaelic.ie/fixtures-results/upcoming-fixtures/"
 },
 {
-"id": "lgfa:2027-03-21T00:00:00+00:00|National Football League Division 3|Round 7|None|None#3",
-"date": "2027-03-21T00:00:00+00:00",
-"time": null,
-"tbc": true,
+"id": "lgfa:2027-03-21T14:00:00+00:00|National Football League Division 3|Round 7|Westmeath|Wexford",
+"date": "2027-03-21T14:00:00+00:00",
+"time": "14:00",
+"tbc": false,
 "status": "active",
 "sport": "Ladies' Football",
 "competition": "National Football League Division 3",
@@ -2929,14 +2929,14 @@
 "round": "Round 7",
 "home": {
 "id": null,
-"name": null
+"name": "Westmeath"
 },
 "away": {
 "id": null,
-"name": null
+"name": "Wexford"
 },
-"venueId": "86c49f73-0cfd-4d2e-8a31-0f3ba9c58707",
-"venue": "TBC",
+"venueId": null,
+"venue": null,
 "result": false,
 "score": null,
 "tickets": null,

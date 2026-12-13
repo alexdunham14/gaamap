@@ -1,0 +1,6690 @@
+{
+"season": 2027,
+"source": "https://www.gaa.ie/fixtures-results",
+"fetched": "2026-12-13T22:43:55Z",
+"fixtures": [
+{
+"id": "3825e058-b5e8-4791-a77e-3365ee487a2b",
+"date": "2027-01-02T00:00:00+00:00",
+"time": "00:00:00",
+"tbc": true,
+"status": "active",
+"sport": "Football",
+"competition": "AIB GAA Football All-Ireland Intermediate Club Championship",
+"competitionId": "6c44af7a-bb4f-4528-a163-d99125996b1d",
+"rank": 999,
+"group": "IntermediateClubF",
+"round": "Semi-Final",
+"home": {
+"id": "2a34abd6-ebbd-7fcf-5a44-21229c942142",
+"name": "Connacht"
+},
+"away": {
+"id": "23c97e9c-b935-76e4-5d2f-eaf00d0e2140",
+"name": "Munster"
+},
+"venueId": null,
+"venue": null,
+"result": false,
+"score": null,
+"tickets": null,
+"tv": null,
+"url": "/football/aib-gaa-football-all-ireland-intermediate-club-championship/connacht-munster/3825e058-b5e8-4791-a77e-3365ee487a2b",
+"until": "2027-01-03T00:00:00+00:00"
+},
+{
+"id": "4d5c490e-b96a-4b3a-a3a5-1ca72c3e096e",
+"date": "2027-01-02T00:00:00+00:00",
+"time": "00:00:00",
+"tbc": true,
+"status": "active",
+"sport": "Football",
+"competition": "AIB GAA Football All-Ireland Intermediate Club Championship",
+"competitionId": "6c44af7a-bb4f-4528-a163-d99125996b1d",
+"rank": 999,
+"group": "IntermediateClubF",
+"round": "Semi-Final",
+"home": {
+"id": "5d6646aa-d9bc-c0be-55b2-c82f69752141",
+"name": "Leinster"
+},
+"away": {
+"id": "37d097ca-f129-9d9a-a79c-2c2b843d2139",
+"name": "Ulster"
+},
+"venueId": null,
+"venue": null,
+"result": false,
+"score": null,
+"tickets": null,
+"tv": null,
+"url": "/football/aib-gaa-football-all-ireland-intermediate-club-championship/leinster-ulster/4d5c490e-b96a-4b3a-a3a5-1ca72c3e096e",
+"until": "2027-01-03T00:00:00+00:00"
+},
+{
+"id": "0271bb57-e2c8-4e0a-b030-931b91b00c71",
+"date": "2027-01-02T00:00:00+00:00",
+"time": "00:00:00",
+"tbc": true,
+"status": "active",
+"sport": "Football",
+"competition": "AIB GAA Football All-Ireland Junior Club Championship",
+"competitionId": "54191b7e-49ea-4d16-a712-931041494bf0",
+"rank": 999,
+"group": "JuniorClubF",
+"round": "Semi-Final",
+"home": {
+"id": "5d6646aa-d9bc-c0be-55b2-c82f69752141",
+"name": "Leinster"
+},
+"away": {
+"id": "6786f3c6-2fbf-9021-694f-6e51cc071452",
+"name": "Drumhowan"
+},
+"venueId": null,
+"venue": null,
+"result": false,
+"score": null,
+"tickets": null,
+"tv": null,
+"url": "/football/aib-gaa-football-all-ireland-junior-club-championship/leinster-drumhowan/0271bb57-e2c8-4e0a-b030-931b91b00c71",
+"until": "2027-01-03T00:00:00+00:00"
+},
+{
+"id": "34d5386b-73ff-4693-8528-020eef8733cf",
+"date": "2027-01-02T00:00:00+00:00",
+"time": "00:00:00",
+"tbc": true,
+"status": "active",
+"sport": "Football",
+"competition": "AIB GAA Football All-Ireland Junior Club Championship",
+"competitionId": "54191b7e-49ea-4d16-a712-931041494bf0",
+"rank": 999,
+"group": "JuniorClubF",
+"round": "Semi-Final",
+"home": {
+"id": "2a34abd6-ebbd-7fcf-5a44-21229c942142",
+"name": "Connacht"
+},
+"away": {
+"id": "23c97e9c-b935-76e4-5d2f-eaf00d0e2140",
+"name": "Munster"
+},
+"venueId": null,
+"venue": null,
+"result": false,
+"score": null,
+"tickets": null,
+"tv": null,
+"url": "/football/aib-gaa-football-all-ireland-junior-club-championship/connacht-munster/34d5386b-73ff-4693-8528-020eef8733cf",
+"until": "2027-01-03T00:00:00+00:00"
+},
+{
+"id": "54b8292a-66dc-454b-9280-a2545d2f8f85",
+"date": "2027-01-03T13:30:00+00:00",
+"time": "13:30:00",
+"tbc": false,
+"status": "active",
+"sport": "Football",
+"competition": "AIB GAA Football All-Ireland Senior Club Championship",
+"competitionId": "935130c5-62c4-4452-a4cf-c217681f9cb6",
+"rank": 999,
+"group": "SeniorClubF",
+"round": "Semi-Final",
+"home": {
+"id": "e74c0d42-b443-3905-293a-ab661fcf1918",
+"name": "Salthill-Knocknacarra"
+},
+"away": {
+"id": "f3b7e5d3-eb07-4cde-5b76-e26bc0fb2812",
+"name": "Nemo Rangers"
+},
+"venueId": "aaafd3e2-bc96-412f-a9d9-00da90bf67e3",
+"venue": "TUS Gaelic Grounds",
+"result": false,
+"score": null,
+"tickets": null,
+"tv": "TG4",
+"url": "/football/aib-gaa-football-all-ireland-senior-club-championship/salthill-knocknacarra-nemo-rangers/54b8292a-66dc-454b-9280-a2545d2f8f85"
+},
+{
+"id": "4d2db8bc-bbae-46ad-8f22-89b0cf49b8a3",
+"date": "2027-01-03T15:30:00+00:00",
+"time": "15:30:00",
+"tbc": false,
+"status": "active",
+"sport": "Football",
+"competition": "AIB GAA Football All-Ireland Senior Club Championship",
+"competitionId": "935130c5-62c4-4452-a4cf-c217681f9cb6",
+"rank": 999,
+"group": "SeniorClubF",
+"round": "Semi-Final",
+"home": {
+"id": "d9731321-ef4e-063e-bbee-79298fa31398",
+"name": "Crossmaglen Rangers"
+},
+"away": {
+"id": "17eb7ecc-4c38-e470-5361-cccd903a2914",
+"name": "Cuala GAC"
+},
+"venueId": "edb4d5a9-2ef6-4bec-92cd-2d4dfde3895c",
+"venue": "Kingspan Breffni, Cavan",
+"result": false,
+"score": null,
+"tickets": null,
+"tv": "TG4",
+"url": "/football/aib-gaa-football-all-ireland-senior-club-championship/crossmaglen-rangers-cuala-gac/4d2db8bc-bbae-46ad-8f22-89b0cf49b8a3"
+},
+{
+"id": "16ac969d-7f24-451f-9bcc-7e0cdd67b455",
+"date": "2027-01-09T00:00:00+00:00",
+"time": "00:00:00",
+"tbc": true,
+"status": "active",
+"sport": "Hurling",
+"competition": "AIB GAA Hurling All-Ireland Intermediate Club Championship",
+"competitionId": "55e4831f-8cc4-4c22-bf90-b0b352d849ca",
+"rank": 999,
+"group": "IntermediateClubH",
+"round": "Final",
+"home": {
+"id": "00000000-0000-0000-0000-000000000000",
+"name": "Semi-Final Winner"
+},
+"away": {
+"id": "00000000-0000-0000-0000-000000000000",
+"name": "Semi-Final Winner"
+},
+"venueId": "7f4b346c-7c3c-4e1e-9de1-2ce262fb69fc",
+"venue": "Páirc an Chrócaigh",
+"result": false,
+"score": null,
+"tickets": null,
+"tv": null,
+"url": "/hurling/aib-gaa-hurling-all-ireland-intermediate-club-championship/semi-final-winner-semi-final-winner/16ac969d-7f24-451f-9bcc-7e0cdd67b455",
+"until": "2027-01-10T00:00:00+00:00"
+},
+{
+"id": "b39c3ebc-c87f-46be-928e-9f43236780ca",
+"date": "2027-01-09T00:00:00+00:00",
+"time": "00:00:00",
+"tbc": true,
+"status": "active",
+"sport": "Hurling",
+"competition": "AIB GAA Hurling All-Ireland Junior Club Championship",
+"competitionId": "d8daaedf-5ce5-4265-9985-9aa9d36c8c29",
+"rank": 999,
+"group": "JuniorClubH",
+"round": "Final",
+"home": {
+"id": "00000000-0000-0000-0000-000000000000",
+"name": "Semi-Final Winner"
+},
+"away": {
+"id": "00000000-0000-0000-0000-000000000000",
+"name": "Semi-Final Winner"
+},
+"venueId": "7f4b346c-7c3c-4e1e-9de1-2ce262fb69fc",
+"venue": "Páirc an Chrócaigh",
+"result": false,
+"score": null,
+"tickets": null,
+"tv": null,
+"url": "/hurling/aib-gaa-hurling-all-ireland-junior-club-championship/semi-final-winner-semi-final-winner/b39c3ebc-c87f-46be-928e-9f43236780ca",
+"until": "2027-01-10T00:00:00+00:00"
+},
+{
+"id": "fe466c73-c579-49f6-9a6c-5ad71b559635",
+"date": "2027-01-16T00:00:00+00:00",
+"time": "00:00:00",
+"tbc": true,
+"status": "active",
+"sport": "Football",
+"competition": "AIB GAA Football All-Ireland Intermediate Club Championship",
+"competitionId": "6c44af7a-bb4f-4528-a163-d99125996b1d",
+"rank": 999,
+"group": "IntermediateClubF",
+"round": "Final",
+"home": {
+"id": "00000000-0000-0000-0000-000000000000",
+"name": "Semi-Final Winner"
+},
+"away": {
+"id": "00000000-0000-0000-0000-000000000000",
+"name": "Semi-Final Winner"
+},
+"venueId": "7f4b346c-7c3c-4e1e-9de1-2ce262fb69fc",
+"venue": "Páirc an Chrócaigh",
+"result": false,
+"score": null,
+"tickets": null,
+"tv": null,
+"url": "/football/aib-gaa-football-all-ireland-intermediate-club-championship/semi-final-winner-semi-final-winner/fe466c73-c579-49f6-9a6c-5ad71b559635",
+"until": "2027-01-17T00:00:00+00:00"
+},
+{
+"id": "3d0368d3-0d34-49c1-bf6f-b7888ddb81a3",
+"date": "2027-01-16T00:00:00+00:00",
+"time": "00:00:00",
+"tbc": true,
+"status": "active",
+"sport": "Football",
+"competition": "AIB GAA Football All-Ireland Junior Club Championship",
+"competitionId": "54191b7e-49ea-4d16-a712-931041494bf0",
+"rank": 999,
+"group": "JuniorClubF",
+"round": "Final",
+"home": {
+"id": "00000000-0000-0000-0000-000000000000",
+"name": "Semi-Final Winner"
+},
+"away": {
+"id": "00000000-0000-0000-0000-000000000000",
+"name": "Semi-Final Winner"
+},
+"venueId": "7f4b346c-7c3c-4e1e-9de1-2ce262fb69fc",
+"venue": "Páirc an Chrócaigh",
+"result": false,
+"score": null,
+"tickets": null,
+"tv": null,
+"url": "/football/aib-gaa-football-all-ireland-junior-club-championship/semi-final-winner-semi-final-winner/3d0368d3-0d34-49c1-bf6f-b7888ddb81a3",
+"until": "2027-01-17T00:00:00+00:00"
+},
+{
+"id": "b7f85aae-0bd6-4c2e-9603-86b338d6ebe3",
+"date": "2027-01-16T00:00:00+00:00",
+"time": "00:00:00",
+"tbc": true,
+"status": "active",
+"sport": "Football",
+"competition": "AIB GAA Football All-Ireland Senior Club Championship",
+"competitionId": "935130c5-62c4-4452-a4cf-c217681f9cb6",
+"rank": 999,
+"group": "SeniorClubF",
+"round": "Final",
+"home": {
+"id": "00000000-0000-0000-0000-000000000000",
+"name": "Semi-Final Winner"
+},
+"away": {
+"id": "00000000-0000-0000-0000-000000000000",
+"name": "Semi-Final Winner"
+},
+"venueId": "7f4b346c-7c3c-4e1e-9de1-2ce262fb69fc",
+"venue": "Páirc an Chrócaigh",
+"result": false,
+"score": null,
+"tickets": null,
+"tv": null,
+"url": "/football/aib-gaa-football-all-ireland-senior-club-championship/semi-final-winner-semi-final-winner/b7f85aae-0bd6-4c2e-9603-86b338d6ebe3",
+"until": "2027-01-17T00:00:00+00:00"
+},
+{
+"id": "c6f24d74-9d7c-4b72-b732-f98758b69584",
+"date": "2027-01-16T00:00:00+00:00",
+"time": "00:00:00",
+"tbc": true,
+"status": "active",
+"sport": "Hurling",
+"competition": "AIB GAA Hurling All-Ireland Senior Club Championship",
+"competitionId": "73b3d935-11e7-45c8-8c83-cab15a08d90b",
+"rank": 999,
+"group": "SeniorClubH",
+"round": "Final",
+"home": {
+"id": "00000000-0000-0000-0000-000000000000",
+"name": "Semi-Final Winner"
+},
+"away": {
+"id": "00000000-0000-0000-0000-000000000000",
+"name": "Semi-Final Winner"
+},
+"venueId": "7f4b346c-7c3c-4e1e-9de1-2ce262fb69fc",
+"venue": "Páirc an Chrócaigh",
+"result": false,
+"score": null,
+"tickets": null,
+"tv": null,
+"url": "/hurling/aib-gaa-hurling-all-ireland-senior-club-championship/semi-final-winner-semi-final-winner/c6f24d74-9d7c-4b72-b732-f98758b69584",
+"until": "2027-01-17T00:00:00+00:00"
+},
+{
+"id": "4262494a-32e0-4f3c-8354-e00356372407",
+"date": "2027-01-23T13:00:00+00:00",
+"time": "13:00:00",
+"tbc": false,
+"status": "active",
+"sport": "Hurling",
+"competition": "Allianz Hurling League Roinn 2",
+"competitionId": "7379cc86-e152-46d8-af24-da3456b89e47",
+"rank": 165,
+"group": "AHL2",
+"round": "Round 1",
+"home": {
+"id": "7bc1ec1d-9c34-2635-7e69-acd5bf322173",
+"name": "Carlow"
+},
+"away": {
+"id": "7ba6d33c-373f-ea56-b725-8003b16c3763",
+"name": "London"
+},
+"venueId": "64f31b44-f357-4eb5-8ea7-3e2548876567",
+"venue": "Netwatch Cullen Park, Carlow",
+"result": false,
+"score": null,
+"tickets": null,
+"tv": null,
+"url": "/hurling/allianz-hurling-league-roinn-2/carlow-london/4262494a-32e0-4f3c-8354-e00356372407"
+},
+{
+"id": "a516bdc3-90d5-4b89-b4d1-db40daaa0d20",
+"date": "2027-01-23T14:00:00+00:00",
+"time": "14:00:00",
+"tbc": false,
+"status": "active",
+"sport": "Football",
+"competition": "Allianz Football League Roinn 4",
+"competitionId": "2d90e52a-5a67-4510-a448-4936d3b10a1c",
+"rank": 7,
+"group": "AFL4",
+"round": "Round 1",
+"home": {
+"id": "0d73a250-92e5-c1c9-769a-9f3255ca2147",
+"name": "Waterford"
+},
+"away": {
+"id": "ddd9dda6-bfaf-0bb1-525a-8a27c3ee2159",
+"name": "Leitrim"
+},
+"venueId": "6c6b943a-a494-4fb8-93d6-2819ac9828ff",
+"venue": "Cappoquin Logistics Fraher Field",
+"result": false,
+"score": null,
+"tickets": null,
+"tv": null,
+"url": "/football/allianz-football-league-roinn-4/waterford-leitrim/a516bdc3-90d5-4b89-b4d1-db40daaa0d20"
+},
+{
+"id": "f75f062d-e777-4c70-98b0-8af1a700c2fb",
+"date": "2027-01-23T14:00:00+00:00",
+"time": "14:00:00",
+"tbc": false,
+"status": "active",
+"sport": "Football",
+"competition": "Allianz Football League Roinn 4",
+"competitionId": "2d90e52a-5a67-4510-a448-4936d3b10a1c",
+"rank": 7,
+"group": "AFL4",
+"round": "Round 1",
+"home": {
+"id": "7dc1c765-3ac4-2a05-642a-667959c12144",
+"name": "Wicklow"
+},
+"away": {
+"id": "697e382c-fd25-b07a-3e62-275d3ee12158",
+"name": "Limerick"
+},
+"venueId": "fa801c2c-f75c-4ba0-b8e7-f0dbd257f109",
+"venue": "Echelon Park, Aughrim",
+"result": false,
+"score": null,
+"tickets": null,
+"tv": null,
+"url": "/football/allianz-football-league-roinn-4/wicklow-limerick/f75f062d-e777-4c70-98b0-8af1a700c2fb"
+},
+{
+"id": "7bfac7c4-0a86-49c3-a806-f1e1b52a1ad2",
+"date": "2027-01-23T14:00:00+00:00",
+"time": "14:00:00",
+"tbc": false,
+"status": "active",
+"sport": "Hurling",
+"competition": "Allianz Hurling League Roinn 1B",
+"competitionId": "df54e046-c8b5-4758-9fb2-622a1f48bbda",
+"rank": 9,
+"group": "AHL1B",
+"round": "Round 1",
+"home": {
+"id": "1819932f-f5cf-474f-4f19-e7c702462160",
+"name": "Laois"
+},
+"away": {
+"id": "211c1e0b-83b9-c69f-a9c4-bdede2032175",
+"name": "Antrim"
+},
+"venueId": "8f8eb74b-df7e-438d-8c73-119ebde8b3c3",
+"venue": "Laois Hire O'Moore Park, Portlaoise",
+"result": false,
+"score": null,
+"tickets": null,
+"tv": null,
+"url": "/hurling/allianz-hurling-league-roinn-1b/laois-antrim/7bfac7c4-0a86-49c3-a806-f1e1b52a1ad2"
+},
+{
+"id": "2abd14bb-56c4-48f6-a181-fa460a1e0d8b",
+"date": "2027-01-23T14:00:00+00:00",
+"time": "14:00:00",
+"tbc": false,
+"status": "active",
+"sport": "Hurling",
+"competition": "Allianz Hurling League Roinn 3",
+"competitionId": "b7c91fb2-40de-4fd4-8992-a045183f68d3",
+"rank": 169,
+"group": "AHL3",
+"round": "Round 1",
+"home": {
+"id": "e21e4e58-ad9a-b56e-8a46-34046da92148",
+"name": "Tyrone"
+},
+"away": {
+"id": "24917db1-5c4e-37e4-2186-6448c9ab2150",
+"name": "Sligo"
+},
+"venueId": "8a2549df-2028-44f4-ae8e-abb54bb1e1b1",
+"venue": "Garvaghey",
+"result": false,
+"score": null,
+"tickets": null,
+"tv": null,
+"url": "/hurling/allianz-hurling-league-roinn-3/tyrone-sligo/2abd14bb-56c4-48f6-a181-fa460a1e0d8b"
+},
+{
+"id": "31d64491-b001-4069-b358-c13f05ce11b8",
+"date": "2027-01-23T14:00:00+00:00",
+"time": "14:00:00",
+"tbc": false,
+"status": "active",
+"sport": "Hurling",
+"competition": "Allianz Hurling League Roinn 3",
+"competitionId": "b7c91fb2-40de-4fd4-8992-a045183f68d3",
+"rank": 169,
+"group": "AHL3",
+"round": "Round 1",
+"home": {
+"id": "d5425997-94c1-cf06-7d90-638b5d392157",
+"name": "Longford"
+},
+"away": {
+"id": "a381c2c3-5c91-57f6-b67f-d07d5a202155",
+"name": "Mayo"
+},
+"venueId": "6bfe97a8-c7be-496c-80d4-e8eff5366b15",
+"venue": "Glennon Brother's Pearse Park",
+"result": false,
+"score": null,
+"tickets": null,
+"tv": null,
+"url": "/hurling/allianz-hurling-league-roinn-3/longford-mayo/31d64491-b001-4069-b358-c13f05ce11b8"
+},
+{
+"id": "4fc565c8-4d90-4e9e-9d03-456919c8bc89",
+"date": "2027-01-23T14:00:00+00:00",
+"time": "14:00:00",
+"tbc": false,
+"status": "active",
+"sport": "Hurling",
+"competition": "Allianz Hurling League Roinn 3",
+"competitionId": "b7c91fb2-40de-4fd4-8992-a045183f68d3",
+"rank": 169,
+"group": "AHL3",
+"round": "Round 1",
+"home": {
+"id": "350db081-a661-5252-3535-4dd3e19b2151",
+"name": "Roscommon"
+},
+"away": {
+"id": "ee26fc66-b136-9c76-2533-3bedafbf2156",
+"name": "Louth"
+},
+"venueId": "f3b4ccda-1604-4b16-b8b0-8796246fad50",
+"venue": "King & Moffatt Dr. Hyde Park",
+"result": false,
+"score": null,
+"tickets": null,
+"tv": null,
+"url": "/hurling/allianz-hurling-league-roinn-3/roscommon-louth/4fc565c8-4d90-4e9e-9d03-456919c8bc89"
+},
+{
+"id": "1f0dbcd8-291a-4c4d-b51f-7c9aead3103d",
+"date": "2027-01-23T14:00:00+00:00",
+"time": "14:00:00",
+"tbc": false,
+"status": "active",
+"sport": "Hurling",
+"competition": "Allianz Hurling League Roinn 4",
+"competitionId": "fd74d094-6e82-44ea-81e3-cdd1d0c0256a",
+"rank": 171,
+"group": "AHL4",
+"round": "Round 1",
+"home": {
+"id": "ddd9dda6-bfaf-0bb1-525a-8a27c3ee2159",
+"name": "Leitrim"
+},
+"away": {
+"id": "9978b706-3e29-7d84-bb2a-c8e46c1c2172",
+"name": "Cavan"
+},
+"venueId": "e8fe6c11-9763-4cab-a721-6eea7112549f",
+"venue": "Heartland Credit Union Páirc Seán MacDiarmada",
+"result": false,
+"score": null,
+"tickets": null,
+"tv": null,
+"url": "/hurling/allianz-hurling-league-roinn-4/leitrim-cavan/1f0dbcd8-291a-4c4d-b51f-7c9aead3103d"
+},
+{
+"id": "7f5633e8-ffef-4cc3-b8fa-334352a9c14b",
+"date": "2027-01-23T14:30:00+00:00",
+"time": "14:30:00",
+"tbc": false,
+"status": "active",
+"sport": "Football",
+"competition": "Allianz Football League Roinn 2",
+"competitionId": "f5b655d4-99ce-4bb4-9ce2-418508550846",
+"rank": 7,
+"group": "AFL2",
+"round": "Round 1",
+"home": {
+"id": "ee26fc66-b136-9c76-2533-3bedafbf2156",
+"name": "Louth"
+},
+"away": {
+"id": "32e05616-c8ed-6594-63f9-af00b1422166",
+"name": "Dublin"
+},
+"venueId": "30740ae9-6270-4862-85de-89c50fe8aeb3",
+"venue": "Páirc Grattan, Inniskeen",
+"result": false,
+"score": null,
+"tickets": null,
+"tv": null,
+"url": "/football/allianz-football-league-roinn-2/louth-dublin/7f5633e8-ffef-4cc3-b8fa-334352a9c14b"
+},
+{
+"id": "3cb3f3c7-aa4a-4324-b9a3-bbcbccdc2fd6",
+"date": "2027-01-23T17:00:00+00:00",
+"time": "17:00:00",
+"tbc": false,
+"status": "active",
+"sport": "Football",
+"competition": "Allianz Football League Roinn 1",
+"competitionId": "174f5cac-eeeb-45e9-ae1c-5a3f1b00717d",
+"rank": 7,
+"group": "AFL1",
+"round": "Round 1",
+"home": {
+"id": "88a839f2-f6f1-4278-79fc-33ee4acf2170",
+"name": "Cork"
+},
+"away": {
+"id": "1e8c391a-bfde-9abe-a82d-75a2d6022154",
+"name": "Meath"
+},
+"venueId": "b9bd99d3-f4e4-4f47-8cba-bbe587eb37e5",
+"venue": "Páirc Uí Rinn",
+"result": false,
+"score": null,
+"tickets": null,
+"tv": null,
+"url": "/football/allianz-football-league-roinn-1/cork-meath/3cb3f3c7-aa4a-4324-b9a3-bbcbccdc2fd6"
+},
+{
+"id": "6f500246-a72f-4551-8b04-97a31fad2142",
+"date": "2027-01-23T17:00:00+00:00",
+"time": "17:00:00",
+"tbc": false,
+"status": "active",
+"sport": "Football",
+"competition": "Allianz Football League Roinn 1",
+"competitionId": "174f5cac-eeeb-45e9-ae1c-5a3f1b00717d",
+"rank": 7,
+"group": "AFL1",
+"round": "Round 1",
+"home": {
+"id": "a381c2c3-5c91-57f6-b67f-d07d5a202155",
+"name": "Mayo"
+},
+"away": {
+"id": "41e7637e-7b6a-9f27-a98b-84d3a1852168",
+"name": "Donegal"
+},
+"venueId": "a5650f69-1117-4df1-a64f-5e649e392a46",
+"venue": "Hastings Insurance MacHale Park, Castlebar",
+"result": false,
+"score": null,
+"tickets": null,
+"tv": null,
+"url": "/football/allianz-football-league-roinn-1/mayo-donegal/6f500246-a72f-4551-8b04-97a31fad2142"
+},
+{
+"id": "5c063cb8-55b8-4cde-ae70-475fcaebc17c",
+"date": "2027-01-23T18:00:00+00:00",
+"time": "18:00:00",
+"tbc": false,
+"status": "active",
+"sport": "Football",
+"competition": "Allianz Football League Roinn 1",
+"competitionId": "174f5cac-eeeb-45e9-ae1c-5a3f1b00717d",
+"rank": 7,
+"group": "AFL1",
+"round": "Round 1",
+"home": {
+"id": "d1a21da7-bca4-abff-8b0b-61b875972174",
+"name": "Armagh"
+},
+"away": {
+"id": "350db081-a661-5252-3535-4dd3e19b2151",
+"name": "Roscommon"
+},
+"venueId": "5f1167b6-0656-4f1c-894f-8c03e9d90378",
+"venue": "BOX-IT Athletic Grounds, Armagh",
+"result": false,
+"score": null,
+"tickets": null,
+"tv": null,
+"url": "/football/allianz-football-league-roinn-1/armagh-roscommon/5c063cb8-55b8-4cde-ae70-475fcaebc17c"
+},
+{
+"id": "3602a614-0d19-4acc-b707-156dac021a82",
+"date": "2027-01-23T18:00:00+00:00",
+"time": "18:00:00",
+"tbc": false,
+"status": "active",
+"sport": "Football",
+"competition": "Allianz Football League Roinn 2",
+"competitionId": "f5b655d4-99ce-4bb4-9ce2-418508550846",
+"rank": 7,
+"group": "AFL2",
+"round": "Round 1",
+"home": {
+"id": "bd0cc810-b580-b358-84bd-9df37c0e2169",
+"name": "Derry"
+},
+"away": {
+"id": "2596a54c-dbb5-55cf-d09c-d5d991da2167",
+"name": "Down"
+},
+"venueId": "dafc6d23-29ca-4e4b-abb1-422faa9c3bf9",
+"venue": "Find Insurance Owenbeg",
+"result": false,
+"score": null,
+"tickets": null,
+"tv": null,
+"url": "/football/allianz-football-league-roinn-2/derry-down/3602a614-0d19-4acc-b707-156dac021a82"
+},
+{
+"id": "cdca825e-567c-4ca7-85d0-90e6bec421e1",
+"date": "2027-01-23T18:00:00+00:00",
+"time": "18:00:00",
+"tbc": false,
+"status": "active",
+"sport": "Football",
+"competition": "Allianz Football League Roinn 2",
+"competitionId": "f5b655d4-99ce-4bb4-9ce2-418508550846",
+"rank": 7,
+"group": "AFL2",
+"round": "Round 1",
+"home": {
+"id": "9978b706-3e29-7d84-bb2a-c8e46c1c2172",
+"name": "Cavan"
+},
+"away": {
+"id": "e21e4e58-ad9a-b56e-8a46-34046da92148",
+"name": "Tyrone"
+},
+"venueId": "edb4d5a9-2ef6-4bec-92cd-2d4dfde3895c",
+"venue": "Kingspan Breffni, Cavan",
+"result": false,
+"score": null,
+"tickets": null,
+"tv": null,
+"url": "/football/allianz-football-league-roinn-2/cavan-tyrone/cdca825e-567c-4ca7-85d0-90e6bec421e1"
+},
+{
+"id": "8d97a571-f27e-416b-b245-3f8f9ed9df77",
+"date": "2027-01-23T18:00:00+00:00",
+"time": "18:00:00",
+"tbc": false,
+"status": "active",
+"sport": "Hurling",
+"competition": "Allianz Hurling League Roinn 1B",
+"competitionId": "df54e046-c8b5-4758-9fb2-622a1f48bbda",
+"rank": 9,
+"group": "AHL1B",
+"round": "Round 1",
+"home": {
+"id": "c182f930-a063-1705-7d31-c73bb2fe2145",
+"name": "Wexford"
+},
+"away": {
+"id": "a486cd07-e4ac-3d27-0571-622f4f312152",
+"name": "Offaly"
+},
+"venueId": "4fd1f27f-526d-4ffd-840c-c2f9f5cd20aa",
+"venue": "Chadwicks Wexford Park",
+"result": false,
+"score": null,
+"tickets": null,
+"tv": null,
+"url": "/hurling/allianz-hurling-league-roinn-1b/wexford-offaly/8d97a571-f27e-416b-b245-3f8f9ed9df77"
+},
+{
+"id": "f1418e70-1b0b-440e-8cb2-b5a95849af6f",
+"date": "2027-01-23T19:00:00+00:00",
+"time": "19:00:00",
+"tbc": false,
+"status": "active",
+"sport": "Football",
+"competition": "Allianz Football League Roinn 1",
+"competitionId": "174f5cac-eeeb-45e9-ae1c-5a3f1b00717d",
+"rank": 7,
+"group": "AFL1",
+"round": "Round 1",
+"home": {
+"id": "c3e4035a-f2a1-cde9-f21e-1ae1951a2164",
+"name": "Galway"
+},
+"away": {
+"id": "6e5025cc-c7d6-38ae-4e72-4da893842163",
+"name": "Kerry"
+},
+"venueId": "f721c625-53a3-4231-ad7b-7059d8da7db3",
+"venue": "ECC Pearse Stadium, Salthill",
+"result": false,
+"score": null,
+"tickets": null,
+"tv": null,
+"url": "/football/allianz-football-league-roinn-1/galway-kerry/f1418e70-1b0b-440e-8cb2-b5a95849af6f"
+},
+{
+"id": "b61f8ca4-b8ad-42ab-9e8c-162c047eb685",
+"date": "2027-01-24T13:00:00+00:00",
+"time": "13:00:00",
+"tbc": false,
+"status": "active",
+"sport": "Football",
+"competition": "Allianz Football League Roinn 2",
+"competitionId": "f5b655d4-99ce-4bb4-9ce2-418508550846",
+"rank": 7,
+"group": "AFL2",
+"round": "Round 1",
+"home": {
+"id": "cb8da676-7461-f281-2ae4-290eac7c2153",
+"name": "Monaghan"
+},
+"away": {
+"id": "c182f930-a063-1705-7d31-c73bb2fe2145",
+"name": "Wexford"
+},
+"venueId": "a46a8058-4bd5-4b47-8560-447f23aa4abc",
+"venue": "St. Tiernach's Park, Clones",
+"result": false,
+"score": null,
+"tickets": null,
+"tv": null,
+"url": "/football/allianz-football-league-roinn-2/monaghan-wexford/b61f8ca4-b8ad-42ab-9e8c-162c047eb685"
+},
+{
+"id": "69e01513-1e50-4c92-a148-bace45278e75",
+"date": "2027-01-24T13:00:00+00:00",
+"time": "13:00:00",
+"tbc": false,
+"status": "active",
+"sport": "Football",
+"competition": "Allianz Football League Roinn 4",
+"competitionId": "2d90e52a-5a67-4510-a448-4936d3b10a1c",
+"rank": 7,
+"group": "AFL4",
+"round": "Round 1",
+"home": {
+"id": "211c1e0b-83b9-c69f-a9c4-bdede2032175",
+"name": "Antrim"
+},
+"away": {
+"id": "d30960ce-77e8-3d89-6503-d43ba2492149",
+"name": "Tipperary"
+},
+"venueId": "c2aca5c9-6780-43b2-bdcd-2a20dea70f2e",
+"venue": "Corrigan Park",
+"result": false,
+"score": null,
+"tickets": null,
+"tv": null,
+"url": "/football/allianz-football-league-roinn-4/antrim-tipperary/69e01513-1e50-4c92-a148-bace45278e75"
+},
+{
+"id": "7009613b-f6c1-4577-be9b-e3f48d0f073b",
+"date": "2027-01-24T13:00:00+00:00",
+"time": "13:00:00",
+"tbc": false,
+"status": "active",
+"sport": "Football",
+"competition": "Allianz Football League Roinn 4",
+"competitionId": "2d90e52a-5a67-4510-a448-4936d3b10a1c",
+"rank": 7,
+"group": "AFL4",
+"round": "Round 1",
+"home": {
+"id": "7ba6d33c-373f-ea56-b725-8003b16c3763",
+"name": "London"
+},
+"away": {
+"id": "8929c70f-8d71-0e41-2d38-da624b212165",
+"name": "Fermanagh"
+},
+"venueId": "593966c8-66d2-46b9-8e06-0bd56e1fea96",
+"venue": "McGovern Park, Ruislip",
+"result": false,
+"score": null,
+"tickets": null,
+"tv": null,
+"url": "/football/allianz-football-league-roinn-4/london-fermanagh/7009613b-f6c1-4577-be9b-e3f48d0f073b"
+},
+{
+"id": "05950183-eaf9-4751-b499-a5fff3c390cc",
+"date": "2027-01-24T13:00:00+00:00",
+"time": "13:00:00",
+"tbc": false,
+"status": "active",
+"sport": "Hurling",
+"competition": "Allianz Hurling League Roinn 4",
+"competitionId": "fd74d094-6e82-44ea-81e3-cdd1d0c0256a",
+"rank": 171,
+"group": "AHL4",
+"round": "Round 1",
+"home": {
+"id": "9cb9ed4f-35cf-7c2f-295c-c2bc6f733021",
+"name": "Lancashire"
+},
+"away": {
+"id": "cb8da676-7461-f281-2ae4-290eac7c2153",
+"name": "Monaghan"
+},
+"venueId": "a91ea0ee-60b3-45a4-95fb-1a057cd87b33",
+"venue": "Lancashire GAA Centre of Excellence, Broughton Park, Manchester",
+"result": false,
+"score": null,
+"tickets": null,
+"tv": null,
+"url": "/hurling/allianz-hurling-league-roinn-4/lancashire-monaghan/05950183-eaf9-4751-b499-a5fff3c390cc"
+},
+{
+"id": "ccb45f2f-2a94-4309-8c18-1dfee712e5b7",
+"date": "2027-01-24T13:00:00+00:00",
+"time": "13:00:00",
+"tbc": false,
+"status": "active",
+"sport": "Hurling",
+"competition": "Allianz Hurling League Roinn 4",
+"competitionId": "fd74d094-6e82-44ea-81e3-cdd1d0c0256a",
+"rank": 171,
+"group": "AHL4",
+"round": "Round 1",
+"home": {
+"id": "e5522f7a-c7cd-76f1-9b39-6595c9c23024",
+"name": "Warwickshire"
+},
+"away": {
+"id": "d1a21da7-bca4-abff-8b0b-61b875972174",
+"name": "Armagh"
+},
+"venueId": "e9ecc463-bc8a-4c62-b646-3b12e38e92ae",
+"venue": "Páirc na hÉireann, Birmingham",
+"result": false,
+"score": null,
+"tickets": null,
+"tv": null,
+"url": "/hurling/allianz-hurling-league-roinn-4/warwickshire-armagh/ccb45f2f-2a94-4309-8c18-1dfee712e5b7"
+},
+{
+"id": "2f340ae9-990e-4ecd-b470-1cccf70015c7",
+"date": "2027-01-24T13:30:00+00:00",
+"time": "13:30:00",
+"tbc": false,
+"status": "active",
+"sport": "Hurling",
+"competition": "Allianz Hurling League Roinn 1A",
+"competitionId": "9a4089b2-10da-4a57-a992-b0779020b15f",
+"rank": 9,
+"group": "AHL1A",
+"round": "Round 1",
+"home": {
+"id": "333ac5d9-0817-d691-1347-1fbb6e532161",
+"name": "Kilkenny"
+},
+"away": {
+"id": "697e382c-fd25-b07a-3e62-275d3ee12158",
+"name": "Limerick"
+},
+"venueId": "5f960223-d8d6-43e6-be8f-50e77522e689",
+"venue": "UPMC Nowlan Park",
+"result": false,
+"score": null,
+"tickets": null,
+"tv": null,
+"url": "/hurling/allianz-hurling-league-roinn-1a/kilkenny-limerick/2f340ae9-990e-4ecd-b470-1cccf70015c7"
+},
+{
+"id": "5b97212a-4323-433b-bfc6-c289b01f0302",
+"date": "2027-01-24T14:00:00+00:00",
+"time": "14:00:00",
+"tbc": false,
+"status": "active",
+"sport": "Football",
+"competition": "Allianz Football League Roinn 3",
+"competitionId": "f04ba1c1-eee9-49c0-93b2-5b859786b47c",
+"rank": 7,
+"group": "AFL3",
+"round": "Round 1",
+"home": {
+"id": "24917db1-5c4e-37e4-2186-6448c9ab2150",
+"name": "Sligo"
+},
+"away": {
+"id": "1819932f-f5cf-474f-4f19-e7c702462160",
+"name": "Laois"
+},
+"venueId": "3c397a67-9d3c-4e40-9420-d5258b32b555",
+"venue": "Markievicz Park, Sligo",
+"result": false,
+"score": null,
+"tickets": null,
+"tv": null,
+"url": "/football/allianz-football-league-roinn-3/sligo-laois/5b97212a-4323-433b-bfc6-c289b01f0302"
+},
+{
+"id": "a892db2a-ae35-4b73-9f52-17f2bc738891",
+"date": "2027-01-24T14:00:00+00:00",
+"time": "14:00:00",
+"tbc": false,
+"status": "active",
+"sport": "Football",
+"competition": "Allianz Football League Roinn 3",
+"competitionId": "f04ba1c1-eee9-49c0-93b2-5b859786b47c",
+"rank": 7,
+"group": "AFL3",
+"round": "Round 1",
+"home": {
+"id": "a486cd07-e4ac-3d27-0571-622f4f312152",
+"name": "Offaly"
+},
+"away": {
+"id": "7bc1ec1d-9c34-2635-7e69-acd5bf322173",
+"name": "Carlow"
+},
+"venueId": "23baabb1-ff0d-4bf4-8176-38fbe315561e",
+"venue": "Glenisk O'Connor Park, Tullamore",
+"result": false,
+"score": null,
+"tickets": null,
+"tv": null,
+"url": "/football/allianz-football-league-roinn-3/offaly-carlow/a892db2a-ae35-4b73-9f52-17f2bc738891"
+},
+{
+"id": "b0109d76-7c80-4b88-96a8-9a81247095a7",
+"date": "2027-01-24T14:00:00+00:00",
+"time": "14:00:00",
+"tbc": false,
+"status": "active",
+"sport": "Football",
+"competition": "Allianz Football League Roinn 3",
+"competitionId": "f04ba1c1-eee9-49c0-93b2-5b859786b47c",
+"rank": 7,
+"group": "AFL3",
+"round": "Round 1",
+"home": {
+"id": "f8e59f4b-2fe7-c570-5bf8-78bbd4942171",
+"name": "Clare"
+},
+"away": {
+"id": "86e78499-eeb3-3fb9-cac1-6b7555b52162",
+"name": "Kildare"
+},
+"venueId": "0198790f-7890-4d73-9ab4-0bfcf8652c59",
+"venue": "Zimmer Biomet Páirc Chíosóg, Ennis",
+"result": false,
+"score": null,
+"tickets": null,
+"tv": null,
+"url": "/football/allianz-football-league-roinn-3/clare-kildare/b0109d76-7c80-4b88-96a8-9a81247095a7"
+},
+{
+"id": "b9158eb1-1713-45ad-8f78-36fce0998af5",
+"date": "2027-01-24T14:00:00+00:00",
+"time": "14:00:00",
+"tbc": false,
+"status": "active",
+"sport": "Football",
+"competition": "Allianz Football League Roinn 3",
+"competitionId": "f04ba1c1-eee9-49c0-93b2-5b859786b47c",
+"rank": 7,
+"group": "AFL3",
+"round": "Round 1",
+"home": {
+"id": "936a40b7-e8ee-a0dc-537e-5f2edee12146",
+"name": "Westmeath"
+},
+"away": {
+"id": "d5425997-94c1-cf06-7d90-638b5d392157",
+"name": "Longford"
+},
+"venueId": "93dcaa49-6b15-416e-9fbb-bb643a5ebd3a",
+"venue": "TEG Cusack Park, Westmeath",
+"result": false,
+"score": null,
+"tickets": null,
+"tv": null,
+"url": "/football/allianz-football-league-roinn-3/westmeath-longford/b9158eb1-1713-45ad-8f78-36fce0998af5"
+},
+{
+"id": "8bf1ffb8-749a-4bdc-87ef-925847a27403",
+"date": "2027-01-24T14:00:00+00:00",
+"time": "14:00:00",
+"tbc": false,
+"status": "active",
+"sport": "Hurling",
+"competition": "Allianz Hurling League Roinn 1A",
+"competitionId": "9a4089b2-10da-4a57-a992-b0779020b15f",
+"rank": 9,
+"group": "AHL1A",
+"round": "Round 1",
+"home": {
+"id": "32e05616-c8ed-6594-63f9-af00b1422166",
+"name": "Dublin"
+},
+"away": {
+"id": "f8e59f4b-2fe7-c570-5bf8-78bbd4942171",
+"name": "Clare"
+},
+"venueId": "36e39056-a119-4f14-81ed-49bb9691b04c",
+"venue": "Parnell Park, Dublin",
+"result": false,
+"score": null,
+"tickets": null,
+"tv": null,
+"url": "/hurling/allianz-hurling-league-roinn-1a/dublin-clare/8bf1ffb8-749a-4bdc-87ef-925847a27403"
+},
+{
+"id": "784c0bab-24cf-48d0-81f3-633120a3bcf9",
+"date": "2027-01-24T14:00:00+00:00",
+"time": "14:00:00",
+"tbc": false,
+"status": "active",
+"sport": "Hurling",
+"competition": "Allianz Hurling League Roinn 2",
+"competitionId": "7379cc86-e152-46d8-af24-da3456b89e47",
+"rank": 165,
+"group": "AHL2",
+"round": "Round 1",
+"home": {
+"id": "2596a54c-dbb5-55cf-d09c-d5d991da2167",
+"name": "Down"
+},
+"away": {
+"id": "1e8c391a-bfde-9abe-a82d-75a2d6022154",
+"name": "Meath"
+},
+"venueId": "edefb4b1-fa85-4b6b-9980-24fc6fe70467",
+"venue": "McKenna Park, Ballycran",
+"result": false,
+"score": null,
+"tickets": null,
+"tv": null,
+"url": "/hurling/allianz-hurling-league-roinn-2/down-meath/784c0bab-24cf-48d0-81f3-633120a3bcf9"
+},
+{
+"id": "ec35931e-f165-4da0-a776-7d0493bd5c3b",
+"date": "2027-01-24T14:00:00+00:00",
+"time": "14:00:00",
+"tbc": false,
+"status": "active",
+"sport": "Hurling",
+"competition": "Allianz Hurling League Roinn 2",
+"competitionId": "7379cc86-e152-46d8-af24-da3456b89e47",
+"rank": 165,
+"group": "AHL2",
+"round": "Round 1",
+"home": {
+"id": "41e7637e-7b6a-9f27-a98b-84d3a1852168",
+"name": "Donegal"
+},
+"away": {
+"id": "936a40b7-e8ee-a0dc-537e-5f2edee12146",
+"name": "Westmeath"
+},
+"venueId": "5aa37473-ff95-4421-83f5-407aaf243f58",
+"venue": "O'Donnell Park, Letterkenny",
+"result": false,
+"score": null,
+"tickets": null,
+"tv": null,
+"url": "/hurling/allianz-hurling-league-roinn-2/donegal-westmeath/ec35931e-f165-4da0-a776-7d0493bd5c3b"
+},
+{
+"id": "6ce76acb-fdee-4f30-a1db-b928dfa1af49",
+"date": "2027-01-24T14:30:00+00:00",
+"time": "14:30:00",
+"tbc": false,
+"status": "active",
+"sport": "Hurling",
+"competition": "Allianz Hurling League Roinn 1B",
+"competitionId": "df54e046-c8b5-4758-9fb2-622a1f48bbda",
+"rank": 9,
+"group": "AHL1B",
+"round": "Round 1",
+"home": {
+"id": "0d73a250-92e5-c1c9-769a-9f3255ca2147",
+"name": "Waterford"
+},
+"away": {
+"id": "86e78499-eeb3-3fb9-cac1-6b7555b52162",
+"name": "Kildare"
+},
+"venueId": "a84881fb-3792-4fe6-9184-1788c032e2d3",
+"venue": "Azzurri Walsh Park, Waterford",
+"result": false,
+"score": null,
+"tickets": null,
+"tv": null,
+"url": "/hurling/allianz-hurling-league-roinn-1b/waterford-kildare/6ce76acb-fdee-4f30-a1db-b928dfa1af49"
+},
+{
+"id": "346460d9-3904-4399-a76c-2e4e51b64473",
+"date": "2027-01-24T15:45:00+00:00",
+"time": "15:45:00",
+"tbc": false,
+"status": "active",
+"sport": "Hurling",
+"competition": "Allianz Hurling League Roinn 1A",
+"competitionId": "9a4089b2-10da-4a57-a992-b0779020b15f",
+"rank": 9,
+"group": "AHL1A",
+"round": "Round 1",
+"home": {
+"id": "d30960ce-77e8-3d89-6503-d43ba2492149",
+"name": "Tipperary"
+},
+"away": {
+"id": "88a839f2-f6f1-4278-79fc-33ee4acf2170",
+"name": "Cork"
+},
+"venueId": "94730150-c0d2-49a6-8378-57f5c5408cc9",
+"venue": "FBD Semple Stadium, Thurles",
+"result": false,
+"score": null,
+"tickets": null,
+"tv": null,
+"url": "/hurling/allianz-hurling-league-roinn-1a/tipperary-cork/346460d9-3904-4399-a76c-2e4e51b64473"
+},
+{
+"id": "07122b19-7c2f-4bb9-9b37-8d4153900b06",
+"date": "2027-01-30T13:00:00+00:00",
+"time": "13:00:00",
+"tbc": false,
+"status": "active",
+"sport": "Hurling",
+"competition": "Allianz Hurling League Roinn 4",
+"competitionId": "fd74d094-6e82-44ea-81e3-cdd1d0c0256a",
+"rank": 171,
+"group": "AHL4",
+"round": "Round 2",
+"home": {
+"id": "9978b706-3e29-7d84-bb2a-c8e46c1c2172",
+"name": "Cavan"
+},
+"away": {
+"id": "e5522f7a-c7cd-76f1-9b39-6595c9c23024",
+"name": "Warwickshire"
+},
+"venueId": "edb4d5a9-2ef6-4bec-92cd-2d4dfde3895c",
+"venue": "Kingspan Breffni, Cavan",
+"result": false,
+"score": null,
+"tickets": null,
+"tv": null,
+"url": "/hurling/allianz-hurling-league-roinn-4/cavan-warwickshire/07122b19-7c2f-4bb9-9b37-8d4153900b06"
+},
+{
+"id": "95ea2955-fc0e-4ceb-973e-84a858c3c8fa",
+"date": "2027-01-30T13:00:00+00:00",
+"time": "13:00:00",
+"tbc": false,
+"status": "active",
+"sport": "Hurling",
+"competition": "Allianz Hurling League Roinn 4",
+"competitionId": "fd74d094-6e82-44ea-81e3-cdd1d0c0256a",
+"rank": 171,
+"group": "AHL4",
+"round": "Round 2",
+"home": {
+"id": "cb8da676-7461-f281-2ae4-290eac7c2153",
+"name": "Monaghan"
+},
+"away": {
+"id": "8929c70f-8d71-0e41-2d38-da624b212165",
+"name": "Fermanagh"
+},
+"venueId": "30740ae9-6270-4862-85de-89c50fe8aeb3",
+"venue": "Páirc Grattan, Inniskeen",
+"result": false,
+"score": null,
+"tickets": null,
+"tv": null,
+"url": "/hurling/allianz-hurling-league-roinn-4/monaghan-fermanagh/95ea2955-fc0e-4ceb-973e-84a858c3c8fa"
+},
+{
+"id": "e70e6f5b-0895-4593-9862-c9d1ede4f2e9",
+"date": "2027-01-30T13:00:00+00:00",
+"time": "13:00:00",
+"tbc": false,
+"status": "active",
+"sport": "Hurling",
+"competition": "Allianz Hurling League Roinn 4",
+"competitionId": "fd74d094-6e82-44ea-81e3-cdd1d0c0256a",
+"rank": 171,
+"group": "AHL4",
+"round": "Round 2",
+"home": {
+"id": "d1a21da7-bca4-abff-8b0b-61b875972174",
+"name": "Armagh"
+},
+"away": {
+"id": "9cb9ed4f-35cf-7c2f-295c-c2bc6f733021",
+"name": "Lancashire"
+},
+"venueId": "5f1167b6-0656-4f1c-894f-8c03e9d90378",
+"venue": "BOX-IT Athletic Grounds, Armagh",
+"result": false,
+"score": null,
+"tickets": null,
+"tv": null,
+"url": "/hurling/allianz-hurling-league-roinn-4/armagh-lancashire/e70e6f5b-0895-4593-9862-c9d1ede4f2e9"
+},
+{
+"id": "dcf19aaf-a497-4d14-a6e2-fdd7a3fab883",
+"date": "2027-01-30T13:30:00+00:00",
+"time": "13:30:00",
+"tbc": false,
+"status": "active",
+"sport": "Hurling",
+"competition": "Allianz Hurling League Roinn 1B",
+"competitionId": "df54e046-c8b5-4758-9fb2-622a1f48bbda",
+"rank": 9,
+"group": "AHL1B",
+"round": "Round 2",
+"home": {
+"id": "211c1e0b-83b9-c69f-a9c4-bdede2032175",
+"name": "Antrim"
+},
+"away": {
+"id": "6e5025cc-c7d6-38ae-4e72-4da893842163",
+"name": "Kerry"
+},
+"venueId": "c2aca5c9-6780-43b2-bdcd-2a20dea70f2e",
+"venue": "Corrigan Park",
+"result": false,
+"score": null,
+"tickets": null,
+"tv": null,
+"url": "/hurling/allianz-hurling-league-roinn-1b/antrim-kerry/dcf19aaf-a497-4d14-a6e2-fdd7a3fab883"
+},
+{
+"id": "40b30ab2-f479-4553-9cbb-166354f4c7cb",
+"date": "2027-01-30T14:00:00+00:00",
+"time": "14:00:00",
+"tbc": false,
+"status": "active",
+"sport": "Hurling",
+"competition": "Allianz Hurling League Roinn 3",
+"competitionId": "b7c91fb2-40de-4fd4-8992-a045183f68d3",
+"rank": 169,
+"group": "AHL3",
+"round": "Round 2",
+"home": {
+"id": "ee26fc66-b136-9c76-2533-3bedafbf2156",
+"name": "Louth"
+},
+"away": {
+"id": "d5425997-94c1-cf06-7d90-638b5d392157",
+"name": "Longford"
+},
+"venueId": "2b305202-074e-44aa-8c8f-104f918d96d5",
+"venue": "Cullen Auto Parts Louth GAA Training Centre, Darver",
+"result": false,
+"score": null,
+"tickets": null,
+"tv": null,
+"url": "/hurling/allianz-hurling-league-roinn-3/louth-longford/40b30ab2-f479-4553-9cbb-166354f4c7cb"
+},
+{
+"id": "bc765aa5-eb7f-4dd4-91b0-23fb69abd62a",
+"date": "2027-01-30T14:30:00+00:00",
+"time": "14:30:00",
+"tbc": false,
+"status": "active",
+"sport": "Hurling",
+"competition": "Allianz Hurling League Roinn 1B",
+"competitionId": "df54e046-c8b5-4758-9fb2-622a1f48bbda",
+"rank": 9,
+"group": "AHL1B",
+"round": "Round 2",
+"home": {
+"id": "a486cd07-e4ac-3d27-0571-622f4f312152",
+"name": "Offaly"
+},
+"away": {
+"id": "1819932f-f5cf-474f-4f19-e7c702462160",
+"name": "Laois"
+},
+"venueId": "23baabb1-ff0d-4bf4-8176-38fbe315561e",
+"venue": "Glenisk O'Connor Park, Tullamore",
+"result": false,
+"score": null,
+"tickets": null,
+"tv": null,
+"url": "/hurling/allianz-hurling-league-roinn-1b/offaly-laois/bc765aa5-eb7f-4dd4-91b0-23fb69abd62a"
+},
+{
+"id": "4d90245b-cc2d-4e79-a6f0-56e9af34fcdf",
+"date": "2027-01-30T17:00:00+00:00",
+"time": "17:00:00",
+"tbc": false,
+"status": "active",
+"sport": "Football",
+"competition": "Allianz Football League Roinn 1",
+"competitionId": "174f5cac-eeeb-45e9-ae1c-5a3f1b00717d",
+"rank": 7,
+"group": "AFL1",
+"round": "Round 2",
+"home": {
+"id": "1e8c391a-bfde-9abe-a82d-75a2d6022154",
+"name": "Meath"
+},
+"away": {
+"id": "c3e4035a-f2a1-cde9-f21e-1ae1951a2164",
+"name": "Galway"
+},
+"venueId": "7f4b346c-7c3c-4e1e-9de1-2ce262fb69fc",
+"venue": "Páirc an Chrócaigh",
+"result": false,
+"score": null,
+"tickets": null,
+"tv": null,
+"url": "/football/allianz-football-league-roinn-1/meath-galway/4d90245b-cc2d-4e79-a6f0-56e9af34fcdf"
+},
+{
+"id": "560ae544-e7be-4ae3-846c-7fb4b6bb8799",
+"date": "2027-01-30T17:00:00+00:00",
+"time": "17:00:00",
+"tbc": false,
+"status": "active",
+"sport": "Football",
+"competition": "Allianz Football League Roinn 3",
+"competitionId": "f04ba1c1-eee9-49c0-93b2-5b859786b47c",
+"rank": 7,
+"group": "AFL3",
+"round": "Round 2",
+"home": {
+"id": "86e78499-eeb3-3fb9-cac1-6b7555b52162",
+"name": "Kildare"
+},
+"away": {
+"id": "936a40b7-e8ee-a0dc-537e-5f2edee12146",
+"name": "Westmeath"
+},
+"venueId": "c797b913-8551-4a6f-9e31-678e02755b5f",
+"venue": "Cedral St Conleth's Park, Newbridge",
+"result": false,
+"score": null,
+"tickets": null,
+"tv": null,
+"url": "/football/allianz-football-league-roinn-3/kildare-westmeath/560ae544-e7be-4ae3-846c-7fb4b6bb8799"
+},
+{
+"id": "3c8f17ba-bf18-473c-baa2-66c57f549197",
+"date": "2027-01-30T18:00:00+00:00",
+"time": "18:00:00",
+"tbc": false,
+"status": "active",
+"sport": "Football",
+"competition": "Allianz Football League Roinn 2",
+"competitionId": "f5b655d4-99ce-4bb4-9ce2-418508550846",
+"rank": 7,
+"group": "AFL2",
+"round": "Round 2",
+"home": {
+"id": "2596a54c-dbb5-55cf-d09c-d5d991da2167",
+"name": "Down"
+},
+"away": {
+"id": "9978b706-3e29-7d84-bb2a-c8e46c1c2172",
+"name": "Cavan"
+},
+"venueId": "c0b04cad-5890-43b4-869c-da8807e7ecc8",
+"venue": "Páirc Esler, Newry",
+"result": false,
+"score": null,
+"tickets": null,
+"tv": null,
+"url": "/football/allianz-football-league-roinn-2/down-cavan/3c8f17ba-bf18-473c-baa2-66c57f549197"
+},
+{
+"id": "ed5d2bb4-187c-4286-beac-b8359d089cd2",
+"date": "2027-01-30T18:00:00+00:00",
+"time": "18:00:00",
+"tbc": false,
+"status": "active",
+"sport": "Football",
+"competition": "Allianz Football League Roinn 2",
+"competitionId": "f5b655d4-99ce-4bb4-9ce2-418508550846",
+"rank": 7,
+"group": "AFL2",
+"round": "Round 2",
+"home": {
+"id": "e21e4e58-ad9a-b56e-8a46-34046da92148",
+"name": "Tyrone"
+},
+"away": {
+"id": "ee26fc66-b136-9c76-2533-3bedafbf2156",
+"name": "Louth"
+},
+"venueId": "8ccafc9e-352f-4efc-8861-881246eadab9",
+"venue": "O'Neills Healy Park, Omagh",
+"result": false,
+"score": null,
+"tickets": null,
+"tv": null,
+"url": "/football/allianz-football-league-roinn-2/tyrone-louth/ed5d2bb4-187c-4286-beac-b8359d089cd2"
+},
+{
+"id": "063969cd-65a8-4871-917f-2f82ae3421cb",
+"date": "2027-01-30T18:00:00+00:00",
+"time": "18:00:00",
+"tbc": false,
+"status": "active",
+"sport": "Football",
+"competition": "Allianz Football League Roinn 3",
+"competitionId": "f04ba1c1-eee9-49c0-93b2-5b859786b47c",
+"rank": 7,
+"group": "AFL3",
+"round": "Round 2",
+"home": {
+"id": "1819932f-f5cf-474f-4f19-e7c702462160",
+"name": "Laois"
+},
+"away": {
+"id": "f8e59f4b-2fe7-c570-5bf8-78bbd4942171",
+"name": "Clare"
+},
+"venueId": "8f8eb74b-df7e-438d-8c73-119ebde8b3c3",
+"venue": "Laois Hire O'Moore Park, Portlaoise",
+"result": false,
+"score": null,
+"tickets": null,
+"tv": null,
+"url": "/football/allianz-football-league-roinn-3/laois-clare/063969cd-65a8-4871-917f-2f82ae3421cb"
+},
+{
+"id": "1cbcd74a-f647-4a68-9164-7c9ff8a2c954",
+"date": "2027-01-30T18:00:00+00:00",
+"time": "18:00:00",
+"tbc": false,
+"status": "active",
+"sport": "Football",
+"competition": "Allianz Football League Roinn 4",
+"competitionId": "2d90e52a-5a67-4510-a448-4936d3b10a1c",
+"rank": 7,
+"group": "AFL4",
+"round": "Round 2",
+"home": {
+"id": "d30960ce-77e8-3d89-6503-d43ba2492149",
+"name": "Tipperary"
+},
+"away": {
+"id": "7ba6d33c-373f-ea56-b725-8003b16c3763",
+"name": "London"
+},
+"venueId": "e51084a9-f839-4bca-84bb-3522f56694aa",
+"venue": "FBD Semple Stadium, Thurles",
+"result": false,
+"score": null,
+"tickets": null,
+"tv": null,
+"url": "/football/allianz-football-league-roinn-4/tipperary-london/1cbcd74a-f647-4a68-9164-7c9ff8a2c954"
+},
+{
+"id": "e22a277d-3e81-420d-a0bd-4bf7c81ad005",
+"date": "2027-01-30T19:00:00+00:00",
+"time": "19:00:00",
+"tbc": false,
+"status": "active",
+"sport": "Football",
+"competition": "Allianz Football League Roinn 1",
+"competitionId": "174f5cac-eeeb-45e9-ae1c-5a3f1b00717d",
+"rank": 7,
+"group": "AFL1",
+"round": "Round 2",
+"home": {
+"id": "6e5025cc-c7d6-38ae-4e72-4da893842163",
+"name": "Kerry"
+},
+"away": {
+"id": "d1a21da7-bca4-abff-8b0b-61b875972174",
+"name": "Armagh"
+},
+"venueId": "595e1c18-f56d-4ab3-a75f-9b38db3e3d8b",
+"venue": "Austin Stack Park, Tralee",
+"result": false,
+"score": null,
+"tickets": null,
+"tv": null,
+"url": "/football/allianz-football-league-roinn-1/kerry-armagh/e22a277d-3e81-420d-a0bd-4bf7c81ad005"
+},
+{
+"id": "a81925f0-4351-49ed-b251-98e11aa0518e",
+"date": "2027-01-30T19:00:00+00:00",
+"time": "19:00:00",
+"tbc": false,
+"status": "active",
+"sport": "Football",
+"competition": "Allianz Football League Roinn 2",
+"competitionId": "f5b655d4-99ce-4bb4-9ce2-418508550846",
+"rank": 7,
+"group": "AFL2",
+"round": "Round 2",
+"home": {
+"id": "32e05616-c8ed-6594-63f9-af00b1422166",
+"name": "Dublin"
+},
+"away": {
+"id": "cb8da676-7461-f281-2ae4-290eac7c2153",
+"name": "Monaghan"
+},
+"venueId": "7f4b346c-7c3c-4e1e-9de1-2ce262fb69fc",
+"venue": "Páirc an Chrócaigh",
+"result": false,
+"score": null,
+"tickets": null,
+"tv": null,
+"url": "/football/allianz-football-league-roinn-2/dublin-monaghan/a81925f0-4351-49ed-b251-98e11aa0518e"
+},
+{
+"id": "181c8f85-47f0-4a8c-8e29-451375f42ced",
+"date": "2027-01-31T12:45:00+00:00",
+"time": "12:45:00",
+"tbc": false,
+"status": "active",
+"sport": "Football",
+"competition": "Allianz Football League Roinn 4",
+"competitionId": "2d90e52a-5a67-4510-a448-4936d3b10a1c",
+"rank": 7,
+"group": "AFL4",
+"round": "Round 2",
+"home": {
+"id": "697e382c-fd25-b07a-3e62-275d3ee12158",
+"name": "Limerick"
+},
+"away": {
+"id": "211c1e0b-83b9-c69f-a9c4-bdede2032175",
+"name": "Antrim"
+},
+"venueId": "519aa905-3b62-43f4-8a81-078bd26e6249",
+"venue": "Mick Neville Park Rathkeale",
+"result": false,
+"score": null,
+"tickets": null,
+"tv": null,
+"url": "/football/allianz-football-league-roinn-4/limerick-antrim/181c8f85-47f0-4a8c-8e29-451375f42ced"
+},
+{
+"id": "168e8956-cf84-4ecc-86ba-a06417758ce3",
+"date": "2027-01-31T13:00:00+00:00",
+"time": "13:00:00",
+"tbc": false,
+"status": "active",
+"sport": "Football",
+"competition": "Allianz Football League Roinn 4",
+"competitionId": "2d90e52a-5a67-4510-a448-4936d3b10a1c",
+"rank": 7,
+"group": "AFL4",
+"round": "Round 2",
+"home": {
+"id": "8929c70f-8d71-0e41-2d38-da624b212165",
+"name": "Fermanagh"
+},
+"away": {
+"id": "0d73a250-92e5-c1c9-769a-9f3255ca2147",
+"name": "Waterford"
+},
+"venueId": "551774af-c25c-4f1e-867f-040ecb1824a8",
+"venue": "Brewster Park, Enniskillen",
+"result": false,
+"score": null,
+"tickets": null,
+"tv": null,
+"url": "/football/allianz-football-league-roinn-4/fermanagh-waterford/168e8956-cf84-4ecc-86ba-a06417758ce3"
+},
+{
+"id": "fb9bd902-814b-4008-86a1-aa2f3455485f",
+"date": "2027-01-31T13:00:00+00:00",
+"time": "13:00:00",
+"tbc": false,
+"status": "active",
+"sport": "Football",
+"competition": "Allianz Football League Roinn 4",
+"competitionId": "2d90e52a-5a67-4510-a448-4936d3b10a1c",
+"rank": 7,
+"group": "AFL4",
+"round": "Round 2",
+"home": {
+"id": "ddd9dda6-bfaf-0bb1-525a-8a27c3ee2159",
+"name": "Leitrim"
+},
+"away": {
+"id": "7dc1c765-3ac4-2a05-642a-667959c12144",
+"name": "Wicklow"
+},
+"venueId": "e8fe6c11-9763-4cab-a721-6eea7112549f",
+"venue": "Heartland Credit Union Páirc Seán MacDiarmada",
+"result": false,
+"score": null,
+"tickets": null,
+"tv": null,
+"url": "/football/allianz-football-league-roinn-4/leitrim-wicklow/fb9bd902-814b-4008-86a1-aa2f3455485f"
+},
+{
+"id": "3d62e424-d6da-46dc-a6b8-c4074f80f721",
+"date": "2027-01-31T13:00:00+00:00",
+"time": "13:00:00",
+"tbc": false,
+"status": "active",
+"sport": "Hurling",
+"competition": "Allianz Hurling League Roinn 2",
+"competitionId": "7379cc86-e152-46d8-af24-da3456b89e47",
+"rank": 165,
+"group": "AHL2",
+"round": "Round 2",
+"home": {
+"id": "7ba6d33c-373f-ea56-b725-8003b16c3763",
+"name": "London"
+},
+"away": {
+"id": "2596a54c-dbb5-55cf-d09c-d5d991da2167",
+"name": "Down"
+},
+"venueId": "b789ff69-8122-46b2-a3fd-497447b8f42d",
+"venue": "McGovern Park, Ruislip",
+"result": false,
+"score": null,
+"tickets": null,
+"tv": null,
+"url": "/hurling/allianz-hurling-league-roinn-2/london-down/3d62e424-d6da-46dc-a6b8-c4074f80f721"
+},
+{
+"id": "1e611a2f-4771-4c4a-9f15-0d24d382f3f0",
+"date": "2027-01-31T13:30:00+00:00",
+"time": "13:30:00",
+"tbc": false,
+"status": "active",
+"sport": "Football",
+"competition": "Allianz Football League Roinn 1",
+"competitionId": "174f5cac-eeeb-45e9-ae1c-5a3f1b00717d",
+"rank": 7,
+"group": "AFL1",
+"round": "Round 2",
+"home": {
+"id": "41e7637e-7b6a-9f27-a98b-84d3a1852168",
+"name": "Donegal"
+},
+"away": {
+"id": "88a839f2-f6f1-4278-79fc-33ee4acf2170",
+"name": "Cork"
+},
+"venueId": "c6778b91-d8d8-43e8-8561-af473a8651dc",
+"venue": "Father Tierney Park, Ballyshannon",
+"result": false,
+"score": null,
+"tickets": null,
+"tv": null,
+"url": "/football/allianz-football-league-roinn-1/donegal-cork/1e611a2f-4771-4c4a-9f15-0d24d382f3f0"
+},
+{
+"id": "1fdac8e9-db63-4467-90f7-6bdf083944a4",
+"date": "2027-01-31T13:30:00+00:00",
+"time": "13:30:00",
+"tbc": false,
+"status": "active",
+"sport": "Football",
+"competition": "Allianz Football League Roinn 2",
+"competitionId": "f5b655d4-99ce-4bb4-9ce2-418508550846",
+"rank": 7,
+"group": "AFL2",
+"round": "Round 2",
+"home": {
+"id": "c182f930-a063-1705-7d31-c73bb2fe2145",
+"name": "Wexford"
+},
+"away": {
+"id": "bd0cc810-b580-b358-84bd-9df37c0e2169",
+"name": "Derry"
+},
+"venueId": "4fd1f27f-526d-4ffd-840c-c2f9f5cd20aa",
+"venue": "Chadwicks Wexford Park",
+"result": false,
+"score": null,
+"tickets": null,
+"tv": null,
+"url": "/football/allianz-football-league-roinn-2/wexford-derry/1fdac8e9-db63-4467-90f7-6bdf083944a4"
+},
+{
+"id": "bbf5c06f-05f4-4030-b5c1-2ebf888870ce",
+"date": "2027-01-31T14:00:00+00:00",
+"time": "14:00:00",
+"tbc": false,
+"status": "active",
+"sport": "Football",
+"competition": "Allianz Football League Roinn 1",
+"competitionId": "174f5cac-eeeb-45e9-ae1c-5a3f1b00717d",
+"rank": 7,
+"group": "AFL1",
+"round": "Round 2",
+"home": {
+"id": "350db081-a661-5252-3535-4dd3e19b2151",
+"name": "Roscommon"
+},
+"away": {
+"id": "a381c2c3-5c91-57f6-b67f-d07d5a202155",
+"name": "Mayo"
+},
+"venueId": "f3b4ccda-1604-4b16-b8b0-8796246fad50",
+"venue": "King & Moffatt Dr. Hyde Park",
+"result": false,
+"score": null,
+"tickets": null,
+"tv": null,
+"url": "/football/allianz-football-league-roinn-1/roscommon-mayo/bbf5c06f-05f4-4030-b5c1-2ebf888870ce"
+},
+{
+"id": "2bb14a4e-9e80-4d0e-8981-b76aa14a9190",
+"date": "2027-01-31T14:00:00+00:00",
+"time": "14:00:00",
+"tbc": false,
+"status": "active",
+"sport": "Football",
+"competition": "Allianz Football League Roinn 3",
+"competitionId": "f04ba1c1-eee9-49c0-93b2-5b859786b47c",
+"rank": 7,
+"group": "AFL3",
+"round": "Round 2",
+"home": {
+"id": "7bc1ec1d-9c34-2635-7e69-acd5bf322173",
+"name": "Carlow"
+},
+"away": {
+"id": "24917db1-5c4e-37e4-2186-6448c9ab2150",
+"name": "Sligo"
+},
+"venueId": "64f31b44-f357-4eb5-8ea7-3e2548876567",
+"venue": "Netwatch Cullen Park, Carlow",
+"result": false,
+"score": null,
+"tickets": null,
+"tv": null,
+"url": "/football/allianz-football-league-roinn-3/carlow-sligo/2bb14a4e-9e80-4d0e-8981-b76aa14a9190"
+},
+{
+"id": "93ac7127-b2c0-4c7b-95d1-6d9c49bbb5a2",
+"date": "2027-01-31T14:00:00+00:00",
+"time": "14:00:00",
+"tbc": false,
+"status": "active",
+"sport": "Football",
+"competition": "Allianz Football League Roinn 3",
+"competitionId": "f04ba1c1-eee9-49c0-93b2-5b859786b47c",
+"rank": 7,
+"group": "AFL3",
+"round": "Round 2",
+"home": {
+"id": "d5425997-94c1-cf06-7d90-638b5d392157",
+"name": "Longford"
+},
+"away": {
+"id": "a486cd07-e4ac-3d27-0571-622f4f312152",
+"name": "Offaly"
+},
+"venueId": "6bfe97a8-c7be-496c-80d4-e8eff5366b15",
+"venue": "Glennon Brother's Pearse Park",
+"result": false,
+"score": null,
+"tickets": null,
+"tv": null,
+"url": "/football/allianz-football-league-roinn-3/longford-offaly/93ac7127-b2c0-4c7b-95d1-6d9c49bbb5a2"
+},
+{
+"id": "00f1bb3b-9a38-4019-96a5-06486726b618",
+"date": "2027-01-31T14:00:00+00:00",
+"time": "14:00:00",
+"tbc": false,
+"status": "active",
+"sport": "Hurling",
+"competition": "Allianz Hurling League Roinn 1A",
+"competitionId": "9a4089b2-10da-4a57-a992-b0779020b15f",
+"rank": 9,
+"group": "AHL1A",
+"round": "Round 2",
+"home": {
+"id": "f8e59f4b-2fe7-c570-5bf8-78bbd4942171",
+"name": "Clare"
+},
+"away": {
+"id": "c3e4035a-f2a1-cde9-f21e-1ae1951a2164",
+"name": "Galway"
+},
+"venueId": "0198790f-7890-4d73-9ab4-0bfcf8652c59",
+"venue": "Zimmer Biomet Páirc Chíosóg, Ennis",
+"result": false,
+"score": null,
+"tickets": null,
+"tv": null,
+"url": "/hurling/allianz-hurling-league-roinn-1a/clare-galway/00f1bb3b-9a38-4019-96a5-06486726b618"
+},
+{
+"id": "6a108f17-beff-4c91-a2b7-6e2c45eafc04",
+"date": "2027-01-31T14:00:00+00:00",
+"time": "14:00:00",
+"tbc": false,
+"status": "active",
+"sport": "Hurling",
+"competition": "Allianz Hurling League Roinn 1B",
+"competitionId": "df54e046-c8b5-4758-9fb2-622a1f48bbda",
+"rank": 9,
+"group": "AHL1B",
+"round": "Round 2",
+"home": {
+"id": "86e78499-eeb3-3fb9-cac1-6b7555b52162",
+"name": "Kildare"
+},
+"away": {
+"id": "c182f930-a063-1705-7d31-c73bb2fe2145",
+"name": "Wexford"
+},
+"venueId": "c797b913-8551-4a6f-9e31-678e02755b5f",
+"venue": "Cedral St Conleth's Park, Newbridge",
+"result": false,
+"score": null,
+"tickets": null,
+"tv": null,
+"url": "/hurling/allianz-hurling-league-roinn-1b/kildare-wexford/6a108f17-beff-4c91-a2b7-6e2c45eafc04"
+},
+{
+"id": "5720b943-e4f5-4500-80cd-120cd4e46011",
+"date": "2027-01-31T14:00:00+00:00",
+"time": "14:00:00",
+"tbc": false,
+"status": "active",
+"sport": "Hurling",
+"competition": "Allianz Hurling League Roinn 2",
+"competitionId": "7379cc86-e152-46d8-af24-da3456b89e47",
+"rank": 165,
+"group": "AHL2",
+"round": "Round 2",
+"home": {
+"id": "1e8c391a-bfde-9abe-a82d-75a2d6022154",
+"name": "Meath"
+},
+"away": {
+"id": "41e7637e-7b6a-9f27-a98b-84d3a1852168",
+"name": "Donegal"
+},
+"venueId": "ddd55e5f-e7d1-4e2a-9374-7d980a98479b",
+"venue": "St Loman's Park, Trim",
+"result": false,
+"score": null,
+"tickets": null,
+"tv": null,
+"url": "/hurling/allianz-hurling-league-roinn-2/meath-donegal/5720b943-e4f5-4500-80cd-120cd4e46011"
+},
+{
+"id": "8bd03e9f-da6c-4365-8bf2-27760556ed65",
+"date": "2027-01-31T14:00:00+00:00",
+"time": "14:00:00",
+"tbc": false,
+"status": "active",
+"sport": "Hurling",
+"competition": "Allianz Hurling League Roinn 2",
+"competitionId": "7379cc86-e152-46d8-af24-da3456b89e47",
+"rank": 165,
+"group": "AHL2",
+"round": "Round 2",
+"home": {
+"id": "936a40b7-e8ee-a0dc-537e-5f2edee12146",
+"name": "Westmeath"
+},
+"away": {
+"id": "7dc1c765-3ac4-2a05-642a-667959c12144",
+"name": "Wicklow"
+},
+"venueId": "93dcaa49-6b15-416e-9fbb-bb643a5ebd3a",
+"venue": "TEG Cusack Park, Westmeath",
+"result": false,
+"score": null,
+"tickets": null,
+"tv": null,
+"url": "/hurling/allianz-hurling-league-roinn-2/westmeath-wicklow/8bd03e9f-da6c-4365-8bf2-27760556ed65"
+},
+{
+"id": "37fb1ed7-f511-493c-bfc8-517aa4023586",
+"date": "2027-01-31T14:00:00+00:00",
+"time": "14:00:00",
+"tbc": false,
+"status": "active",
+"sport": "Hurling",
+"competition": "Allianz Hurling League Roinn 3",
+"competitionId": "b7c91fb2-40de-4fd4-8992-a045183f68d3",
+"rank": 169,
+"group": "AHL3",
+"round": "Round 2",
+"home": {
+"id": "bd0cc810-b580-b358-84bd-9df37c0e2169",
+"name": "Derry"
+},
+"away": {
+"id": "350db081-a661-5252-3535-4dd3e19b2151",
+"name": "Roscommon"
+},
+"venueId": "dafc6d23-29ca-4e4b-abb1-422faa9c3bf9",
+"venue": "Find Insurance Owenbeg",
+"result": false,
+"score": null,
+"tickets": null,
+"tv": null,
+"url": "/hurling/allianz-hurling-league-roinn-3/derry-roscommon/37fb1ed7-f511-493c-bfc8-517aa4023586"
+},
+{
+"id": "81e1c721-a043-4774-86d8-7ad35a296860",
+"date": "2027-01-31T14:00:00+00:00",
+"time": "14:00:00",
+"tbc": false,
+"status": "active",
+"sport": "Hurling",
+"competition": "Allianz Hurling League Roinn 3",
+"competitionId": "b7c91fb2-40de-4fd4-8992-a045183f68d3",
+"rank": 169,
+"group": "AHL3",
+"round": "Round 2",
+"home": {
+"id": "a381c2c3-5c91-57f6-b67f-d07d5a202155",
+"name": "Mayo"
+},
+"away": {
+"id": "e21e4e58-ad9a-b56e-8a46-34046da92148",
+"name": "Tyrone"
+},
+"venueId": "a5650f69-1117-4df1-a64f-5e649e392a46",
+"venue": "Hastings Insurance MacHale Park, Castlebar",
+"result": false,
+"score": null,
+"tickets": null,
+"tv": null,
+"url": "/hurling/allianz-hurling-league-roinn-3/mayo-tyrone/81e1c721-a043-4774-86d8-7ad35a296860"
+},
+{
+"id": "f73e2b62-b60c-4de0-83bc-dcfc1a1452b1",
+"date": "2027-01-31T15:00:00+00:00",
+"time": "15:00:00",
+"tbc": false,
+"status": "active",
+"sport": "Hurling",
+"competition": "Allianz Hurling League Roinn 1A",
+"competitionId": "9a4089b2-10da-4a57-a992-b0779020b15f",
+"rank": 9,
+"group": "AHL1A",
+"round": "Round 2",
+"home": {
+"id": "697e382c-fd25-b07a-3e62-275d3ee12158",
+"name": "Limerick"
+},
+"away": {
+"id": "32e05616-c8ed-6594-63f9-af00b1422166",
+"name": "Dublin"
+},
+"venueId": "aaafd3e2-bc96-412f-a9d9-00da90bf67e3",
+"venue": "TUS Gaelic Grounds",
+"result": false,
+"score": null,
+"tickets": null,
+"tv": null,
+"url": "/hurling/allianz-hurling-league-roinn-1a/limerick-dublin/f73e2b62-b60c-4de0-83bc-dcfc1a1452b1"
+},
+{
+"id": "27f840ce-c2a7-4d29-ad61-8db8111d857a",
+"date": "2027-01-31T15:45:00+00:00",
+"time": "15:45:00",
+"tbc": false,
+"status": "active",
+"sport": "Hurling",
+"competition": "Allianz Hurling League Roinn 1A",
+"competitionId": "9a4089b2-10da-4a57-a992-b0779020b15f",
+"rank": 9,
+"group": "AHL1A",
+"round": "Round 2",
+"home": {
+"id": "88a839f2-f6f1-4278-79fc-33ee4acf2170",
+"name": "Cork"
+},
+"away": {
+"id": "333ac5d9-0817-d691-1347-1fbb6e532161",
+"name": "Kilkenny"
+},
+"venueId": "81d41026-8e61-4377-89ea-a31fd0c41383",
+"venue": "SuperValu Páirc Uí Chaoimh, Cork",
+"result": false,
+"score": null,
+"tickets": null,
+"tv": null,
+"url": "/hurling/allianz-hurling-league-roinn-1a/cork-kilkenny/27f840ce-c2a7-4d29-ad61-8db8111d857a"
+},
+{
+"id": "310341ea-71de-4a25-87d3-a62d46e7be6c",
+"date": "2027-02-06T12:30:00+00:00",
+"time": "12:30:00",
+"tbc": false,
+"status": "active",
+"sport": "Hurling",
+"competition": "Allianz Hurling League Roinn 2",
+"competitionId": "7379cc86-e152-46d8-af24-da3456b89e47",
+"rank": 165,
+"group": "AHL2",
+"round": "Round 3",
+"home": {
+"id": "41e7637e-7b6a-9f27-a98b-84d3a1852168",
+"name": "Donegal"
+},
+"away": {
+"id": "7ba6d33c-373f-ea56-b725-8003b16c3763",
+"name": "London"
+},
+"venueId": "5aa37473-ff95-4421-83f5-407aaf243f58",
+"venue": "O'Donnell Park, Letterkenny",
+"result": false,
+"score": null,
+"tickets": null,
+"tv": null,
+"url": "/hurling/allianz-hurling-league-roinn-2/donegal-london/310341ea-71de-4a25-87d3-a62d46e7be6c"
+},
+{
+"id": "7ee71e87-3b9f-4e59-99a9-499c075975cc",
+"date": "2027-02-06T14:00:00+00:00",
+"time": "14:00:00",
+"tbc": false,
+"status": "active",
+"sport": "Hurling",
+"competition": "Allianz Hurling League Roinn 3",
+"competitionId": "b7c91fb2-40de-4fd4-8992-a045183f68d3",
+"rank": 169,
+"group": "AHL3",
+"round": "Round 3",
+"home": {
+"id": "24917db1-5c4e-37e4-2186-6448c9ab2150",
+"name": "Sligo"
+},
+"away": {
+"id": "bd0cc810-b580-b358-84bd-9df37c0e2169",
+"name": "Derry"
+},
+"venueId": "3c397a67-9d3c-4e40-9420-d5258b32b555",
+"venue": "Markievicz Park, Sligo",
+"result": false,
+"score": null,
+"tickets": null,
+"tv": null,
+"url": "/hurling/allianz-hurling-league-roinn-3/sligo-derry/7ee71e87-3b9f-4e59-99a9-499c075975cc"
+},
+{
+"id": "8d16a116-d624-48e5-87cd-ef903f6bdd4d",
+"date": "2027-02-06T14:00:00+00:00",
+"time": "14:00:00",
+"tbc": false,
+"status": "active",
+"sport": "Hurling",
+"competition": "Allianz Hurling League Roinn 4",
+"competitionId": "fd74d094-6e82-44ea-81e3-cdd1d0c0256a",
+"rank": 171,
+"group": "AHL4",
+"round": "Round 3",
+"home": {
+"id": "8929c70f-8d71-0e41-2d38-da624b212165",
+"name": "Fermanagh"
+},
+"away": {
+"id": "d1a21da7-bca4-abff-8b0b-61b875972174",
+"name": "Armagh"
+},
+"venueId": "54b4be41-4c0c-405c-8033-ebe68bbcff34",
+"venue": "Brewster Park, Enniskillen",
+"result": false,
+"score": null,
+"tickets": null,
+"tv": null,
+"url": "/hurling/allianz-hurling-league-roinn-4/fermanagh-armagh/8d16a116-d624-48e5-87cd-ef903f6bdd4d"
+},
+{
+"id": "eeba11a9-ab77-4a84-adfc-0cc8057c1c7b",
+"date": "2027-02-06T15:00:00+00:00",
+"time": "15:00:00",
+"tbc": false,
+"status": "active",
+"sport": "Hurling",
+"competition": "Allianz Hurling League Roinn 1B",
+"competitionId": "df54e046-c8b5-4758-9fb2-622a1f48bbda",
+"rank": 9,
+"group": "AHL1B",
+"round": "Round 3",
+"home": {
+"id": "6e5025cc-c7d6-38ae-4e72-4da893842163",
+"name": "Kerry"
+},
+"away": {
+"id": "a486cd07-e4ac-3d27-0571-622f4f312152",
+"name": "Offaly"
+},
+"venueId": "595e1c18-f56d-4ab3-a75f-9b38db3e3d8b",
+"venue": "Austin Stack Park, Tralee",
+"result": false,
+"score": null,
+"tickets": null,
+"tv": null,
+"url": "/hurling/allianz-hurling-league-roinn-1b/kerry-offaly/eeba11a9-ab77-4a84-adfc-0cc8057c1c7b"
+},
+{
+"id": "9b0040bd-fd17-4405-bf8f-4e64654d2711",
+"date": "2027-02-06T17:00:00+00:00",
+"time": "17:00:00",
+"tbc": false,
+"status": "active",
+"sport": "Hurling",
+"competition": "Allianz Hurling League Roinn 1B",
+"competitionId": "df54e046-c8b5-4758-9fb2-622a1f48bbda",
+"rank": 9,
+"group": "AHL1B",
+"round": "Round 3",
+"home": {
+"id": "c182f930-a063-1705-7d31-c73bb2fe2145",
+"name": "Wexford"
+},
+"away": {
+"id": "0d73a250-92e5-c1c9-769a-9f3255ca2147",
+"name": "Waterford"
+},
+"venueId": "4fd1f27f-526d-4ffd-840c-c2f9f5cd20aa",
+"venue": "Chadwicks Wexford Park",
+"result": false,
+"score": null,
+"tickets": null,
+"tv": null,
+"url": "/hurling/allianz-hurling-league-roinn-1b/wexford-waterford/9b0040bd-fd17-4405-bf8f-4e64654d2711"
+},
+{
+"id": "e74bab86-a53e-4baf-a2cd-059a0ad8b834",
+"date": "2027-02-06T19:30:00+00:00",
+"time": "19:30:00",
+"tbc": false,
+"status": "active",
+"sport": "Hurling",
+"competition": "Allianz Hurling League Roinn 1A",
+"competitionId": "9a4089b2-10da-4a57-a992-b0779020b15f",
+"rank": 9,
+"group": "AHL1A",
+"round": "Round 3",
+"home": {
+"id": "c3e4035a-f2a1-cde9-f21e-1ae1951a2164",
+"name": "Galway"
+},
+"away": {
+"id": "d30960ce-77e8-3d89-6503-d43ba2492149",
+"name": "Tipperary"
+},
+"venueId": "f721c625-53a3-4231-ad7b-7059d8da7db3",
+"venue": "ECC Pearse Stadium, Salthill",
+"result": false,
+"score": null,
+"tickets": null,
+"tv": null,
+"url": "/hurling/allianz-hurling-league-roinn-1a/galway-tipperary/e74bab86-a53e-4baf-a2cd-059a0ad8b834"
+},
+{
+"id": "66cebdfc-7fc9-4b66-a5c9-8c8bcc9b84a4",
+"date": "2027-02-07T12:30:00+00:00",
+"time": "12:30:00",
+"tbc": false,
+"status": "active",
+"sport": "Hurling",
+"competition": "Allianz Hurling League Roinn 4",
+"competitionId": "fd74d094-6e82-44ea-81e3-cdd1d0c0256a",
+"rank": 171,
+"group": "AHL4",
+"round": "Round 3",
+"home": {
+"id": "9cb9ed4f-35cf-7c2f-295c-c2bc6f733021",
+"name": "Lancashire"
+},
+"away": {
+"id": "9978b706-3e29-7d84-bb2a-c8e46c1c2172",
+"name": "Cavan"
+},
+"venueId": "a91ea0ee-60b3-45a4-95fb-1a057cd87b33",
+"venue": "Lancashire GAA Centre of Excellence, Broughton Park, Manchester",
+"result": false,
+"score": null,
+"tickets": null,
+"tv": null,
+"url": "/hurling/allianz-hurling-league-roinn-4/lancashire-cavan/66cebdfc-7fc9-4b66-a5c9-8c8bcc9b84a4"
+},
+{
+"id": "bf190221-5bc8-4967-98d0-9ce2a383f5b8",
+"date": "2027-02-07T13:00:00+00:00",
+"time": "13:00:00",
+"tbc": false,
+"status": "active",
+"sport": "Hurling",
+"competition": "Allianz Hurling League Roinn 2",
+"competitionId": "7379cc86-e152-46d8-af24-da3456b89e47",
+"rank": 165,
+"group": "AHL2",
+"round": "Round 3",
+"home": {
+"id": "2596a54c-dbb5-55cf-d09c-d5d991da2167",
+"name": "Down"
+},
+"away": {
+"id": "7bc1ec1d-9c34-2635-7e69-acd5bf322173",
+"name": "Carlow"
+},
+"venueId": "edefb4b1-fa85-4b6b-9980-24fc6fe70467",
+"venue": "McKenna Park, Ballycran",
+"result": false,
+"score": null,
+"tickets": null,
+"tv": null,
+"url": "/hurling/allianz-hurling-league-roinn-2/down-carlow/bf190221-5bc8-4967-98d0-9ce2a383f5b8"
+},
+{
+"id": "2f9b093b-1fbd-4e97-a4d6-22fe1bd78657",
+"date": "2027-02-07T13:00:00+00:00",
+"time": "13:00:00",
+"tbc": false,
+"status": "active",
+"sport": "Hurling",
+"competition": "Allianz Hurling League Roinn 4",
+"competitionId": "fd74d094-6e82-44ea-81e3-cdd1d0c0256a",
+"rank": 171,
+"group": "AHL4",
+"round": "Round 3",
+"home": {
+"id": "e5522f7a-c7cd-76f1-9b39-6595c9c23024",
+"name": "Warwickshire"
+},
+"away": {
+"id": "ddd9dda6-bfaf-0bb1-525a-8a27c3ee2159",
+"name": "Leitrim"
+},
+"venueId": "e9ecc463-bc8a-4c62-b646-3b12e38e92ae",
+"venue": "Páirc na hÉireann, Birmingham",
+"result": false,
+"score": null,
+"tickets": null,
+"tv": null,
+"url": "/hurling/allianz-hurling-league-roinn-4/warwickshire-leitrim/2f9b093b-1fbd-4e97-a4d6-22fe1bd78657"
+},
+{
+"id": "5d52e118-c3ae-4781-b99b-5c1ef51df0e3",
+"date": "2027-02-07T13:30:00+00:00",
+"time": "13:30:00",
+"tbc": false,
+"status": "active",
+"sport": "Hurling",
+"competition": "Allianz Hurling League Roinn 1A",
+"competitionId": "9a4089b2-10da-4a57-a992-b0779020b15f",
+"rank": 9,
+"group": "AHL1A",
+"round": "Round 3",
+"home": {
+"id": "f8e59f4b-2fe7-c570-5bf8-78bbd4942171",
+"name": "Clare"
+},
+"away": {
+"id": "88a839f2-f6f1-4278-79fc-33ee4acf2170",
+"name": "Cork"
+},
+"venueId": "0198790f-7890-4d73-9ab4-0bfcf8652c59",
+"venue": "Zimmer Biomet Páirc Chíosóg, Ennis",
+"result": false,
+"score": null,
+"tickets": null,
+"tv": null,
+"url": "/hurling/allianz-hurling-league-roinn-1a/clare-cork/5d52e118-c3ae-4781-b99b-5c1ef51df0e3"
+},
+{
+"id": "586543b6-14f3-4247-b277-a0780c3d730d",
+"date": "2027-02-07T14:00:00+00:00",
+"time": "14:00:00",
+"tbc": false,
+"status": "active",
+"sport": "Hurling",
+"competition": "Allianz Hurling League Roinn 1B",
+"competitionId": "df54e046-c8b5-4758-9fb2-622a1f48bbda",
+"rank": 9,
+"group": "AHL1B",
+"round": "Round 3",
+"home": {
+"id": "1819932f-f5cf-474f-4f19-e7c702462160",
+"name": "Laois"
+},
+"away": {
+"id": "86e78499-eeb3-3fb9-cac1-6b7555b52162",
+"name": "Kildare"
+},
+"venueId": "8f8eb74b-df7e-438d-8c73-119ebde8b3c3",
+"venue": "Laois Hire O'Moore Park, Portlaoise",
+"result": false,
+"score": null,
+"tickets": null,
+"tv": null,
+"url": "/hurling/allianz-hurling-league-roinn-1b/laois-kildare/586543b6-14f3-4247-b277-a0780c3d730d"
+},
+{
+"id": "cf7be39a-524b-460d-bd49-4fbe0979de21",
+"date": "2027-02-07T14:00:00+00:00",
+"time": "14:00:00",
+"tbc": false,
+"status": "active",
+"sport": "Hurling",
+"competition": "Allianz Hurling League Roinn 2",
+"competitionId": "7379cc86-e152-46d8-af24-da3456b89e47",
+"rank": 165,
+"group": "AHL2",
+"round": "Round 3",
+"home": {
+"id": "7dc1c765-3ac4-2a05-642a-667959c12144",
+"name": "Wicklow"
+},
+"away": {
+"id": "1e8c391a-bfde-9abe-a82d-75a2d6022154",
+"name": "Meath"
+},
+"venueId": "630258b9-3d20-44e0-ab4f-b8e10406c070",
+"venue": "Echelon Park, Aughrim",
+"result": false,
+"score": null,
+"tickets": null,
+"tv": null,
+"url": "/hurling/allianz-hurling-league-roinn-2/wicklow-meath/cf7be39a-524b-460d-bd49-4fbe0979de21"
+},
+{
+"id": "388e3016-56b6-43ca-9998-9172c649d63c",
+"date": "2027-02-07T14:00:00+00:00",
+"time": "14:00:00",
+"tbc": false,
+"status": "active",
+"sport": "Hurling",
+"competition": "Allianz Hurling League Roinn 3",
+"competitionId": "b7c91fb2-40de-4fd4-8992-a045183f68d3",
+"rank": 169,
+"group": "AHL3",
+"round": "Round 3",
+"home": {
+"id": "e21e4e58-ad9a-b56e-8a46-34046da92148",
+"name": "Tyrone"
+},
+"away": {
+"id": "350db081-a661-5252-3535-4dd3e19b2151",
+"name": "Roscommon"
+},
+"venueId": "8a2549df-2028-44f4-ae8e-abb54bb1e1b1",
+"venue": "Garvaghey",
+"result": false,
+"score": null,
+"tickets": null,
+"tv": null,
+"url": "/hurling/allianz-hurling-league-roinn-3/tyrone-roscommon/388e3016-56b6-43ca-9998-9172c649d63c"
+},
+{
+"id": "aed69547-e43b-4428-a1cb-b4e44b5f91e7",
+"date": "2027-02-07T14:00:00+00:00",
+"time": "14:00:00",
+"tbc": false,
+"status": "active",
+"sport": "Hurling",
+"competition": "Allianz Hurling League Roinn 3",
+"competitionId": "b7c91fb2-40de-4fd4-8992-a045183f68d3",
+"rank": 169,
+"group": "AHL3",
+"round": "Round 3",
+"home": {
+"id": "a381c2c3-5c91-57f6-b67f-d07d5a202155",
+"name": "Mayo"
+},
+"away": {
+"id": "ee26fc66-b136-9c76-2533-3bedafbf2156",
+"name": "Louth"
+},
+"venueId": "a5650f69-1117-4df1-a64f-5e649e392a46",
+"venue": "Hastings Insurance MacHale Park, Castlebar",
+"result": false,
+"score": null,
+"tickets": null,
+"tv": null,
+"url": "/hurling/allianz-hurling-league-roinn-3/mayo-louth/aed69547-e43b-4428-a1cb-b4e44b5f91e7"
+},
+{
+"id": "bdfcede9-b87f-4d1f-b545-95113c63a21e",
+"date": "2027-02-07T15:45:00+00:00",
+"time": "15:45:00",
+"tbc": false,
+"status": "active",
+"sport": "Hurling",
+"competition": "Allianz Hurling League Roinn 1A",
+"competitionId": "9a4089b2-10da-4a57-a992-b0779020b15f",
+"rank": 9,
+"group": "AHL1A",
+"round": "Round 3",
+"home": {
+"id": "32e05616-c8ed-6594-63f9-af00b1422166",
+"name": "Dublin"
+},
+"away": {
+"id": "333ac5d9-0817-d691-1347-1fbb6e532161",
+"name": "Kilkenny"
+},
+"venueId": "36e39056-a119-4f14-81ed-49bb9691b04c",
+"venue": "Parnell Park, Dublin",
+"result": false,
+"score": null,
+"tickets": null,
+"tv": null,
+"url": "/hurling/allianz-hurling-league-roinn-1a/dublin-kilkenny/bdfcede9-b87f-4d1f-b545-95113c63a21e"
+},
+{
+"id": "914f293b-91e1-4181-8540-35503b7bc904",
+"date": "2027-02-13T14:30:00+00:00",
+"time": "14:30:00",
+"tbc": false,
+"status": "active",
+"sport": "Football",
+"competition": "Allianz Football League Roinn 4",
+"competitionId": "2d90e52a-5a67-4510-a448-4936d3b10a1c",
+"rank": 7,
+"group": "AFL4",
+"round": "Round 3",
+"home": {
+"id": "ddd9dda6-bfaf-0bb1-525a-8a27c3ee2159",
+"name": "Leitrim"
+},
+"away": {
+"id": "697e382c-fd25-b07a-3e62-275d3ee12158",
+"name": "Limerick"
+},
+"venueId": "e8fe6c11-9763-4cab-a721-6eea7112549f",
+"venue": "Heartland Credit Union Páirc Seán MacDiarmada",
+"result": false,
+"score": null,
+"tickets": null,
+"tv": null,
+"url": "/football/allianz-football-league-roinn-4/leitrim-limerick/914f293b-91e1-4181-8540-35503b7bc904"
+},
+{
+"id": "0b83f3ab-9fe5-44ae-b849-ee85c6c07e14",
+"date": "2027-02-13T17:15:00+00:00",
+"time": "17:15:00",
+"tbc": false,
+"status": "active",
+"sport": "Football",
+"competition": "Allianz Football League Roinn 1",
+"competitionId": "174f5cac-eeeb-45e9-ae1c-5a3f1b00717d",
+"rank": 7,
+"group": "AFL1",
+"round": "Round 3",
+"home": {
+"id": "41e7637e-7b6a-9f27-a98b-84d3a1852168",
+"name": "Donegal"
+},
+"away": {
+"id": "1e8c391a-bfde-9abe-a82d-75a2d6022154",
+"name": "Meath"
+},
+"venueId": "b97df003-316f-452e-87f3-822cecc816ce",
+"venue": "Ballybofey",
+"result": false,
+"score": null,
+"tickets": null,
+"tv": null,
+"url": "/football/allianz-football-league-roinn-1/donegal-meath/0b83f3ab-9fe5-44ae-b849-ee85c6c07e14"
+},
+{
+"id": "0b28cdb6-3a74-4b24-a40c-4423bdf15b3b",
+"date": "2027-02-13T18:00:00+00:00",
+"time": "18:00:00",
+"tbc": false,
+"status": "active",
+"sport": "Football",
+"competition": "Allianz Football League Roinn 2",
+"competitionId": "f5b655d4-99ce-4bb4-9ce2-418508550846",
+"rank": 7,
+"group": "AFL2",
+"round": "Round 3",
+"home": {
+"id": "9978b706-3e29-7d84-bb2a-c8e46c1c2172",
+"name": "Cavan"
+},
+"away": {
+"id": "bd0cc810-b580-b358-84bd-9df37c0e2169",
+"name": "Derry"
+},
+"venueId": "edb4d5a9-2ef6-4bec-92cd-2d4dfde3895c",
+"venue": "Kingspan Breffni, Cavan",
+"result": false,
+"score": null,
+"tickets": null,
+"tv": null,
+"url": "/football/allianz-football-league-roinn-2/cavan-derry/0b28cdb6-3a74-4b24-a40c-4423bdf15b3b"
+},
+{
+"id": "7e4a334a-68e5-4c91-8c3f-4e3559a7fecf",
+"date": "2027-02-13T18:00:00+00:00",
+"time": "18:00:00",
+"tbc": false,
+"status": "active",
+"sport": "Football",
+"competition": "Allianz Football League Roinn 2",
+"competitionId": "f5b655d4-99ce-4bb4-9ce2-418508550846",
+"rank": 7,
+"group": "AFL2",
+"round": "Round 3",
+"home": {
+"id": "32e05616-c8ed-6594-63f9-af00b1422166",
+"name": "Dublin"
+},
+"away": {
+"id": "c182f930-a063-1705-7d31-c73bb2fe2145",
+"name": "Wexford"
+},
+"venueId": "36e39056-a119-4f14-81ed-49bb9691b04c",
+"venue": "Parnell Park, Dublin",
+"result": false,
+"score": null,
+"tickets": null,
+"tv": null,
+"url": "/football/allianz-football-league-roinn-2/dublin-wexford/7e4a334a-68e5-4c91-8c3f-4e3559a7fecf"
+},
+{
+"id": "5c0ce02a-d86f-4f13-ae7c-b037aaaca53a",
+"date": "2027-02-13T18:00:00+00:00",
+"time": "18:00:00",
+"tbc": false,
+"status": "active",
+"sport": "Football",
+"competition": "Allianz Football League Roinn 3",
+"competitionId": "f04ba1c1-eee9-49c0-93b2-5b859786b47c",
+"rank": 7,
+"group": "AFL3",
+"round": "Round 3",
+"home": {
+"id": "1819932f-f5cf-474f-4f19-e7c702462160",
+"name": "Laois"
+},
+"away": {
+"id": "a486cd07-e4ac-3d27-0571-622f4f312152",
+"name": "Offaly"
+},
+"venueId": "8f8eb74b-df7e-438d-8c73-119ebde8b3c3",
+"venue": "Laois Hire O'Moore Park, Portlaoise",
+"result": false,
+"score": null,
+"tickets": null,
+"tv": null,
+"url": "/football/allianz-football-league-roinn-3/laois-offaly/5c0ce02a-d86f-4f13-ae7c-b037aaaca53a"
+},
+{
+"id": "ca9729e2-618a-4587-968c-b3d8989c0c59",
+"date": "2027-02-13T18:00:00+00:00",
+"time": "18:00:00",
+"tbc": false,
+"status": "active",
+"sport": "Football",
+"competition": "Allianz Football League Roinn 4",
+"competitionId": "2d90e52a-5a67-4510-a448-4936d3b10a1c",
+"rank": 7,
+"group": "AFL4",
+"round": "Round 3",
+"home": {
+"id": "0d73a250-92e5-c1c9-769a-9f3255ca2147",
+"name": "Waterford"
+},
+"away": {
+"id": "d30960ce-77e8-3d89-6503-d43ba2492149",
+"name": "Tipperary"
+},
+"venueId": "6c6b943a-a494-4fb8-93d6-2819ac9828ff",
+"venue": "Cappoquin Logistics Fraher Field",
+"result": false,
+"score": null,
+"tickets": null,
+"tv": null,
+"url": "/football/allianz-football-league-roinn-4/waterford-tipperary/ca9729e2-618a-4587-968c-b3d8989c0c59"
+},
+{
+"id": "c58a1d82-b722-426b-8986-3a8af9d84c71",
+"date": "2027-02-13T19:00:00+00:00",
+"time": "19:00:00",
+"tbc": false,
+"status": "active",
+"sport": "Football",
+"competition": "Allianz Football League Roinn 1",
+"competitionId": "174f5cac-eeeb-45e9-ae1c-5a3f1b00717d",
+"rank": 7,
+"group": "AFL1",
+"round": "Round 3",
+"home": {
+"id": "a381c2c3-5c91-57f6-b67f-d07d5a202155",
+"name": "Mayo"
+},
+"away": {
+"id": "c3e4035a-f2a1-cde9-f21e-1ae1951a2164",
+"name": "Galway"
+},
+"venueId": "a5650f69-1117-4df1-a64f-5e649e392a46",
+"venue": "Hastings Insurance MacHale Park, Castlebar",
+"result": false,
+"score": null,
+"tickets": null,
+"tv": null,
+"url": "/football/allianz-football-league-roinn-1/mayo-galway/c58a1d82-b722-426b-8986-3a8af9d84c71"
+},
+{
+"id": "46f03378-8738-49bb-9000-33e64b6e5c80",
+"date": "2027-02-14T13:00:00+00:00",
+"time": "13:00:00",
+"tbc": false,
+"status": "active",
+"sport": "Football",
+"competition": "Allianz Football League Roinn 4",
+"competitionId": "2d90e52a-5a67-4510-a448-4936d3b10a1c",
+"rank": 7,
+"group": "AFL4",
+"round": "Round 3",
+"home": {
+"id": "7ba6d33c-373f-ea56-b725-8003b16c3763",
+"name": "London"
+},
+"away": {
+"id": "211c1e0b-83b9-c69f-a9c4-bdede2032175",
+"name": "Antrim"
+},
+"venueId": "593966c8-66d2-46b9-8e06-0bd56e1fea96",
+"venue": "McGovern Park, Ruislip",
+"result": false,
+"score": null,
+"tickets": null,
+"tv": null,
+"url": "/football/allianz-football-league-roinn-4/london-antrim/46f03378-8738-49bb-9000-33e64b6e5c80"
+},
+{
+"id": "fe170108-eaad-41f4-9c85-47348993da3c",
+"date": "2027-02-14T13:00:00+00:00",
+"time": "13:00:00",
+"tbc": false,
+"status": "active",
+"sport": "Football",
+"competition": "Allianz Football League Roinn 4",
+"competitionId": "2d90e52a-5a67-4510-a448-4936d3b10a1c",
+"rank": 7,
+"group": "AFL4",
+"round": "Round 3",
+"home": {
+"id": "7dc1c765-3ac4-2a05-642a-667959c12144",
+"name": "Wicklow"
+},
+"away": {
+"id": "8929c70f-8d71-0e41-2d38-da624b212165",
+"name": "Fermanagh"
+},
+"venueId": "fa801c2c-f75c-4ba0-b8e7-f0dbd257f109",
+"venue": "Echelon Park, Aughrim",
+"result": false,
+"score": null,
+"tickets": null,
+"tv": null,
+"url": "/football/allianz-football-league-roinn-4/wicklow-fermanagh/fe170108-eaad-41f4-9c85-47348993da3c"
+},
+{
+"id": "608ccff1-69b2-409c-8c93-45ce30f3c247",
+"date": "2027-02-14T13:30:00+00:00",
+"time": "13:30:00",
+"tbc": false,
+"status": "active",
+"sport": "Football",
+"competition": "Allianz Football League Roinn 1",
+"competitionId": "174f5cac-eeeb-45e9-ae1c-5a3f1b00717d",
+"rank": 7,
+"group": "AFL1",
+"round": "Round 3",
+"home": {
+"id": "d1a21da7-bca4-abff-8b0b-61b875972174",
+"name": "Armagh"
+},
+"away": {
+"id": "88a839f2-f6f1-4278-79fc-33ee4acf2170",
+"name": "Cork"
+},
+"venueId": "5f1167b6-0656-4f1c-894f-8c03e9d90378",
+"venue": "BOX-IT Athletic Grounds, Armagh",
+"result": false,
+"score": null,
+"tickets": null,
+"tv": null,
+"url": "/football/allianz-football-league-roinn-1/armagh-cork/608ccff1-69b2-409c-8c93-45ce30f3c247"
+},
+{
+"id": "e204136d-d100-4bd1-aa74-e47ee5f223cc",
+"date": "2027-02-14T13:30:00+00:00",
+"time": "13:30:00",
+"tbc": false,
+"status": "active",
+"sport": "Football",
+"competition": "Allianz Football League Roinn 1",
+"competitionId": "174f5cac-eeeb-45e9-ae1c-5a3f1b00717d",
+"rank": 7,
+"group": "AFL1",
+"round": "Round 3",
+"home": {
+"id": "350db081-a661-5252-3535-4dd3e19b2151",
+"name": "Roscommon"
+},
+"away": {
+"id": "6e5025cc-c7d6-38ae-4e72-4da893842163",
+"name": "Kerry"
+},
+"venueId": "f3b4ccda-1604-4b16-b8b0-8796246fad50",
+"venue": "King & Moffatt Dr. Hyde Park",
+"result": false,
+"score": null,
+"tickets": null,
+"tv": null,
+"url": "/football/allianz-football-league-roinn-1/roscommon-kerry/e204136d-d100-4bd1-aa74-e47ee5f223cc"
+},
+{
+"id": "a046c12b-1601-4ac5-b9ea-8780f1f396f5",
+"date": "2027-02-14T14:00:00+00:00",
+"time": "14:00:00",
+"tbc": false,
+"status": "active",
+"sport": "Football",
+"competition": "Allianz Football League Roinn 2",
+"competitionId": "f5b655d4-99ce-4bb4-9ce2-418508550846",
+"rank": 7,
+"group": "AFL2",
+"round": "Round 3",
+"home": {
+"id": "ee26fc66-b136-9c76-2533-3bedafbf2156",
+"name": "Louth"
+},
+"away": {
+"id": "2596a54c-dbb5-55cf-d09c-d5d991da2167",
+"name": "Down"
+},
+"venueId": "08e8728c-ad7f-4772-a200-9e32c0369cc1",
+"venue": "DEFY Pairc Mhuire, Ardee",
+"result": false,
+"score": null,
+"tickets": null,
+"tv": null,
+"url": "/football/allianz-football-league-roinn-2/louth-down/a046c12b-1601-4ac5-b9ea-8780f1f396f5"
+},
+{
+"id": "3b2884b1-8d1f-4d37-a7e9-137e88427470",
+"date": "2027-02-14T14:00:00+00:00",
+"time": "14:00:00",
+"tbc": false,
+"status": "active",
+"sport": "Football",
+"competition": "Allianz Football League Roinn 3",
+"competitionId": "f04ba1c1-eee9-49c0-93b2-5b859786b47c",
+"rank": 7,
+"group": "AFL3",
+"round": "Round 3",
+"home": {
+"id": "86e78499-eeb3-3fb9-cac1-6b7555b52162",
+"name": "Kildare"
+},
+"away": {
+"id": "24917db1-5c4e-37e4-2186-6448c9ab2150",
+"name": "Sligo"
+},
+"venueId": "c797b913-8551-4a6f-9e31-678e02755b5f",
+"venue": "Cedral St Conleth's Park, Newbridge",
+"result": false,
+"score": null,
+"tickets": null,
+"tv": null,
+"url": "/football/allianz-football-league-roinn-3/kildare-sligo/3b2884b1-8d1f-4d37-a7e9-137e88427470"
+},
+{
+"id": "6de13219-d416-47a9-8799-66153344aad7",
+"date": "2027-02-14T14:00:00+00:00",
+"time": "14:00:00",
+"tbc": false,
+"status": "active",
+"sport": "Football",
+"competition": "Allianz Football League Roinn 3",
+"competitionId": "f04ba1c1-eee9-49c0-93b2-5b859786b47c",
+"rank": 7,
+"group": "AFL3",
+"round": "Round 3",
+"home": {
+"id": "936a40b7-e8ee-a0dc-537e-5f2edee12146",
+"name": "Westmeath"
+},
+"away": {
+"id": "f8e59f4b-2fe7-c570-5bf8-78bbd4942171",
+"name": "Clare"
+},
+"venueId": "93dcaa49-6b15-416e-9fbb-bb643a5ebd3a",
+"venue": "TEG Cusack Park, Westmeath",
+"result": false,
+"score": null,
+"tickets": null,
+"tv": null,
+"url": "/football/allianz-football-league-roinn-3/westmeath-clare/6de13219-d416-47a9-8799-66153344aad7"
+},
+{
+"id": "dd8f9eb8-39e8-40c3-a087-bb5dc3878c8e",
+"date": "2027-02-14T14:00:00+00:00",
+"time": "14:00:00",
+"tbc": false,
+"status": "active",
+"sport": "Football",
+"competition": "Allianz Football League Roinn 3",
+"competitionId": "f04ba1c1-eee9-49c0-93b2-5b859786b47c",
+"rank": 7,
+"group": "AFL3",
+"round": "Round 3",
+"home": {
+"id": "d5425997-94c1-cf06-7d90-638b5d392157",
+"name": "Longford"
+},
+"away": {
+"id": "7bc1ec1d-9c34-2635-7e69-acd5bf322173",
+"name": "Carlow"
+},
+"venueId": "6bfe97a8-c7be-496c-80d4-e8eff5366b15",
+"venue": "Glennon Brother's Pearse Park",
+"result": false,
+"score": null,
+"tickets": null,
+"tv": null,
+"url": "/football/allianz-football-league-roinn-3/longford-carlow/dd8f9eb8-39e8-40c3-a087-bb5dc3878c8e"
+},
+{
+"id": "1e1b4ca0-147a-4c28-aedf-006f41e62b4d",
+"date": "2027-02-14T15:30:00+00:00",
+"time": "15:30:00",
+"tbc": false,
+"status": "active",
+"sport": "Football",
+"competition": "Allianz Football League Roinn 2",
+"competitionId": "f5b655d4-99ce-4bb4-9ce2-418508550846",
+"rank": 7,
+"group": "AFL2",
+"round": "Round 3",
+"home": {
+"id": "cb8da676-7461-f281-2ae4-290eac7c2153",
+"name": "Monaghan"
+},
+"away": {
+"id": "e21e4e58-ad9a-b56e-8a46-34046da92148",
+"name": "Tyrone"
+},
+"venueId": "30740ae9-6270-4862-85de-89c50fe8aeb3",
+"venue": "Páirc Grattan, Inniskeen",
+"result": false,
+"score": null,
+"tickets": null,
+"tv": null,
+"url": "/football/allianz-football-league-roinn-2/monaghan-tyrone/1e1b4ca0-147a-4c28-aedf-006f41e62b4d"
+},
+{
+"id": "898be963-0eb8-4b8d-a63c-8003f5f38dd7",
+"date": "2027-02-20T13:00:00+00:00",
+"time": "13:00:00",
+"tbc": false,
+"status": "active",
+"sport": "Hurling",
+"competition": "Allianz Hurling League Roinn 4",
+"competitionId": "fd74d094-6e82-44ea-81e3-cdd1d0c0256a",
+"rank": 171,
+"group": "AHL4",
+"round": "Round 4",
+"home": {
+"id": "8929c70f-8d71-0e41-2d38-da624b212165",
+"name": "Fermanagh"
+},
+"away": {
+"id": "9cb9ed4f-35cf-7c2f-295c-c2bc6f733021",
+"name": "Lancashire"
+},
+"venueId": "54b4be41-4c0c-405c-8033-ebe68bbcff34",
+"venue": "Brewster Park, Enniskillen",
+"result": false,
+"score": null,
+"tickets": null,
+"tv": null,
+"url": "/hurling/allianz-hurling-league-roinn-4/fermanagh-lancashire/898be963-0eb8-4b8d-a63c-8003f5f38dd7"
+},
+{
+"id": "0b2bdaa1-6481-4146-b126-a75bb3e5dcd4",
+"date": "2027-02-20T14:30:00+00:00",
+"time": "14:30:00",
+"tbc": false,
+"status": "active",
+"sport": "Football",
+"competition": "Allianz Football League Roinn 2",
+"competitionId": "f5b655d4-99ce-4bb4-9ce2-418508550846",
+"rank": 7,
+"group": "AFL2",
+"round": "Round 4",
+"home": {
+"id": "ee26fc66-b136-9c76-2533-3bedafbf2156",
+"name": "Louth"
+},
+"away": {
+"id": "c182f930-a063-1705-7d31-c73bb2fe2145",
+"name": "Wexford"
+},
+"venueId": "08e8728c-ad7f-4772-a200-9e32c0369cc1",
+"venue": "DEFY Pairc Mhuire, Ardee",
+"result": false,
+"score": null,
+"tickets": null,
+"tv": null,
+"url": "/football/allianz-football-league-roinn-2/louth-wexford/0b2bdaa1-6481-4146-b126-a75bb3e5dcd4"
+},
+{
+"id": "033bc18f-ec54-4497-9f1d-9cf660cc8a1e",
+"date": "2027-02-20T14:30:00+00:00",
+"time": "14:30:00",
+"tbc": false,
+"status": "active",
+"sport": "Hurling",
+"competition": "Allianz Hurling League Roinn 4",
+"competitionId": "fd74d094-6e82-44ea-81e3-cdd1d0c0256a",
+"rank": 171,
+"group": "AHL4",
+"round": "Round 4",
+"home": {
+"id": "cb8da676-7461-f281-2ae4-290eac7c2153",
+"name": "Monaghan"
+},
+"away": {
+"id": "e5522f7a-c7cd-76f1-9b39-6595c9c23024",
+"name": "Warwickshire"
+},
+"venueId": "30740ae9-6270-4862-85de-89c50fe8aeb3",
+"venue": "Páirc Grattan, Inniskeen",
+"result": false,
+"score": null,
+"tickets": null,
+"tv": null,
+"url": "/hurling/allianz-hurling-league-roinn-4/monaghan-warwickshire/033bc18f-ec54-4497-9f1d-9cf660cc8a1e"
+},
+{
+"id": "58ffc017-e7c3-4bf1-9e82-28bc82da1709",
+"date": "2027-02-20T15:45:00+00:00",
+"time": "15:45:00",
+"tbc": false,
+"status": "active",
+"sport": "Hurling",
+"competition": "Allianz Hurling League Roinn 2",
+"competitionId": "7379cc86-e152-46d8-af24-da3456b89e47",
+"rank": 165,
+"group": "AHL2",
+"round": "Round 4",
+"home": {
+"id": "1e8c391a-bfde-9abe-a82d-75a2d6022154",
+"name": "Meath"
+},
+"away": {
+"id": "7bc1ec1d-9c34-2635-7e69-acd5bf322173",
+"name": "Carlow"
+},
+"venueId": "7f4b346c-7c3c-4e1e-9de1-2ce262fb69fc",
+"venue": "Páirc an Chrócaigh",
+"result": false,
+"score": null,
+"tickets": null,
+"tv": null,
+"url": "/hurling/allianz-hurling-league-roinn-2/meath-carlow/58ffc017-e7c3-4bf1-9e82-28bc82da1709"
+},
+{
+"id": "6c660b88-e71a-44c8-b8ef-34903311f32c",
+"date": "2027-02-20T16:00:00+00:00",
+"time": "16:00:00",
+"tbc": false,
+"status": "active",
+"sport": "Football",
+"competition": "Allianz Football League Roinn 4",
+"competitionId": "2d90e52a-5a67-4510-a448-4936d3b10a1c",
+"rank": 7,
+"group": "AFL4",
+"round": "Round 4",
+"home": {
+"id": "0d73a250-92e5-c1c9-769a-9f3255ca2147",
+"name": "Waterford"
+},
+"away": {
+"id": "697e382c-fd25-b07a-3e62-275d3ee12158",
+"name": "Limerick"
+},
+"venueId": "6c6b943a-a494-4fb8-93d6-2819ac9828ff",
+"venue": "Cappoquin Logistics Fraher Field",
+"result": false,
+"score": null,
+"tickets": null,
+"tv": null,
+"url": "/football/allianz-football-league-roinn-4/waterford-limerick/6c660b88-e71a-44c8-b8ef-34903311f32c"
+},
+{
+"id": "da41e6ce-ac8c-4a33-9a21-8687611d9dee",
+"date": "2027-02-20T17:00:00+00:00",
+"time": "17:00:00",
+"tbc": false,
+"status": "active",
+"sport": "Football",
+"competition": "Allianz Football League Roinn 1",
+"competitionId": "174f5cac-eeeb-45e9-ae1c-5a3f1b00717d",
+"rank": 7,
+"group": "AFL1",
+"round": "Round 4",
+"home": {
+"id": "c3e4035a-f2a1-cde9-f21e-1ae1951a2164",
+"name": "Galway"
+},
+"away": {
+"id": "d1a21da7-bca4-abff-8b0b-61b875972174",
+"name": "Armagh"
+},
+"venueId": "f721c625-53a3-4231-ad7b-7059d8da7db3",
+"venue": "ECC Pearse Stadium, Salthill",
+"result": false,
+"score": null,
+"tickets": null,
+"tv": null,
+"url": "/football/allianz-football-league-roinn-1/galway-armagh/da41e6ce-ac8c-4a33-9a21-8687611d9dee"
+},
+{
+"id": "8592f52d-9e12-49fd-a157-fda333c1905b",
+"date": "2027-02-20T17:00:00+00:00",
+"time": "17:00:00",
+"tbc": false,
+"status": "active",
+"sport": "Football",
+"competition": "Allianz Football League Roinn 2",
+"competitionId": "f5b655d4-99ce-4bb4-9ce2-418508550846",
+"rank": 7,
+"group": "AFL2",
+"round": "Round 4",
+"home": {
+"id": "bd0cc810-b580-b358-84bd-9df37c0e2169",
+"name": "Derry"
+},
+"away": {
+"id": "32e05616-c8ed-6594-63f9-af00b1422166",
+"name": "Dublin"
+},
+"venueId": "1d1e7f46-7380-4641-928b-846be9c18e49",
+"venue": "Find Insurance Celtic Park, Derry",
+"result": false,
+"score": null,
+"tickets": null,
+"tv": null,
+"url": "/football/allianz-football-league-roinn-2/derry-dublin/8592f52d-9e12-49fd-a157-fda333c1905b"
+},
+{
+"id": "6b34d972-abea-4c1a-8b85-55084fb8c743",
+"date": "2027-02-20T17:15:00+00:00",
+"time": "17:15:00",
+"tbc": false,
+"status": "active",
+"sport": "Football",
+"competition": "Allianz Football League Roinn 1",
+"competitionId": "174f5cac-eeeb-45e9-ae1c-5a3f1b00717d",
+"rank": 7,
+"group": "AFL1",
+"round": "Round 4",
+"home": {
+"id": "88a839f2-f6f1-4278-79fc-33ee4acf2170",
+"name": "Cork"
+},
+"away": {
+"id": "350db081-a661-5252-3535-4dd3e19b2151",
+"name": "Roscommon"
+},
+"venueId": "81d41026-8e61-4377-89ea-a31fd0c41383",
+"venue": "SuperValu Páirc Uí Chaoimh, Cork",
+"result": false,
+"score": null,
+"tickets": null,
+"tv": null,
+"url": "/football/allianz-football-league-roinn-1/cork-roscommon/6b34d972-abea-4c1a-8b85-55084fb8c743"
+},
+{
+"id": "0150a93a-70d1-4c34-bba6-ef3b582fffee",
+"date": "2027-02-20T18:00:00+00:00",
+"time": "18:00:00",
+"tbc": false,
+"status": "active",
+"sport": "Football",
+"competition": "Allianz Football League Roinn 1",
+"competitionId": "174f5cac-eeeb-45e9-ae1c-5a3f1b00717d",
+"rank": 7,
+"group": "AFL1",
+"round": "Round 4",
+"home": {
+"id": "1e8c391a-bfde-9abe-a82d-75a2d6022154",
+"name": "Meath"
+},
+"away": {
+"id": "a381c2c3-5c91-57f6-b67f-d07d5a202155",
+"name": "Mayo"
+},
+"venueId": "7f4b346c-7c3c-4e1e-9de1-2ce262fb69fc",
+"venue": "Páirc an Chrócaigh",
+"result": false,
+"score": null,
+"tickets": null,
+"tv": null,
+"url": "/football/allianz-football-league-roinn-1/meath-mayo/0150a93a-70d1-4c34-bba6-ef3b582fffee"
+},
+{
+"id": "01832f57-d272-4d56-9936-4547b52507e2",
+"date": "2027-02-20T18:00:00+00:00",
+"time": "18:00:00",
+"tbc": false,
+"status": "active",
+"sport": "Football",
+"competition": "Allianz Football League Roinn 2",
+"competitionId": "f5b655d4-99ce-4bb4-9ce2-418508550846",
+"rank": 7,
+"group": "AFL2",
+"round": "Round 4",
+"home": {
+"id": "2596a54c-dbb5-55cf-d09c-d5d991da2167",
+"name": "Down"
+},
+"away": {
+"id": "e21e4e58-ad9a-b56e-8a46-34046da92148",
+"name": "Tyrone"
+},
+"venueId": "c0b04cad-5890-43b4-869c-da8807e7ecc8",
+"venue": "Páirc Esler, Newry",
+"result": false,
+"score": null,
+"tickets": null,
+"tv": null,
+"url": "/football/allianz-football-league-roinn-2/down-tyrone/01832f57-d272-4d56-9936-4547b52507e2"
+},
+{
+"id": "98cf9c82-22b6-41d6-9b72-438c833efe8c",
+"date": "2027-02-20T18:00:00+00:00",
+"time": "18:00:00",
+"tbc": false,
+"status": "active",
+"sport": "Football",
+"competition": "Allianz Football League Roinn 2",
+"competitionId": "f5b655d4-99ce-4bb4-9ce2-418508550846",
+"rank": 7,
+"group": "AFL2",
+"round": "Round 4",
+"home": {
+"id": "9978b706-3e29-7d84-bb2a-c8e46c1c2172",
+"name": "Cavan"
+},
+"away": {
+"id": "cb8da676-7461-f281-2ae4-290eac7c2153",
+"name": "Monaghan"
+},
+"venueId": "edb4d5a9-2ef6-4bec-92cd-2d4dfde3895c",
+"venue": "Kingspan Breffni, Cavan",
+"result": false,
+"score": null,
+"tickets": null,
+"tv": null,
+"url": "/football/allianz-football-league-roinn-2/cavan-monaghan/98cf9c82-22b6-41d6-9b72-438c833efe8c"
+},
+{
+"id": "1f51af14-aad1-4a82-b83c-15ec563aa6d1",
+"date": "2027-02-20T18:00:00+00:00",
+"time": "18:00:00",
+"tbc": false,
+"status": "active",
+"sport": "Hurling",
+"competition": "Allianz Hurling League Roinn 1B",
+"competitionId": "df54e046-c8b5-4758-9fb2-622a1f48bbda",
+"rank": 9,
+"group": "AHL1B",
+"round": "Round 4",
+"home": {
+"id": "86e78499-eeb3-3fb9-cac1-6b7555b52162",
+"name": "Kildare"
+},
+"away": {
+"id": "a486cd07-e4ac-3d27-0571-622f4f312152",
+"name": "Offaly"
+},
+"venueId": "c797b913-8551-4a6f-9e31-678e02755b5f",
+"venue": "Cedral St Conleth's Park, Newbridge",
+"result": false,
+"score": null,
+"tickets": null,
+"tv": null,
+"url": "/hurling/allianz-hurling-league-roinn-1b/kildare-offaly/1f51af14-aad1-4a82-b83c-15ec563aa6d1"
+},
+{
+"id": "d9b8d1e0-6512-4fa6-a2ba-1154c6c7e22c",
+"date": "2027-02-20T19:30:00+00:00",
+"time": "19:30:00",
+"tbc": false,
+"status": "active",
+"sport": "Hurling",
+"competition": "Allianz Hurling League Roinn 1A",
+"competitionId": "9a4089b2-10da-4a57-a992-b0779020b15f",
+"rank": 9,
+"group": "AHL1A",
+"round": "Round 4",
+"home": {
+"id": "88a839f2-f6f1-4278-79fc-33ee4acf2170",
+"name": "Cork"
+},
+"away": {
+"id": "697e382c-fd25-b07a-3e62-275d3ee12158",
+"name": "Limerick"
+},
+"venueId": "81d41026-8e61-4377-89ea-a31fd0c41383",
+"venue": "SuperValu Páirc Uí Chaoimh, Cork",
+"result": false,
+"score": null,
+"tickets": null,
+"tv": null,
+"url": "/hurling/allianz-hurling-league-roinn-1a/cork-limerick/d9b8d1e0-6512-4fa6-a2ba-1154c6c7e22c"
+},
+{
+"id": "c808f718-d7d1-4388-a819-a2c7bcfd5799",
+"date": "2027-02-21T13:00:00+00:00",
+"time": "13:00:00",
+"tbc": false,
+"status": "active",
+"sport": "Football",
+"competition": "Allianz Football League Roinn 4",
+"competitionId": "2d90e52a-5a67-4510-a448-4936d3b10a1c",
+"rank": 7,
+"group": "AFL4",
+"round": "Round 4",
+"home": {
+"id": "7ba6d33c-373f-ea56-b725-8003b16c3763",
+"name": "London"
+},
+"away": {
+"id": "7dc1c765-3ac4-2a05-642a-667959c12144",
+"name": "Wicklow"
+},
+"venueId": "593966c8-66d2-46b9-8e06-0bd56e1fea96",
+"venue": "McGovern Park, Ruislip",
+"result": false,
+"score": null,
+"tickets": null,
+"tv": null,
+"url": "/football/allianz-football-league-roinn-4/london-wicklow/c808f718-d7d1-4388-a819-a2c7bcfd5799"
+},
+{
+"id": "fa7ca8f0-0a1f-4f8c-9b36-f3bdc7486e03",
+"date": "2027-02-21T13:00:00+00:00",
+"time": "13:00:00",
+"tbc": false,
+"status": "active",
+"sport": "Football",
+"competition": "Allianz Football League Roinn 4",
+"competitionId": "2d90e52a-5a67-4510-a448-4936d3b10a1c",
+"rank": 7,
+"group": "AFL4",
+"round": "Round 4",
+"home": {
+"id": "d30960ce-77e8-3d89-6503-d43ba2492149",
+"name": "Tipperary"
+},
+"away": {
+"id": "8929c70f-8d71-0e41-2d38-da624b212165",
+"name": "Fermanagh"
+},
+"venueId": "c291a913-b41d-4dcb-830e-13c5369d4c63",
+"venue": "Clonmel",
+"result": false,
+"score": null,
+"tickets": null,
+"tv": null,
+"url": "/football/allianz-football-league-roinn-4/tipperary-fermanagh/fa7ca8f0-0a1f-4f8c-9b36-f3bdc7486e03"
+},
+{
+"id": "50fcf002-bcfa-4eb6-86d6-6491046bac11",
+"date": "2027-02-21T13:00:00+00:00",
+"time": "13:00:00",
+"tbc": false,
+"status": "active",
+"sport": "Hurling",
+"competition": "Allianz Hurling League Roinn 1B",
+"competitionId": "df54e046-c8b5-4758-9fb2-622a1f48bbda",
+"rank": 9,
+"group": "AHL1B",
+"round": "Round 4",
+"home": {
+"id": "0d73a250-92e5-c1c9-769a-9f3255ca2147",
+"name": "Waterford"
+},
+"away": {
+"id": "211c1e0b-83b9-c69f-a9c4-bdede2032175",
+"name": "Antrim"
+},
+"venueId": "a84881fb-3792-4fe6-9184-1788c032e2d3",
+"venue": "Azzurri Walsh Park, Waterford",
+"result": false,
+"score": null,
+"tickets": null,
+"tv": null,
+"url": "/hurling/allianz-hurling-league-roinn-1b/waterford-antrim/50fcf002-bcfa-4eb6-86d6-6491046bac11"
+},
+{
+"id": "5e0a6201-c04c-4690-a6a9-1147516bae77",
+"date": "2027-02-21T13:30:00+00:00",
+"time": "13:30:00",
+"tbc": false,
+"status": "active",
+"sport": "Football",
+"competition": "Allianz Football League Roinn 1",
+"competitionId": "174f5cac-eeeb-45e9-ae1c-5a3f1b00717d",
+"rank": 7,
+"group": "AFL1",
+"round": "Round 4",
+"home": {
+"id": "6e5025cc-c7d6-38ae-4e72-4da893842163",
+"name": "Kerry"
+},
+"away": {
+"id": "41e7637e-7b6a-9f27-a98b-84d3a1852168",
+"name": "Donegal"
+},
+"venueId": "3eda4e6f-5c16-4271-bf8a-555243ffbfb3",
+"venue": "Fitzgerald Stadium, Killarney",
+"result": false,
+"score": null,
+"tickets": null,
+"tv": null,
+"url": "/football/allianz-football-league-roinn-1/kerry-donegal/5e0a6201-c04c-4690-a6a9-1147516bae77"
+},
+{
+"id": "68df113d-c65c-4902-9bed-62b268691b6e",
+"date": "2027-02-21T14:00:00+00:00",
+"time": "14:00:00",
+"tbc": false,
+"status": "active",
+"sport": "Football",
+"competition": "Allianz Football League Roinn 3",
+"competitionId": "f04ba1c1-eee9-49c0-93b2-5b859786b47c",
+"rank": 7,
+"group": "AFL3",
+"round": "Round 4",
+"home": {
+"id": "a486cd07-e4ac-3d27-0571-622f4f312152",
+"name": "Offaly"
+},
+"away": {
+"id": "86e78499-eeb3-3fb9-cac1-6b7555b52162",
+"name": "Kildare"
+},
+"venueId": "23baabb1-ff0d-4bf4-8176-38fbe315561e",
+"venue": "Glenisk O'Connor Park, Tullamore",
+"result": false,
+"score": null,
+"tickets": null,
+"tv": null,
+"url": "/football/allianz-football-league-roinn-3/offaly-kildare/68df113d-c65c-4902-9bed-62b268691b6e"
+},
+{
+"id": "91311744-d7f6-48b6-bc69-f086f4a6ebcc",
+"date": "2027-02-21T14:00:00+00:00",
+"time": "14:00:00",
+"tbc": false,
+"status": "active",
+"sport": "Football",
+"competition": "Allianz Football League Roinn 3",
+"competitionId": "f04ba1c1-eee9-49c0-93b2-5b859786b47c",
+"rank": 7,
+"group": "AFL3",
+"round": "Round 4",
+"home": {
+"id": "24917db1-5c4e-37e4-2186-6448c9ab2150",
+"name": "Sligo"
+},
+"away": {
+"id": "936a40b7-e8ee-a0dc-537e-5f2edee12146",
+"name": "Westmeath"
+},
+"venueId": "3c397a67-9d3c-4e40-9420-d5258b32b555",
+"venue": "Markievicz Park, Sligo",
+"result": false,
+"score": null,
+"tickets": null,
+"tv": null,
+"url": "/football/allianz-football-league-roinn-3/sligo-westmeath/91311744-d7f6-48b6-bc69-f086f4a6ebcc"
+},
+{
+"id": "9fa42382-633e-44ca-a61c-f3d0efdd5295",
+"date": "2027-02-21T14:00:00+00:00",
+"time": "14:00:00",
+"tbc": false,
+"status": "active",
+"sport": "Football",
+"competition": "Allianz Football League Roinn 3",
+"competitionId": "f04ba1c1-eee9-49c0-93b2-5b859786b47c",
+"rank": 7,
+"group": "AFL3",
+"round": "Round 4",
+"home": {
+"id": "f8e59f4b-2fe7-c570-5bf8-78bbd4942171",
+"name": "Clare"
+},
+"away": {
+"id": "d5425997-94c1-cf06-7d90-638b5d392157",
+"name": "Longford"
+},
+"venueId": "0198790f-7890-4d73-9ab4-0bfcf8652c59",
+"venue": "Zimmer Biomet Páirc Chíosóg, Ennis",
+"result": false,
+"score": null,
+"tickets": null,
+"tv": null,
+"url": "/football/allianz-football-league-roinn-3/clare-longford/9fa42382-633e-44ca-a61c-f3d0efdd5295"
+},
+{
+"id": "de4e0af9-e782-4d4c-a29b-0869e131f6bf",
+"date": "2027-02-21T14:00:00+00:00",
+"time": "14:00:00",
+"tbc": false,
+"status": "active",
+"sport": "Football",
+"competition": "Allianz Football League Roinn 3",
+"competitionId": "f04ba1c1-eee9-49c0-93b2-5b859786b47c",
+"rank": 7,
+"group": "AFL3",
+"round": "Round 4",
+"home": {
+"id": "7bc1ec1d-9c34-2635-7e69-acd5bf322173",
+"name": "Carlow"
+},
+"away": {
+"id": "1819932f-f5cf-474f-4f19-e7c702462160",
+"name": "Laois"
+},
+"venueId": "64f31b44-f357-4eb5-8ea7-3e2548876567",
+"venue": "Netwatch Cullen Park, Carlow",
+"result": false,
+"score": null,
+"tickets": null,
+"tv": null,
+"url": "/football/allianz-football-league-roinn-3/carlow-laois/de4e0af9-e782-4d4c-a29b-0869e131f6bf"
+},
+{
+"id": "03fa1f73-c011-4095-9c5f-f21fc72f8ea4",
+"date": "2027-02-21T14:00:00+00:00",
+"time": "14:00:00",
+"tbc": false,
+"status": "active",
+"sport": "Football",
+"competition": "Allianz Football League Roinn 4",
+"competitionId": "2d90e52a-5a67-4510-a448-4936d3b10a1c",
+"rank": 7,
+"group": "AFL4",
+"round": "Round 4",
+"home": {
+"id": "211c1e0b-83b9-c69f-a9c4-bdede2032175",
+"name": "Antrim"
+},
+"away": {
+"id": "ddd9dda6-bfaf-0bb1-525a-8a27c3ee2159",
+"name": "Leitrim"
+},
+"venueId": "c2aca5c9-6780-43b2-bdcd-2a20dea70f2e",
+"venue": "Corrigan Park",
+"result": false,
+"score": null,
+"tickets": null,
+"tv": null,
+"url": "/football/allianz-football-league-roinn-4/antrim-leitrim/03fa1f73-c011-4095-9c5f-f21fc72f8ea4"
+},
+{
+"id": "9391c5cb-ece9-4909-8054-134dc7a11645",
+"date": "2027-02-21T14:00:00+00:00",
+"time": "14:00:00",
+"tbc": false,
+"status": "active",
+"sport": "Hurling",
+"competition": "Allianz Hurling League Roinn 1A",
+"competitionId": "9a4089b2-10da-4a57-a992-b0779020b15f",
+"rank": 9,
+"group": "AHL1A",
+"round": "Round 4",
+"home": {
+"id": "333ac5d9-0817-d691-1347-1fbb6e532161",
+"name": "Kilkenny"
+},
+"away": {
+"id": "c3e4035a-f2a1-cde9-f21e-1ae1951a2164",
+"name": "Galway"
+},
+"venueId": "2e69ec4d-97e3-4b7f-b4a5-e0b60666ad66",
+"venue": "UPMC Nowlan Park",
+"result": false,
+"score": null,
+"tickets": null,
+"tv": null,
+"url": "/hurling/allianz-hurling-league-roinn-1a/kilkenny-galway/9391c5cb-ece9-4909-8054-134dc7a11645"
+},
+{
+"id": "603c745f-7bf0-417a-a005-f4ca68419de4",
+"date": "2027-02-21T14:00:00+00:00",
+"time": "14:00:00",
+"tbc": false,
+"status": "active",
+"sport": "Hurling",
+"competition": "Allianz Hurling League Roinn 1B",
+"competitionId": "df54e046-c8b5-4758-9fb2-622a1f48bbda",
+"rank": 9,
+"group": "AHL1B",
+"round": "Round 4",
+"home": {
+"id": "c182f930-a063-1705-7d31-c73bb2fe2145",
+"name": "Wexford"
+},
+"away": {
+"id": "6e5025cc-c7d6-38ae-4e72-4da893842163",
+"name": "Kerry"
+},
+"venueId": "4fd1f27f-526d-4ffd-840c-c2f9f5cd20aa",
+"venue": "Chadwicks Wexford Park",
+"result": false,
+"score": null,
+"tickets": null,
+"tv": null,
+"url": "/hurling/allianz-hurling-league-roinn-1b/wexford-kerry/603c745f-7bf0-417a-a005-f4ca68419de4"
+},
+{
+"id": "57d086e8-ba53-48e9-9918-8b5b5ad4a772",
+"date": "2027-02-21T14:00:00+00:00",
+"time": "14:00:00",
+"tbc": false,
+"status": "active",
+"sport": "Hurling",
+"competition": "Allianz Hurling League Roinn 2",
+"competitionId": "7379cc86-e152-46d8-af24-da3456b89e47",
+"rank": 165,
+"group": "AHL2",
+"round": "Round 4",
+"home": {
+"id": "7dc1c765-3ac4-2a05-642a-667959c12144",
+"name": "Wicklow"
+},
+"away": {
+"id": "41e7637e-7b6a-9f27-a98b-84d3a1852168",
+"name": "Donegal"
+},
+"venueId": "630258b9-3d20-44e0-ab4f-b8e10406c070",
+"venue": "Echelon Park, Aughrim",
+"result": false,
+"score": null,
+"tickets": null,
+"tv": null,
+"url": "/hurling/allianz-hurling-league-roinn-2/wicklow-donegal/57d086e8-ba53-48e9-9918-8b5b5ad4a772"
+},
+{
+"id": "58cb673c-0bf1-4180-80e8-306eb3d9a953",
+"date": "2027-02-21T14:00:00+00:00",
+"time": "14:00:00",
+"tbc": false,
+"status": "active",
+"sport": "Hurling",
+"competition": "Allianz Hurling League Roinn 2",
+"competitionId": "7379cc86-e152-46d8-af24-da3456b89e47",
+"rank": 165,
+"group": "AHL2",
+"round": "Round 4",
+"home": {
+"id": "936a40b7-e8ee-a0dc-537e-5f2edee12146",
+"name": "Westmeath"
+},
+"away": {
+"id": "2596a54c-dbb5-55cf-d09c-d5d991da2167",
+"name": "Down"
+},
+"venueId": "93dcaa49-6b15-416e-9fbb-bb643a5ebd3a",
+"venue": "TEG Cusack Park, Westmeath",
+"result": false,
+"score": null,
+"tickets": null,
+"tv": null,
+"url": "/hurling/allianz-hurling-league-roinn-2/westmeath-down/58cb673c-0bf1-4180-80e8-306eb3d9a953"
+},
+{
+"id": "2dc88265-16c9-49c1-8eb9-563cb92fa12b",
+"date": "2027-02-21T14:00:00+00:00",
+"time": "14:00:00",
+"tbc": false,
+"status": "active",
+"sport": "Hurling",
+"competition": "Allianz Hurling League Roinn 3",
+"competitionId": "b7c91fb2-40de-4fd4-8992-a045183f68d3",
+"rank": 169,
+"group": "AHL3",
+"round": "Round 4",
+"home": {
+"id": "ee26fc66-b136-9c76-2533-3bedafbf2156",
+"name": "Louth"
+},
+"away": {
+"id": "24917db1-5c4e-37e4-2186-6448c9ab2150",
+"name": "Sligo"
+},
+"venueId": "2b305202-074e-44aa-8c8f-104f918d96d5",
+"venue": "Cullen Auto Parts Louth GAA Training Centre, Darver",
+"result": false,
+"score": null,
+"tickets": null,
+"tv": null,
+"url": "/hurling/allianz-hurling-league-roinn-3/louth-sligo/2dc88265-16c9-49c1-8eb9-563cb92fa12b"
+},
+{
+"id": "601164c6-7caf-4284-bf8c-4bcd786a58ae",
+"date": "2027-02-21T14:00:00+00:00",
+"time": "14:00:00",
+"tbc": false,
+"status": "active",
+"sport": "Hurling",
+"competition": "Allianz Hurling League Roinn 3",
+"competitionId": "b7c91fb2-40de-4fd4-8992-a045183f68d3",
+"rank": 169,
+"group": "AHL3",
+"round": "Round 4",
+"home": {
+"id": "bd0cc810-b580-b358-84bd-9df37c0e2169",
+"name": "Derry"
+},
+"away": {
+"id": "e21e4e58-ad9a-b56e-8a46-34046da92148",
+"name": "Tyrone"
+},
+"venueId": "dafc6d23-29ca-4e4b-abb1-422faa9c3bf9",
+"venue": "Find Insurance Owenbeg",
+"result": false,
+"score": null,
+"tickets": null,
+"tv": null,
+"url": "/hurling/allianz-hurling-league-roinn-3/derry-tyrone/601164c6-7caf-4284-bf8c-4bcd786a58ae"
+},
+{
+"id": "e5135dcb-ec45-4ed4-9e6b-f6248467e48e",
+"date": "2027-02-21T14:00:00+00:00",
+"time": "14:00:00",
+"tbc": false,
+"status": "active",
+"sport": "Hurling",
+"competition": "Allianz Hurling League Roinn 3",
+"competitionId": "b7c91fb2-40de-4fd4-8992-a045183f68d3",
+"rank": 169,
+"group": "AHL3",
+"round": "Round 4",
+"home": {
+"id": "350db081-a661-5252-3535-4dd3e19b2151",
+"name": "Roscommon"
+},
+"away": {
+"id": "d5425997-94c1-cf06-7d90-638b5d392157",
+"name": "Longford"
+},
+"venueId": "f3b4ccda-1604-4b16-b8b0-8796246fad50",
+"venue": "King & Moffatt Dr. Hyde Park",
+"result": false,
+"score": null,
+"tickets": null,
+"tv": null,
+"url": "/hurling/allianz-hurling-league-roinn-3/roscommon-longford/e5135dcb-ec45-4ed4-9e6b-f6248467e48e"
+},
+{
+"id": "eb71ce5b-1007-49f0-b122-b04712e3a381",
+"date": "2027-02-21T14:00:00+00:00",
+"time": "14:00:00",
+"tbc": false,
+"status": "active",
+"sport": "Hurling",
+"competition": "Allianz Hurling League Roinn 4",
+"competitionId": "fd74d094-6e82-44ea-81e3-cdd1d0c0256a",
+"rank": 171,
+"group": "AHL4",
+"round": "Round 4",
+"home": {
+"id": "d1a21da7-bca4-abff-8b0b-61b875972174",
+"name": "Armagh"
+},
+"away": {
+"id": "ddd9dda6-bfaf-0bb1-525a-8a27c3ee2159",
+"name": "Leitrim"
+},
+"venueId": "5f1167b6-0656-4f1c-894f-8c03e9d90378",
+"venue": "BOX-IT Athletic Grounds, Armagh",
+"result": false,
+"score": null,
+"tickets": null,
+"tv": null,
+"url": "/hurling/allianz-hurling-league-roinn-4/armagh-leitrim/eb71ce5b-1007-49f0-b122-b04712e3a381"
+},
+{
+"id": "b7cdfaf3-d7a9-49d5-a965-9063b14cb7e2",
+"date": "2027-02-21T15:45:00+00:00",
+"time": "15:45:00",
+"tbc": false,
+"status": "active",
+"sport": "Hurling",
+"competition": "Allianz Hurling League Roinn 1A",
+"competitionId": "9a4089b2-10da-4a57-a992-b0779020b15f",
+"rank": 9,
+"group": "AHL1A",
+"round": "Round 4",
+"home": {
+"id": "d30960ce-77e8-3d89-6503-d43ba2492149",
+"name": "Tipperary"
+},
+"away": {
+"id": "f8e59f4b-2fe7-c570-5bf8-78bbd4942171",
+"name": "Clare"
+},
+"venueId": "94730150-c0d2-49a6-8378-57f5c5408cc9",
+"venue": "FBD Semple Stadium, Thurles",
+"result": false,
+"score": null,
+"tickets": null,
+"tv": null,
+"url": "/hurling/allianz-hurling-league-roinn-1a/tipperary-clare/b7cdfaf3-d7a9-49d5-a965-9063b14cb7e2"
+},
+{
+"id": "f05749ee-f3dc-41ae-adff-4f0c53e5ae43",
+"date": "2027-02-27T13:00:00+00:00",
+"time": "13:00:00",
+"tbc": false,
+"status": "active",
+"sport": "Hurling",
+"competition": "Allianz Hurling League Roinn 4",
+"competitionId": "fd74d094-6e82-44ea-81e3-cdd1d0c0256a",
+"rank": 171,
+"group": "AHL4",
+"round": "Round 5",
+"home": {
+"id": "ddd9dda6-bfaf-0bb1-525a-8a27c3ee2159",
+"name": "Leitrim"
+},
+"away": {
+"id": "9cb9ed4f-35cf-7c2f-295c-c2bc6f733021",
+"name": "Lancashire"
+},
+"venueId": "e8fe6c11-9763-4cab-a721-6eea7112549f",
+"venue": "Heartland Credit Union Páirc Seán MacDiarmada",
+"result": false,
+"score": null,
+"tickets": null,
+"tv": null,
+"url": "/hurling/allianz-hurling-league-roinn-4/leitrim-lancashire/f05749ee-f3dc-41ae-adff-4f0c53e5ae43"
+},
+{
+"id": "9b990136-b4d4-4f69-b7b0-0149a6f8e7f2",
+"date": "2027-02-27T14:00:00+00:00",
+"time": "14:00:00",
+"tbc": false,
+"status": "active",
+"sport": "Hurling",
+"competition": "Allianz Hurling League Roinn 4",
+"competitionId": "fd74d094-6e82-44ea-81e3-cdd1d0c0256a",
+"rank": 171,
+"group": "AHL4",
+"round": "Round 5",
+"home": {
+"id": "d1a21da7-bca4-abff-8b0b-61b875972174",
+"name": "Armagh"
+},
+"away": {
+"id": "cb8da676-7461-f281-2ae4-290eac7c2153",
+"name": "Monaghan"
+},
+"venueId": "5f1167b6-0656-4f1c-894f-8c03e9d90378",
+"venue": "BOX-IT Athletic Grounds, Armagh",
+"result": false,
+"score": null,
+"tickets": null,
+"tv": null,
+"url": "/hurling/allianz-hurling-league-roinn-4/armagh-monaghan/9b990136-b4d4-4f69-b7b0-0149a6f8e7f2"
+},
+{
+"id": "e64b7f47-9cb9-4c6c-ae83-1663b80f1cfa",
+"date": "2027-02-27T14:00:00+00:00",
+"time": "14:00:00",
+"tbc": false,
+"status": "active",
+"sport": "Hurling",
+"competition": "Allianz Hurling League Roinn 4",
+"competitionId": "fd74d094-6e82-44ea-81e3-cdd1d0c0256a",
+"rank": 171,
+"group": "AHL4",
+"round": "Round 5",
+"home": {
+"id": "9978b706-3e29-7d84-bb2a-c8e46c1c2172",
+"name": "Cavan"
+},
+"away": {
+"id": "8929c70f-8d71-0e41-2d38-da624b212165",
+"name": "Fermanagh"
+},
+"venueId": "edb4d5a9-2ef6-4bec-92cd-2d4dfde3895c",
+"venue": "Kingspan Breffni, Cavan",
+"result": false,
+"score": null,
+"tickets": null,
+"tv": null,
+"url": "/hurling/allianz-hurling-league-roinn-4/cavan-fermanagh/e64b7f47-9cb9-4c6c-ae83-1663b80f1cfa"
+},
+{
+"id": "b722138e-53db-4144-823d-75c7175e201a",
+"date": "2027-02-27T14:30:00+00:00",
+"time": "14:30:00",
+"tbc": false,
+"status": "active",
+"sport": "Football",
+"competition": "Allianz Football League Roinn 1",
+"competitionId": "174f5cac-eeeb-45e9-ae1c-5a3f1b00717d",
+"rank": 7,
+"group": "AFL1",
+"round": "Round 5",
+"home": {
+"id": "350db081-a661-5252-3535-4dd3e19b2151",
+"name": "Roscommon"
+},
+"away": {
+"id": "c3e4035a-f2a1-cde9-f21e-1ae1951a2164",
+"name": "Galway"
+},
+"venueId": "f3b4ccda-1604-4b16-b8b0-8796246fad50",
+"venue": "King & Moffatt Dr. Hyde Park",
+"result": false,
+"score": null,
+"tickets": null,
+"tv": null,
+"url": "/football/allianz-football-league-roinn-1/roscommon-galway/b722138e-53db-4144-823d-75c7175e201a"
+},
+{
+"id": "6a32219e-3c71-4215-a46d-ea94f96430c4",
+"date": "2027-02-27T15:00:00+00:00",
+"time": "15:00:00",
+"tbc": false,
+"status": "active",
+"sport": "Hurling",
+"competition": "Allianz Hurling League Roinn 1B",
+"competitionId": "df54e046-c8b5-4758-9fb2-622a1f48bbda",
+"rank": 9,
+"group": "AHL1B",
+"round": "Round 5",
+"home": {
+"id": "86e78499-eeb3-3fb9-cac1-6b7555b52162",
+"name": "Kildare"
+},
+"away": {
+"id": "6e5025cc-c7d6-38ae-4e72-4da893842163",
+"name": "Kerry"
+},
+"venueId": "c797b913-8551-4a6f-9e31-678e02755b5f",
+"venue": "Cedral St Conleth's Park, Newbridge",
+"result": false,
+"score": null,
+"tickets": null,
+"tv": null,
+"url": "/hurling/allianz-hurling-league-roinn-1b/kildare-kerry/6a32219e-3c71-4215-a46d-ea94f96430c4"
+},
+{
+"id": "21f19a96-787b-4d50-967c-dea8bf73f186",
+"date": "2027-02-27T17:00:00+00:00",
+"time": "17:00:00",
+"tbc": false,
+"status": "active",
+"sport": "Football",
+"competition": "Allianz Football League Roinn 1",
+"competitionId": "174f5cac-eeeb-45e9-ae1c-5a3f1b00717d",
+"rank": 7,
+"group": "AFL1",
+"round": "Round 5",
+"home": {
+"id": "6e5025cc-c7d6-38ae-4e72-4da893842163",
+"name": "Kerry"
+},
+"away": {
+"id": "1e8c391a-bfde-9abe-a82d-75a2d6022154",
+"name": "Meath"
+},
+"venueId": "595e1c18-f56d-4ab3-a75f-9b38db3e3d8b",
+"venue": "Austin Stack Park, Tralee",
+"result": false,
+"score": null,
+"tickets": null,
+"tv": null,
+"url": "/football/allianz-football-league-roinn-1/kerry-meath/21f19a96-787b-4d50-967c-dea8bf73f186"
+},
+{
+"id": "b5e460e3-3bf2-472a-9ad2-ef4e24ff8a08",
+"date": "2027-02-27T17:00:00+00:00",
+"time": "17:00:00",
+"tbc": false,
+"status": "active",
+"sport": "Football",
+"competition": "Allianz Football League Roinn 2",
+"competitionId": "f5b655d4-99ce-4bb4-9ce2-418508550846",
+"rank": 7,
+"group": "AFL2",
+"round": "Round 5",
+"home": {
+"id": "32e05616-c8ed-6594-63f9-af00b1422166",
+"name": "Dublin"
+},
+"away": {
+"id": "9978b706-3e29-7d84-bb2a-c8e46c1c2172",
+"name": "Cavan"
+},
+"venueId": "7f4b346c-7c3c-4e1e-9de1-2ce262fb69fc",
+"venue": "Páirc an Chrócaigh",
+"result": false,
+"score": null,
+"tickets": null,
+"tv": null,
+"url": "/football/allianz-football-league-roinn-2/dublin-cavan/b5e460e3-3bf2-472a-9ad2-ef4e24ff8a08"
+},
+{
+"id": "2fdbce70-4059-42b0-9656-28974958378c",
+"date": "2027-02-27T18:00:00+00:00",
+"time": "18:00:00",
+"tbc": false,
+"status": "active",
+"sport": "Football",
+"competition": "Allianz Football League Roinn 2",
+"competitionId": "f5b655d4-99ce-4bb4-9ce2-418508550846",
+"rank": 7,
+"group": "AFL2",
+"round": "Round 5",
+"home": {
+"id": "e21e4e58-ad9a-b56e-8a46-34046da92148",
+"name": "Tyrone"
+},
+"away": {
+"id": "bd0cc810-b580-b358-84bd-9df37c0e2169",
+"name": "Derry"
+},
+"venueId": "8ccafc9e-352f-4efc-8861-881246eadab9",
+"venue": "O'Neills Healy Park, Omagh",
+"result": false,
+"score": null,
+"tickets": null,
+"tv": null,
+"url": "/football/allianz-football-league-roinn-2/tyrone-derry/2fdbce70-4059-42b0-9656-28974958378c"
+},
+{
+"id": "0f8c8af8-4bf8-4dcb-af91-22631db77e70",
+"date": "2027-02-27T18:00:00+00:00",
+"time": "18:00:00",
+"tbc": false,
+"status": "active",
+"sport": "Football",
+"competition": "Allianz Football League Roinn 3",
+"competitionId": "f04ba1c1-eee9-49c0-93b2-5b859786b47c",
+"rank": 7,
+"group": "AFL3",
+"round": "Round 5",
+"home": {
+"id": "1819932f-f5cf-474f-4f19-e7c702462160",
+"name": "Laois"
+},
+"away": {
+"id": "d5425997-94c1-cf06-7d90-638b5d392157",
+"name": "Longford"
+},
+"venueId": "8f8eb74b-df7e-438d-8c73-119ebde8b3c3",
+"venue": "Laois Hire O'Moore Park, Portlaoise",
+"result": false,
+"score": null,
+"tickets": null,
+"tv": null,
+"url": "/football/allianz-football-league-roinn-3/laois-longford/0f8c8af8-4bf8-4dcb-af91-22631db77e70"
+},
+{
+"id": "02ac4336-9490-4bf7-9585-b5e08250d317",
+"date": "2027-02-27T18:00:00+00:00",
+"time": "18:00:00",
+"tbc": false,
+"status": "active",
+"sport": "Football",
+"competition": "Allianz Football League Roinn 4",
+"competitionId": "2d90e52a-5a67-4510-a448-4936d3b10a1c",
+"rank": 7,
+"group": "AFL4",
+"round": "Round 5",
+"home": {
+"id": "697e382c-fd25-b07a-3e62-275d3ee12158",
+"name": "Limerick"
+},
+"away": {
+"id": "d30960ce-77e8-3d89-6503-d43ba2492149",
+"name": "Tipperary"
+},
+"venueId": "519aa905-3b62-43f4-8a81-078bd26e6249",
+"venue": "Mick Neville Park Rathkeale",
+"result": false,
+"score": null,
+"tickets": null,
+"tv": null,
+"url": "/football/allianz-football-league-roinn-4/limerick-tipperary/02ac4336-9490-4bf7-9585-b5e08250d317"
+},
+{
+"id": "c09ca798-96e1-4c27-9e4b-26a6b66ce0d9",
+"date": "2027-02-27T18:00:00+00:00",
+"time": "18:00:00",
+"tbc": false,
+"status": "active",
+"sport": "Football",
+"competition": "Allianz Football League Roinn 4",
+"competitionId": "2d90e52a-5a67-4510-a448-4936d3b10a1c",
+"rank": 7,
+"group": "AFL4",
+"round": "Round 5",
+"home": {
+"id": "8929c70f-8d71-0e41-2d38-da624b212165",
+"name": "Fermanagh"
+},
+"away": {
+"id": "211c1e0b-83b9-c69f-a9c4-bdede2032175",
+"name": "Antrim"
+},
+"venueId": "551774af-c25c-4f1e-867f-040ecb1824a8",
+"venue": "Brewster Park, Enniskillen",
+"result": false,
+"score": null,
+"tickets": null,
+"tv": null,
+"url": "/football/allianz-football-league-roinn-4/fermanagh-antrim/c09ca798-96e1-4c27-9e4b-26a6b66ce0d9"
+},
+{
+"id": "7061d88f-b02b-4a08-9928-61d60b78b4e9",
+"date": "2027-02-27T18:00:00+00:00",
+"time": "18:00:00",
+"tbc": false,
+"status": "active",
+"sport": "Hurling",
+"competition": "Allianz Hurling League Roinn 2",
+"competitionId": "7379cc86-e152-46d8-af24-da3456b89e47",
+"rank": 165,
+"group": "AHL2",
+"round": "Round 5",
+"home": {
+"id": "7bc1ec1d-9c34-2635-7e69-acd5bf322173",
+"name": "Carlow"
+},
+"away": {
+"id": "936a40b7-e8ee-a0dc-537e-5f2edee12146",
+"name": "Westmeath"
+},
+"venueId": "64f31b44-f357-4eb5-8ea7-3e2548876567",
+"venue": "Netwatch Cullen Park, Carlow",
+"result": false,
+"score": null,
+"tickets": null,
+"tv": null,
+"url": "/hurling/allianz-hurling-league-roinn-2/carlow-westmeath/7061d88f-b02b-4a08-9928-61d60b78b4e9"
+},
+{
+"id": "55f59cc8-53a4-4940-a829-f5d52edb3ae3",
+"date": "2027-02-27T19:00:00+00:00",
+"time": "19:00:00",
+"tbc": false,
+"status": "active",
+"sport": "Football",
+"competition": "Allianz Football League Roinn 1",
+"competitionId": "174f5cac-eeeb-45e9-ae1c-5a3f1b00717d",
+"rank": 7,
+"group": "AFL1",
+"round": "Round 5",
+"home": {
+"id": "41e7637e-7b6a-9f27-a98b-84d3a1852168",
+"name": "Donegal"
+},
+"away": {
+"id": "d1a21da7-bca4-abff-8b0b-61b875972174",
+"name": "Armagh"
+},
+"venueId": "b97df003-316f-452e-87f3-822cecc816ce",
+"venue": "Ballybofey",
+"result": false,
+"score": null,
+"tickets": null,
+"tv": null,
+"url": "/football/allianz-football-league-roinn-1/donegal-armagh/55f59cc8-53a4-4940-a829-f5d52edb3ae3"
+},
+{
+"id": "9233a591-3867-4be5-b299-d25500bb32c8",
+"date": "2027-02-27T19:00:00+00:00",
+"time": "19:00:00",
+"tbc": false,
+"status": "active",
+"sport": "Hurling",
+"competition": "Allianz Hurling League Roinn 1A",
+"competitionId": "9a4089b2-10da-4a57-a992-b0779020b15f",
+"rank": 9,
+"group": "AHL1A",
+"round": "Round 5",
+"home": {
+"id": "32e05616-c8ed-6594-63f9-af00b1422166",
+"name": "Dublin"
+},
+"away": {
+"id": "88a839f2-f6f1-4278-79fc-33ee4acf2170",
+"name": "Cork"
+},
+"venueId": "7f4b346c-7c3c-4e1e-9de1-2ce262fb69fc",
+"venue": "Páirc an Chrócaigh",
+"result": false,
+"score": null,
+"tickets": null,
+"tv": null,
+"url": "/hurling/allianz-hurling-league-roinn-1a/dublin-cork/9233a591-3867-4be5-b299-d25500bb32c8"
+},
+{
+"id": "3defe016-b4a2-46ce-8169-aa0202eb2ad5",
+"date": "2027-02-28T12:30:00+00:00",
+"time": "12:30:00",
+"tbc": false,
+"status": "active",
+"sport": "Football",
+"competition": "Allianz Football League Roinn 4",
+"competitionId": "2d90e52a-5a67-4510-a448-4936d3b10a1c",
+"rank": 7,
+"group": "AFL4",
+"round": "Round 5",
+"home": {
+"id": "ddd9dda6-bfaf-0bb1-525a-8a27c3ee2159",
+"name": "Leitrim"
+},
+"away": {
+"id": "7ba6d33c-373f-ea56-b725-8003b16c3763",
+"name": "London"
+},
+"venueId": "e8fe6c11-9763-4cab-a721-6eea7112549f",
+"venue": "Heartland Credit Union Páirc Seán MacDiarmada",
+"result": false,
+"score": null,
+"tickets": null,
+"tv": null,
+"url": "/football/allianz-football-league-roinn-4/leitrim-london/3defe016-b4a2-46ce-8169-aa0202eb2ad5"
+},
+{
+"id": "90c48793-ca16-471c-97a7-54d57ce8918d",
+"date": "2027-02-28T13:00:00+00:00",
+"time": "13:00:00",
+"tbc": false,
+"status": "active",
+"sport": "Hurling",
+"competition": "Allianz Hurling League Roinn 1B",
+"competitionId": "df54e046-c8b5-4758-9fb2-622a1f48bbda",
+"rank": 9,
+"group": "AHL1B",
+"round": "Round 5",
+"home": {
+"id": "a486cd07-e4ac-3d27-0571-622f4f312152",
+"name": "Offaly"
+},
+"away": {
+"id": "211c1e0b-83b9-c69f-a9c4-bdede2032175",
+"name": "Antrim"
+},
+"venueId": "23baabb1-ff0d-4bf4-8176-38fbe315561e",
+"venue": "Glenisk O'Connor Park, Tullamore",
+"result": false,
+"score": null,
+"tickets": null,
+"tv": null,
+"url": "/hurling/allianz-hurling-league-roinn-1b/offaly-antrim/90c48793-ca16-471c-97a7-54d57ce8918d"
+},
+{
+"id": "83dd8671-032a-4434-bdac-fa40936fbc83",
+"date": "2027-02-28T13:00:00+00:00",
+"time": "13:00:00",
+"tbc": false,
+"status": "active",
+"sport": "Hurling",
+"competition": "Allianz Hurling League Roinn 2",
+"competitionId": "7379cc86-e152-46d8-af24-da3456b89e47",
+"rank": 165,
+"group": "AHL2",
+"round": "Round 5",
+"home": {
+"id": "7ba6d33c-373f-ea56-b725-8003b16c3763",
+"name": "London"
+},
+"away": {
+"id": "1e8c391a-bfde-9abe-a82d-75a2d6022154",
+"name": "Meath"
+},
+"venueId": "b789ff69-8122-46b2-a3fd-497447b8f42d",
+"venue": "McGovern Park, Ruislip",
+"result": false,
+"score": null,
+"tickets": null,
+"tv": null,
+"url": "/hurling/allianz-hurling-league-roinn-2/london-meath/83dd8671-032a-4434-bdac-fa40936fbc83"
+},
+{
+"id": "b3af53ee-a562-4472-b47f-45ef1e3063d5",
+"date": "2027-02-28T13:00:00+00:00",
+"time": "13:00:00",
+"tbc": false,
+"status": "active",
+"sport": "Hurling",
+"competition": "Allianz Hurling League Roinn 3",
+"competitionId": "b7c91fb2-40de-4fd4-8992-a045183f68d3",
+"rank": 169,
+"group": "AHL3",
+"round": "Round 5",
+"home": {
+"id": "d5425997-94c1-cf06-7d90-638b5d392157",
+"name": "Longford"
+},
+"away": {
+"id": "bd0cc810-b580-b358-84bd-9df37c0e2169",
+"name": "Derry"
+},
+"venueId": "6bfe97a8-c7be-496c-80d4-e8eff5366b15",
+"venue": "Glennon Brother's Pearse Park",
+"result": false,
+"score": null,
+"tickets": null,
+"tv": null,
+"url": "/hurling/allianz-hurling-league-roinn-3/longford-derry/b3af53ee-a562-4472-b47f-45ef1e3063d5"
+},
+{
+"id": "8d7f1677-a8eb-4810-9f0b-a2de521fd944",
+"date": "2027-02-28T13:30:00+00:00",
+"time": "13:30:00",
+"tbc": false,
+"status": "active",
+"sport": "Football",
+"competition": "Allianz Football League Roinn 1",
+"competitionId": "174f5cac-eeeb-45e9-ae1c-5a3f1b00717d",
+"rank": 7,
+"group": "AFL1",
+"round": "Round 5",
+"home": {
+"id": "a381c2c3-5c91-57f6-b67f-d07d5a202155",
+"name": "Mayo"
+},
+"away": {
+"id": "88a839f2-f6f1-4278-79fc-33ee4acf2170",
+"name": "Cork"
+},
+"venueId": "a5650f69-1117-4df1-a64f-5e649e392a46",
+"venue": "Hastings Insurance MacHale Park, Castlebar",
+"result": false,
+"score": null,
+"tickets": null,
+"tv": null,
+"url": "/football/allianz-football-league-roinn-1/mayo-cork/8d7f1677-a8eb-4810-9f0b-a2de521fd944"
+},
+{
+"id": "1dfb2c26-e2d3-44b4-9337-13f792077713",
+"date": "2027-02-28T13:30:00+00:00",
+"time": "13:30:00",
+"tbc": false,
+"status": "active",
+"sport": "Hurling",
+"competition": "Allianz Hurling League Roinn 1A",
+"competitionId": "9a4089b2-10da-4a57-a992-b0779020b15f",
+"rank": 9,
+"group": "AHL1A",
+"round": "Round 5",
+"home": {
+"id": "333ac5d9-0817-d691-1347-1fbb6e532161",
+"name": "Kilkenny"
+},
+"away": {
+"id": "d30960ce-77e8-3d89-6503-d43ba2492149",
+"name": "Tipperary"
+},
+"venueId": "2e69ec4d-97e3-4b7f-b4a5-e0b60666ad66",
+"venue": "UPMC Nowlan Park",
+"result": false,
+"score": null,
+"tickets": null,
+"tv": null,
+"url": "/hurling/allianz-hurling-league-roinn-1a/kilkenny-tipperary/1dfb2c26-e2d3-44b4-9337-13f792077713"
+},
+{
+"id": "fc32473f-c728-4d18-8ae0-6ff9e4f75801",
+"date": "2027-02-28T14:00:00+00:00",
+"time": "14:00:00",
+"tbc": false,
+"status": "active",
+"sport": "Football",
+"competition": "Allianz Football League Roinn 2",
+"competitionId": "f5b655d4-99ce-4bb4-9ce2-418508550846",
+"rank": 7,
+"group": "AFL2",
+"round": "Round 5",
+"home": {
+"id": "cb8da676-7461-f281-2ae4-290eac7c2153",
+"name": "Monaghan"
+},
+"away": {
+"id": "ee26fc66-b136-9c76-2533-3bedafbf2156",
+"name": "Louth"
+},
+"venueId": "a46a8058-4bd5-4b47-8560-447f23aa4abc",
+"venue": "St. Tiernach's Park, Clones",
+"result": false,
+"score": null,
+"tickets": null,
+"tv": null,
+"url": "/football/allianz-football-league-roinn-2/monaghan-louth/fc32473f-c728-4d18-8ae0-6ff9e4f75801"
+},
+{
+"id": "3787cc80-9794-4601-b3a7-6bf3aa506189",
+"date": "2027-02-28T14:00:00+00:00",
+"time": "14:00:00",
+"tbc": false,
+"status": "active",
+"sport": "Football",
+"competition": "Allianz Football League Roinn 3",
+"competitionId": "f04ba1c1-eee9-49c0-93b2-5b859786b47c",
+"rank": 7,
+"group": "AFL3",
+"round": "Round 5",
+"home": {
+"id": "86e78499-eeb3-3fb9-cac1-6b7555b52162",
+"name": "Kildare"
+},
+"away": {
+"id": "7bc1ec1d-9c34-2635-7e69-acd5bf322173",
+"name": "Carlow"
+},
+"venueId": "c797b913-8551-4a6f-9e31-678e02755b5f",
+"venue": "Cedral St Conleth's Park, Newbridge",
+"result": false,
+"score": null,
+"tickets": null,
+"tv": null,
+"url": "/football/allianz-football-league-roinn-3/kildare-carlow/3787cc80-9794-4601-b3a7-6bf3aa506189"
+},
+{
+"id": "91524d6b-31a3-457e-860a-3c7920f69aea",
+"date": "2027-02-28T14:00:00+00:00",
+"time": "14:00:00",
+"tbc": false,
+"status": "active",
+"sport": "Football",
+"competition": "Allianz Football League Roinn 3",
+"competitionId": "f04ba1c1-eee9-49c0-93b2-5b859786b47c",
+"rank": 7,
+"group": "AFL3",
+"round": "Round 5",
+"home": {
+"id": "f8e59f4b-2fe7-c570-5bf8-78bbd4942171",
+"name": "Clare"
+},
+"away": {
+"id": "24917db1-5c4e-37e4-2186-6448c9ab2150",
+"name": "Sligo"
+},
+"venueId": "0198790f-7890-4d73-9ab4-0bfcf8652c59",
+"venue": "Zimmer Biomet Páirc Chíosóg, Ennis",
+"result": false,
+"score": null,
+"tickets": null,
+"tv": null,
+"url": "/football/allianz-football-league-roinn-3/clare-sligo/91524d6b-31a3-457e-860a-3c7920f69aea"
+},
+{
+"id": "876f189a-9e52-40ee-ae06-7da0086ef162",
+"date": "2027-02-28T14:00:00+00:00",
+"time": "14:00:00",
+"tbc": false,
+"status": "active",
+"sport": "Football",
+"competition": "Allianz Football League Roinn 4",
+"competitionId": "2d90e52a-5a67-4510-a448-4936d3b10a1c",
+"rank": 7,
+"group": "AFL4",
+"round": "Round 5",
+"home": {
+"id": "7dc1c765-3ac4-2a05-642a-667959c12144",
+"name": "Wicklow"
+},
+"away": {
+"id": "0d73a250-92e5-c1c9-769a-9f3255ca2147",
+"name": "Waterford"
+},
+"venueId": "fa801c2c-f75c-4ba0-b8e7-f0dbd257f109",
+"venue": "Echelon Park, Aughrim",
+"result": false,
+"score": null,
+"tickets": null,
+"tv": null,
+"url": "/football/allianz-football-league-roinn-4/wicklow-waterford/876f189a-9e52-40ee-ae06-7da0086ef162"
+},
+{
+"id": "8fbf3686-7465-4529-8583-85782a5925c3",
+"date": "2027-02-28T14:00:00+00:00",
+"time": "14:00:00",
+"tbc": false,
+"status": "active",
+"sport": "Hurling",
+"competition": "Allianz Hurling League Roinn 1B",
+"competitionId": "df54e046-c8b5-4758-9fb2-622a1f48bbda",
+"rank": 9,
+"group": "AHL1B",
+"round": "Round 5",
+"home": {
+"id": "0d73a250-92e5-c1c9-769a-9f3255ca2147",
+"name": "Waterford"
+},
+"away": {
+"id": "1819932f-f5cf-474f-4f19-e7c702462160",
+"name": "Laois"
+},
+"venueId": "a84881fb-3792-4fe6-9184-1788c032e2d3",
+"venue": "Azzurri Walsh Park, Waterford",
+"result": false,
+"score": null,
+"tickets": null,
+"tv": null,
+"url": "/hurling/allianz-hurling-league-roinn-1b/waterford-laois/8fbf3686-7465-4529-8583-85782a5925c3"
+},
+{
+"id": "dbc2542d-4a9b-4d36-92b3-e611daeaa6f4",
+"date": "2027-02-28T14:00:00+00:00",
+"time": "14:00:00",
+"tbc": false,
+"status": "active",
+"sport": "Hurling",
+"competition": "Allianz Hurling League Roinn 2",
+"competitionId": "7379cc86-e152-46d8-af24-da3456b89e47",
+"rank": 165,
+"group": "AHL2",
+"round": "Round 5",
+"home": {
+"id": "2596a54c-dbb5-55cf-d09c-d5d991da2167",
+"name": "Down"
+},
+"away": {
+"id": "7dc1c765-3ac4-2a05-642a-667959c12144",
+"name": "Wicklow"
+},
+"venueId": "edefb4b1-fa85-4b6b-9980-24fc6fe70467",
+"venue": "McKenna Park, Ballycran",
+"result": false,
+"score": null,
+"tickets": null,
+"tv": null,
+"url": "/hurling/allianz-hurling-league-roinn-2/down-wicklow/dbc2542d-4a9b-4d36-92b3-e611daeaa6f4"
+},
+{
+"id": "686113f3-da90-4acb-8c55-8cf3d0187be1",
+"date": "2027-02-28T14:00:00+00:00",
+"time": "14:00:00",
+"tbc": false,
+"status": "active",
+"sport": "Hurling",
+"competition": "Allianz Hurling League Roinn 3",
+"competitionId": "b7c91fb2-40de-4fd4-8992-a045183f68d3",
+"rank": 169,
+"group": "AHL3",
+"round": "Round 5",
+"home": {
+"id": "e21e4e58-ad9a-b56e-8a46-34046da92148",
+"name": "Tyrone"
+},
+"away": {
+"id": "ee26fc66-b136-9c76-2533-3bedafbf2156",
+"name": "Louth"
+},
+"venueId": "98d065db-7cdd-4ed2-a871-41ffac7df7d5",
+"venue": "Garvaghey",
+"result": false,
+"score": null,
+"tickets": null,
+"tv": null,
+"url": "/hurling/allianz-hurling-league-roinn-3/tyrone-louth/686113f3-da90-4acb-8c55-8cf3d0187be1"
+},
+{
+"id": "eb49956f-d40a-4769-868c-2ee01e729573",
+"date": "2027-02-28T14:00:00+00:00",
+"time": "14:00:00",
+"tbc": false,
+"status": "active",
+"sport": "Hurling",
+"competition": "Allianz Hurling League Roinn 3",
+"competitionId": "b7c91fb2-40de-4fd4-8992-a045183f68d3",
+"rank": 169,
+"group": "AHL3",
+"round": "Round 5",
+"home": {
+"id": "24917db1-5c4e-37e4-2186-6448c9ab2150",
+"name": "Sligo"
+},
+"away": {
+"id": "a381c2c3-5c91-57f6-b67f-d07d5a202155",
+"name": "Mayo"
+},
+"venueId": "3c397a67-9d3c-4e40-9420-d5258b32b555",
+"venue": "Markievicz Park, Sligo",
+"result": false,
+"score": null,
+"tickets": null,
+"tv": null,
+"url": "/hurling/allianz-hurling-league-roinn-3/sligo-mayo/eb49956f-d40a-4769-868c-2ee01e729573"
+},
+{
+"id": "65c51282-dbf1-4b99-8b3b-b4625fa764b1",
+"date": "2027-02-28T14:30:00+00:00",
+"time": "14:30:00",
+"tbc": false,
+"status": "active",
+"sport": "Football",
+"competition": "Allianz Football League Roinn 2",
+"competitionId": "f5b655d4-99ce-4bb4-9ce2-418508550846",
+"rank": 7,
+"group": "AFL2",
+"round": "Round 5",
+"home": {
+"id": "c182f930-a063-1705-7d31-c73bb2fe2145",
+"name": "Wexford"
+},
+"away": {
+"id": "2596a54c-dbb5-55cf-d09c-d5d991da2167",
+"name": "Down"
+},
+"venueId": "79529a7e-f684-46ec-a8e9-c9ca00d6c629",
+"venue": "Chadwicks Wexford Park",
+"result": false,
+"score": null,
+"tickets": null,
+"tv": null,
+"url": "/football/allianz-football-league-roinn-2/wexford-down/65c51282-dbf1-4b99-8b3b-b4625fa764b1"
+},
+{
+"id": "b081a8b4-4be8-4b19-a2f5-52972711561a",
+"date": "2027-02-28T14:30:00+00:00",
+"time": "14:30:00",
+"tbc": false,
+"status": "active",
+"sport": "Football",
+"competition": "Allianz Football League Roinn 3",
+"competitionId": "f04ba1c1-eee9-49c0-93b2-5b859786b47c",
+"rank": 7,
+"group": "AFL3",
+"round": "Round 5",
+"home": {
+"id": "936a40b7-e8ee-a0dc-537e-5f2edee12146",
+"name": "Westmeath"
+},
+"away": {
+"id": "a486cd07-e4ac-3d27-0571-622f4f312152",
+"name": "Offaly"
+},
+"venueId": "93dcaa49-6b15-416e-9fbb-bb643a5ebd3a",
+"venue": "TEG Cusack Park, Westmeath",
+"result": false,
+"score": null,
+"tickets": null,
+"tv": null,
+"url": "/football/allianz-football-league-roinn-3/westmeath-offaly/b081a8b4-4be8-4b19-a2f5-52972711561a"
+},
+{
+"id": "246492ae-7d8a-4bf2-aff0-67ab60e86de9",
+"date": "2027-02-28T15:45:00+00:00",
+"time": "15:45:00",
+"tbc": false,
+"status": "active",
+"sport": "Hurling",
+"competition": "Allianz Hurling League Roinn 1A",
+"competitionId": "9a4089b2-10da-4a57-a992-b0779020b15f",
+"rank": 9,
+"group": "AHL1A",
+"round": "Round 5",
+"home": {
+"id": "c3e4035a-f2a1-cde9-f21e-1ae1951a2164",
+"name": "Galway"
+},
+"away": {
+"id": "697e382c-fd25-b07a-3e62-275d3ee12158",
+"name": "Limerick"
+},
+"venueId": "f721c625-53a3-4231-ad7b-7059d8da7db3",
+"venue": "ECC Pearse Stadium, Salthill",
+"result": false,
+"score": null,
+"tickets": null,
+"tv": null,
+"url": "/hurling/allianz-hurling-league-roinn-1a/galway-limerick/246492ae-7d8a-4bf2-aff0-67ab60e86de9"
+},
+{
+"id": "ad0bf861-4835-42d6-bafd-bcad2cd57f4e",
+"date": "2027-03-06T13:00:00+00:00",
+"time": "13:00:00",
+"tbc": false,
+"status": "active",
+"sport": "Hurling",
+"competition": "Allianz Hurling League Roinn 2",
+"competitionId": "7379cc86-e152-46d8-af24-da3456b89e47",
+"rank": 165,
+"group": "AHL2",
+"round": "Round 6",
+"home": {
+"id": "936a40b7-e8ee-a0dc-537e-5f2edee12146",
+"name": "Westmeath"
+},
+"away": {
+"id": "7ba6d33c-373f-ea56-b725-8003b16c3763",
+"name": "London"
+},
+"venueId": "93dcaa49-6b15-416e-9fbb-bb643a5ebd3a",
+"venue": "TEG Cusack Park, Westmeath",
+"result": false,
+"score": null,
+"tickets": null,
+"tv": null,
+"url": "/hurling/allianz-hurling-league-roinn-2/westmeath-london/ad0bf861-4835-42d6-bafd-bcad2cd57f4e"
+},
+{
+"id": "0b6e8421-308e-466c-b201-d66735a93c08",
+"date": "2027-03-06T14:00:00+00:00",
+"time": "14:00:00",
+"tbc": false,
+"status": "active",
+"sport": "Hurling",
+"competition": "Allianz Hurling League Roinn 3",
+"competitionId": "b7c91fb2-40de-4fd4-8992-a045183f68d3",
+"rank": 169,
+"group": "AHL3",
+"round": "Round 6",
+"home": {
+"id": "ee26fc66-b136-9c76-2533-3bedafbf2156",
+"name": "Louth"
+},
+"away": {
+"id": "bd0cc810-b580-b358-84bd-9df37c0e2169",
+"name": "Derry"
+},
+"venueId": "2b305202-074e-44aa-8c8f-104f918d96d5",
+"venue": "Cullen Auto Parts Louth GAA Training Centre, Darver",
+"result": false,
+"score": null,
+"tickets": null,
+"tv": null,
+"url": "/hurling/allianz-hurling-league-roinn-3/louth-derry/0b6e8421-308e-466c-b201-d66735a93c08"
+},
+{
+"id": "7f08cb0c-2878-45c5-b4d1-c27bc51cc025",
+"date": "2027-03-06T14:00:00+00:00",
+"time": "14:00:00",
+"tbc": false,
+"status": "active",
+"sport": "Hurling",
+"competition": "Allianz Hurling League Roinn 3",
+"competitionId": "b7c91fb2-40de-4fd4-8992-a045183f68d3",
+"rank": 169,
+"group": "AHL3",
+"round": "Round 6",
+"home": {
+"id": "24917db1-5c4e-37e4-2186-6448c9ab2150",
+"name": "Sligo"
+},
+"away": {
+"id": "d5425997-94c1-cf06-7d90-638b5d392157",
+"name": "Longford"
+},
+"venueId": "3c397a67-9d3c-4e40-9420-d5258b32b555",
+"venue": "Markievicz Park, Sligo",
+"result": false,
+"score": null,
+"tickets": null,
+"tv": null,
+"url": "/hurling/allianz-hurling-league-roinn-3/sligo-longford/7f08cb0c-2878-45c5-b4d1-c27bc51cc025"
+},
+{
+"id": "af1094d4-9c49-46c5-a936-f62ebdfad9d2",
+"date": "2027-03-06T14:00:00+00:00",
+"time": "14:00:00",
+"tbc": false,
+"status": "active",
+"sport": "Hurling",
+"competition": "Allianz Hurling League Roinn 3",
+"competitionId": "b7c91fb2-40de-4fd4-8992-a045183f68d3",
+"rank": 169,
+"group": "AHL3",
+"round": "Round 6",
+"home": {
+"id": "a381c2c3-5c91-57f6-b67f-d07d5a202155",
+"name": "Mayo"
+},
+"away": {
+"id": "350db081-a661-5252-3535-4dd3e19b2151",
+"name": "Roscommon"
+},
+"venueId": "a5650f69-1117-4df1-a64f-5e649e392a46",
+"venue": "Hastings Insurance MacHale Park, Castlebar",
+"result": false,
+"score": null,
+"tickets": null,
+"tv": null,
+"url": "/hurling/allianz-hurling-league-roinn-3/mayo-roscommon/af1094d4-9c49-46c5-a936-f62ebdfad9d2"
+},
+{
+"id": "9d7652d3-b254-485b-8a57-4188515269fe",
+"date": "2027-03-06T14:00:00+00:00",
+"time": "14:00:00",
+"tbc": false,
+"status": "active",
+"sport": "Hurling",
+"competition": "Allianz Hurling League Roinn 4",
+"competitionId": "fd74d094-6e82-44ea-81e3-cdd1d0c0256a",
+"rank": 171,
+"group": "AHL4",
+"round": "Round 6",
+"home": {
+"id": "9978b706-3e29-7d84-bb2a-c8e46c1c2172",
+"name": "Cavan"
+},
+"away": {
+"id": "d1a21da7-bca4-abff-8b0b-61b875972174",
+"name": "Armagh"
+},
+"venueId": "edb4d5a9-2ef6-4bec-92cd-2d4dfde3895c",
+"venue": "Kingspan Breffni, Cavan",
+"result": false,
+"score": null,
+"tickets": null,
+"tv": null,
+"url": "/hurling/allianz-hurling-league-roinn-4/cavan-armagh/9d7652d3-b254-485b-8a57-4188515269fe"
+},
+{
+"id": "f43f2527-6604-4a03-8930-fd206f918cbb",
+"date": "2027-03-06T14:30:00+00:00",
+"time": "14:30:00",
+"tbc": false,
+"status": "active",
+"sport": "Hurling",
+"competition": "Allianz Hurling League Roinn 1B",
+"competitionId": "df54e046-c8b5-4758-9fb2-622a1f48bbda",
+"rank": 9,
+"group": "AHL1B",
+"round": "Round 6",
+"home": {
+"id": "a486cd07-e4ac-3d27-0571-622f4f312152",
+"name": "Offaly"
+},
+"away": {
+"id": "0d73a250-92e5-c1c9-769a-9f3255ca2147",
+"name": "Waterford"
+},
+"venueId": "23baabb1-ff0d-4bf4-8176-38fbe315561e",
+"venue": "Glenisk O'Connor Park, Tullamore",
+"result": false,
+"score": null,
+"tickets": null,
+"tv": null,
+"url": "/hurling/allianz-hurling-league-roinn-1b/offaly-waterford/f43f2527-6604-4a03-8930-fd206f918cbb"
+},
+{
+"id": "e80ef99e-73bb-4afc-bfaf-19f053e70a41",
+"date": "2027-03-06T17:00:00+00:00",
+"time": "17:00:00",
+"tbc": false,
+"status": "active",
+"sport": "Hurling",
+"competition": "Allianz Hurling League Roinn 1A",
+"competitionId": "9a4089b2-10da-4a57-a992-b0779020b15f",
+"rank": 9,
+"group": "AHL1A",
+"round": "Round 6",
+"home": {
+"id": "c3e4035a-f2a1-cde9-f21e-1ae1951a2164",
+"name": "Galway"
+},
+"away": {
+"id": "32e05616-c8ed-6594-63f9-af00b1422166",
+"name": "Dublin"
+},
+"venueId": "f721c625-53a3-4231-ad7b-7059d8da7db3",
+"venue": "ECC Pearse Stadium, Salthill",
+"result": false,
+"score": null,
+"tickets": null,
+"tv": null,
+"url": "/hurling/allianz-hurling-league-roinn-1a/galway-dublin/e80ef99e-73bb-4afc-bfaf-19f053e70a41"
+},
+{
+"id": "53c720ef-6e12-49e4-ac7c-7640d3a9c5fc",
+"date": "2027-03-06T19:00:00+00:00",
+"time": "19:00:00",
+"tbc": false,
+"status": "active",
+"sport": "Hurling",
+"competition": "Allianz Hurling League Roinn 1A",
+"competitionId": "9a4089b2-10da-4a57-a992-b0779020b15f",
+"rank": 9,
+"group": "AHL1A",
+"round": "Round 6",
+"home": {
+"id": "697e382c-fd25-b07a-3e62-275d3ee12158",
+"name": "Limerick"
+},
+"away": {
+"id": "d30960ce-77e8-3d89-6503-d43ba2492149",
+"name": "Tipperary"
+},
+"venueId": "aaafd3e2-bc96-412f-a9d9-00da90bf67e3",
+"venue": "TUS Gaelic Grounds",
+"result": false,
+"score": null,
+"tickets": null,
+"tv": null,
+"url": "/hurling/allianz-hurling-league-roinn-1a/limerick-tipperary/53c720ef-6e12-49e4-ac7c-7640d3a9c5fc"
+},
+{
+"id": "dcd46bb4-7b17-4f36-a28d-1750e3866856",
+"date": "2027-03-07T13:00:00+00:00",
+"time": "13:00:00",
+"tbc": false,
+"status": "active",
+"sport": "Hurling",
+"competition": "Allianz Hurling League Roinn 4",
+"competitionId": "fd74d094-6e82-44ea-81e3-cdd1d0c0256a",
+"rank": 171,
+"group": "AHL4",
+"round": "Round 6",
+"home": {
+"id": "e5522f7a-c7cd-76f1-9b39-6595c9c23024",
+"name": "Warwickshire"
+},
+"away": {
+"id": "8929c70f-8d71-0e41-2d38-da624b212165",
+"name": "Fermanagh"
+},
+"venueId": "e9ecc463-bc8a-4c62-b646-3b12e38e92ae",
+"venue": "Páirc na hÉireann, Birmingham",
+"result": false,
+"score": null,
+"tickets": null,
+"tv": null,
+"url": "/hurling/allianz-hurling-league-roinn-4/warwickshire-fermanagh/dcd46bb4-7b17-4f36-a28d-1750e3866856"
+},
+{
+"id": "cac7b4bf-79e1-45ec-a221-842b5ce95909",
+"date": "2027-03-07T13:15:00+00:00",
+"time": "13:15:00",
+"tbc": false,
+"status": "active",
+"sport": "Hurling",
+"competition": "Allianz Hurling League Roinn 1B",
+"competitionId": "df54e046-c8b5-4758-9fb2-622a1f48bbda",
+"rank": 9,
+"group": "AHL1B",
+"round": "Round 6",
+"home": {
+"id": "211c1e0b-83b9-c69f-a9c4-bdede2032175",
+"name": "Antrim"
+},
+"away": {
+"id": "c182f930-a063-1705-7d31-c73bb2fe2145",
+"name": "Wexford"
+},
+"venueId": "c2aca5c9-6780-43b2-bdcd-2a20dea70f2e",
+"venue": "Corrigan Park",
+"result": false,
+"score": null,
+"tickets": null,
+"tv": null,
+"url": "/hurling/allianz-hurling-league-roinn-1b/antrim-wexford/cac7b4bf-79e1-45ec-a221-842b5ce95909"
+},
+{
+"id": "d56f4c7a-c1b3-4cc7-82d3-6844a57639c0",
+"date": "2027-03-07T13:15:00+00:00",
+"time": "13:15:00",
+"tbc": false,
+"status": "active",
+"sport": "Hurling",
+"competition": "Allianz Hurling League Roinn 1B",
+"competitionId": "df54e046-c8b5-4758-9fb2-622a1f48bbda",
+"rank": 9,
+"group": "AHL1B",
+"round": "Round 6",
+"home": {
+"id": "6e5025cc-c7d6-38ae-4e72-4da893842163",
+"name": "Kerry"
+},
+"away": {
+"id": "1819932f-f5cf-474f-4f19-e7c702462160",
+"name": "Laois"
+},
+"venueId": "595e1c18-f56d-4ab3-a75f-9b38db3e3d8b",
+"venue": "Austin Stack Park, Tralee",
+"result": false,
+"score": null,
+"tickets": null,
+"tv": null,
+"url": "/hurling/allianz-hurling-league-roinn-1b/kerry-laois/d56f4c7a-c1b3-4cc7-82d3-6844a57639c0"
+},
+{
+"id": "daabce0f-82bd-4675-80d5-9ffbe47de28e",
+"date": "2027-03-07T14:00:00+00:00",
+"time": "14:00:00",
+"tbc": false,
+"status": "active",
+"sport": "Hurling",
+"competition": "Allianz Hurling League Roinn 2",
+"competitionId": "7379cc86-e152-46d8-af24-da3456b89e47",
+"rank": 165,
+"group": "AHL2",
+"round": "Round 6",
+"home": {
+"id": "41e7637e-7b6a-9f27-a98b-84d3a1852168",
+"name": "Donegal"
+},
+"away": {
+"id": "2596a54c-dbb5-55cf-d09c-d5d991da2167",
+"name": "Down"
+},
+"venueId": "5aa37473-ff95-4421-83f5-407aaf243f58",
+"venue": "O'Donnell Park, Letterkenny",
+"result": false,
+"score": null,
+"tickets": null,
+"tv": null,
+"url": "/hurling/allianz-hurling-league-roinn-2/donegal-down/daabce0f-82bd-4675-80d5-9ffbe47de28e"
+},
+{
+"id": "f8c9c864-6e7d-4821-9e4b-7242367fc96a",
+"date": "2027-03-07T14:00:00+00:00",
+"time": "14:00:00",
+"tbc": false,
+"status": "active",
+"sport": "Hurling",
+"competition": "Allianz Hurling League Roinn 2",
+"competitionId": "7379cc86-e152-46d8-af24-da3456b89e47",
+"rank": 165,
+"group": "AHL2",
+"round": "Round 6",
+"home": {
+"id": "7dc1c765-3ac4-2a05-642a-667959c12144",
+"name": "Wicklow"
+},
+"away": {
+"id": "7bc1ec1d-9c34-2635-7e69-acd5bf322173",
+"name": "Carlow"
+},
+"venueId": "630258b9-3d20-44e0-ab4f-b8e10406c070",
+"venue": "Echelon Park, Aughrim",
+"result": false,
+"score": null,
+"tickets": null,
+"tv": null,
+"url": "/hurling/allianz-hurling-league-roinn-2/wicklow-carlow/f8c9c864-6e7d-4821-9e4b-7242367fc96a"
+},
+{
+"id": "630cda20-a8c8-49b3-a254-0fac7abea600",
+"date": "2027-03-07T14:00:00+00:00",
+"time": "14:00:00",
+"tbc": false,
+"status": "active",
+"sport": "Hurling",
+"competition": "Allianz Hurling League Roinn 4",
+"competitionId": "fd74d094-6e82-44ea-81e3-cdd1d0c0256a",
+"rank": 171,
+"group": "AHL4",
+"round": "Round 6",
+"home": {
+"id": "ddd9dda6-bfaf-0bb1-525a-8a27c3ee2159",
+"name": "Leitrim"
+},
+"away": {
+"id": "cb8da676-7461-f281-2ae4-290eac7c2153",
+"name": "Monaghan"
+},
+"venueId": "e8fe6c11-9763-4cab-a721-6eea7112549f",
+"venue": "Heartland Credit Union Páirc Seán MacDiarmada",
+"result": false,
+"score": null,
+"tickets": null,
+"tv": null,
+"url": "/hurling/allianz-hurling-league-roinn-4/leitrim-monaghan/630cda20-a8c8-49b3-a254-0fac7abea600"
+},
+{
+"id": "75f29f2f-618b-4369-83c1-4a981cc239d6",
+"date": "2027-03-07T15:15:00+00:00",
+"time": "15:15:00",
+"tbc": false,
+"status": "active",
+"sport": "Hurling",
+"competition": "Allianz Hurling League Roinn 1A",
+"competitionId": "9a4089b2-10da-4a57-a992-b0779020b15f",
+"rank": 9,
+"group": "AHL1A",
+"round": "Round 6",
+"home": {
+"id": "f8e59f4b-2fe7-c570-5bf8-78bbd4942171",
+"name": "Clare"
+},
+"away": {
+"id": "333ac5d9-0817-d691-1347-1fbb6e532161",
+"name": "Kilkenny"
+},
+"venueId": "0198790f-7890-4d73-9ab4-0bfcf8652c59",
+"venue": "Zimmer Biomet Páirc Chíosóg, Ennis",
+"result": false,
+"score": null,
+"tickets": null,
+"tv": null,
+"url": "/hurling/allianz-hurling-league-roinn-1a/clare-kilkenny/75f29f2f-618b-4369-83c1-4a981cc239d6"
+},
+{
+"id": "dbe040a9-5dd0-4d8f-98da-8f4785913d12",
+"date": "2027-03-13T16:00:00+00:00",
+"time": "16:00:00",
+"tbc": false,
+"status": "active",
+"sport": "Football",
+"competition": "Allianz Football League Roinn 1",
+"competitionId": "174f5cac-eeeb-45e9-ae1c-5a3f1b00717d",
+"rank": 7,
+"group": "AFL1",
+"round": "Round 6",
+"home": {
+"id": "d1a21da7-bca4-abff-8b0b-61b875972174",
+"name": "Armagh"
+},
+"away": {
+"id": "a381c2c3-5c91-57f6-b67f-d07d5a202155",
+"name": "Mayo"
+},
+"venueId": "5f1167b6-0656-4f1c-894f-8c03e9d90378",
+"venue": "BOX-IT Athletic Grounds, Armagh",
+"result": false,
+"score": null,
+"tickets": null,
+"tv": null,
+"url": "/football/allianz-football-league-roinn-1/armagh-mayo/dbe040a9-5dd0-4d8f-98da-8f4785913d12"
+},
+{
+"id": "3f38b1ac-21ae-44f7-9236-8d867037a5d4",
+"date": "2027-03-13T18:00:00+00:00",
+"time": "18:00:00",
+"tbc": false,
+"status": "active",
+"sport": "Football",
+"competition": "Allianz Football League Roinn 1",
+"competitionId": "174f5cac-eeeb-45e9-ae1c-5a3f1b00717d",
+"rank": 7,
+"group": "AFL1",
+"round": "Round 6",
+"home": {
+"id": "88a839f2-f6f1-4278-79fc-33ee4acf2170",
+"name": "Cork"
+},
+"away": {
+"id": "6e5025cc-c7d6-38ae-4e72-4da893842163",
+"name": "Kerry"
+},
+"venueId": "81d41026-8e61-4377-89ea-a31fd0c41383",
+"venue": "SuperValu Páirc Uí Chaoimh, Cork",
+"result": false,
+"score": null,
+"tickets": null,
+"tv": null,
+"url": "/football/allianz-football-league-roinn-1/cork-kerry/3f38b1ac-21ae-44f7-9236-8d867037a5d4"
+},
+{
+"id": "3a39b7d9-c60b-4880-90fd-80a62c2f76cb",
+"date": "2027-03-13T18:00:00+00:00",
+"time": "18:00:00",
+"tbc": false,
+"status": "active",
+"sport": "Football",
+"competition": "Allianz Football League Roinn 3",
+"competitionId": "f04ba1c1-eee9-49c0-93b2-5b859786b47c",
+"rank": 7,
+"group": "AFL3",
+"round": "Round 6",
+"home": {
+"id": "7bc1ec1d-9c34-2635-7e69-acd5bf322173",
+"name": "Carlow"
+},
+"away": {
+"id": "936a40b7-e8ee-a0dc-537e-5f2edee12146",
+"name": "Westmeath"
+},
+"venueId": "64f31b44-f357-4eb5-8ea7-3e2548876567",
+"venue": "Netwatch Cullen Park, Carlow",
+"result": false,
+"score": null,
+"tickets": null,
+"tv": null,
+"url": "/football/allianz-football-league-roinn-3/carlow-westmeath/3a39b7d9-c60b-4880-90fd-80a62c2f76cb"
+},
+{
+"id": "8b3ce4df-2534-4075-ac4c-ce4761babe1b",
+"date": "2027-03-13T18:00:00+00:00",
+"time": "18:00:00",
+"tbc": false,
+"status": "active",
+"sport": "Football",
+"competition": "Allianz Football League Roinn 3",
+"competitionId": "f04ba1c1-eee9-49c0-93b2-5b859786b47c",
+"rank": 7,
+"group": "AFL3",
+"round": "Round 6",
+"home": {
+"id": "1819932f-f5cf-474f-4f19-e7c702462160",
+"name": "Laois"
+},
+"away": {
+"id": "86e78499-eeb3-3fb9-cac1-6b7555b52162",
+"name": "Kildare"
+},
+"venueId": "8f8eb74b-df7e-438d-8c73-119ebde8b3c3",
+"venue": "Laois Hire O'Moore Park, Portlaoise",
+"result": false,
+"score": null,
+"tickets": null,
+"tv": null,
+"url": "/football/allianz-football-league-roinn-3/laois-kildare/8b3ce4df-2534-4075-ac4c-ce4761babe1b"
+},
+{
+"id": "52a3866a-c236-4113-95cb-baafc3a70fcd",
+"date": "2027-03-13T18:00:00+00:00",
+"time": "18:00:00",
+"tbc": false,
+"status": "active",
+"sport": "Football",
+"competition": "Allianz Football League Roinn 4",
+"competitionId": "2d90e52a-5a67-4510-a448-4936d3b10a1c",
+"rank": 7,
+"group": "AFL4",
+"round": "Round 6",
+"home": {
+"id": "8929c70f-8d71-0e41-2d38-da624b212165",
+"name": "Fermanagh"
+},
+"away": {
+"id": "ddd9dda6-bfaf-0bb1-525a-8a27c3ee2159",
+"name": "Leitrim"
+},
+"venueId": "551774af-c25c-4f1e-867f-040ecb1824a8",
+"venue": "Brewster Park, Enniskillen",
+"result": false,
+"score": null,
+"tickets": null,
+"tv": null,
+"url": "/football/allianz-football-league-roinn-4/fermanagh-leitrim/52a3866a-c236-4113-95cb-baafc3a70fcd"
+},
+{
+"id": "87ccaa03-5d17-4ef9-8d66-d6a056c0651e",
+"date": "2027-03-14T13:00:00+00:00",
+"time": "13:00:00",
+"tbc": false,
+"status": "active",
+"sport": "Football",
+"competition": "Allianz Football League Roinn 4",
+"competitionId": "2d90e52a-5a67-4510-a448-4936d3b10a1c",
+"rank": 7,
+"group": "AFL4",
+"round": "Round 6",
+"home": {
+"id": "7ba6d33c-373f-ea56-b725-8003b16c3763",
+"name": "London"
+},
+"away": {
+"id": "697e382c-fd25-b07a-3e62-275d3ee12158",
+"name": "Limerick"
+},
+"venueId": "593966c8-66d2-46b9-8e06-0bd56e1fea96",
+"venue": "McGovern Park, Ruislip",
+"result": false,
+"score": null,
+"tickets": null,
+"tv": null,
+"url": "/football/allianz-football-league-roinn-4/london-limerick/87ccaa03-5d17-4ef9-8d66-d6a056c0651e"
+},
+{
+"id": "9974433c-bcf3-45db-ba09-e1b2b4e3a4eb",
+"date": "2027-03-14T13:00:00+00:00",
+"time": "13:00:00",
+"tbc": false,
+"status": "active",
+"sport": "Football",
+"competition": "Allianz Football League Roinn 4",
+"competitionId": "2d90e52a-5a67-4510-a448-4936d3b10a1c",
+"rank": 7,
+"group": "AFL4",
+"round": "Round 6",
+"home": {
+"id": "211c1e0b-83b9-c69f-a9c4-bdede2032175",
+"name": "Antrim"
+},
+"away": {
+"id": "0d73a250-92e5-c1c9-769a-9f3255ca2147",
+"name": "Waterford"
+},
+"venueId": "c2aca5c9-6780-43b2-bdcd-2a20dea70f2e",
+"venue": "Corrigan Park",
+"result": false,
+"score": null,
+"tickets": null,
+"tv": null,
+"url": "/football/allianz-football-league-roinn-4/antrim-waterford/9974433c-bcf3-45db-ba09-e1b2b4e3a4eb"
+},
+{
+"id": "9373acea-f269-4e1f-84d9-b6b69dc9825f",
+"date": "2027-03-14T13:15:00+00:00",
+"time": "13:15:00",
+"tbc": false,
+"status": "active",
+"sport": "Football",
+"competition": "Allianz Football League Roinn 1",
+"competitionId": "174f5cac-eeeb-45e9-ae1c-5a3f1b00717d",
+"rank": 7,
+"group": "AFL1",
+"round": "Round 6",
+"home": {
+"id": "c3e4035a-f2a1-cde9-f21e-1ae1951a2164",
+"name": "Galway"
+},
+"away": {
+"id": "41e7637e-7b6a-9f27-a98b-84d3a1852168",
+"name": "Donegal"
+},
+"venueId": "f721c625-53a3-4231-ad7b-7059d8da7db3",
+"venue": "ECC Pearse Stadium, Salthill",
+"result": false,
+"score": null,
+"tickets": null,
+"tv": null,
+"url": "/football/allianz-football-league-roinn-1/galway-donegal/9373acea-f269-4e1f-84d9-b6b69dc9825f"
+},
+{
+"id": "b9ecea5e-790e-4508-aa15-b3b2c4fe0cc4",
+"date": "2027-03-14T13:15:00+00:00",
+"time": "13:15:00",
+"tbc": false,
+"status": "active",
+"sport": "Football",
+"competition": "Allianz Football League Roinn 1",
+"competitionId": "174f5cac-eeeb-45e9-ae1c-5a3f1b00717d",
+"rank": 7,
+"group": "AFL1",
+"round": "Round 6",
+"home": {
+"id": "1e8c391a-bfde-9abe-a82d-75a2d6022154",
+"name": "Meath"
+},
+"away": {
+"id": "350db081-a661-5252-3535-4dd3e19b2151",
+"name": "Roscommon"
+},
+"venueId": "7f4b346c-7c3c-4e1e-9de1-2ce262fb69fc",
+"venue": "Páirc an Chrócaigh",
+"result": false,
+"score": null,
+"tickets": null,
+"tv": null,
+"url": "/football/allianz-football-league-roinn-1/meath-roscommon/b9ecea5e-790e-4508-aa15-b3b2c4fe0cc4"
+},
+{
+"id": "3409454f-14e2-42f8-b948-de73ca66a5ad",
+"date": "2027-03-14T14:00:00+00:00",
+"time": "14:00:00",
+"tbc": false,
+"status": "active",
+"sport": "Football",
+"competition": "Allianz Football League Roinn 2",
+"competitionId": "f5b655d4-99ce-4bb4-9ce2-418508550846",
+"rank": 7,
+"group": "AFL2",
+"round": "Round 6",
+"home": {
+"id": "ee26fc66-b136-9c76-2533-3bedafbf2156",
+"name": "Louth"
+},
+"away": {
+"id": "9978b706-3e29-7d84-bb2a-c8e46c1c2172",
+"name": "Cavan"
+},
+"venueId": "08e8728c-ad7f-4772-a200-9e32c0369cc1",
+"venue": "DEFY Pairc Mhuire, Ardee",
+"result": false,
+"score": null,
+"tickets": null,
+"tv": null,
+"url": "/football/allianz-football-league-roinn-2/louth-cavan/3409454f-14e2-42f8-b948-de73ca66a5ad"
+},
+{
+"id": "4c5765f1-bf96-4b0d-a18d-ef3af6fa559a",
+"date": "2027-03-14T14:00:00+00:00",
+"time": "14:00:00",
+"tbc": false,
+"status": "active",
+"sport": "Football",
+"competition": "Allianz Football League Roinn 2",
+"competitionId": "f5b655d4-99ce-4bb4-9ce2-418508550846",
+"rank": 7,
+"group": "AFL2",
+"round": "Round 6",
+"home": {
+"id": "c182f930-a063-1705-7d31-c73bb2fe2145",
+"name": "Wexford"
+},
+"away": {
+"id": "e21e4e58-ad9a-b56e-8a46-34046da92148",
+"name": "Tyrone"
+},
+"venueId": "4fd1f27f-526d-4ffd-840c-c2f9f5cd20aa",
+"venue": "Chadwicks Wexford Park",
+"result": false,
+"score": null,
+"tickets": null,
+"tv": null,
+"url": "/football/allianz-football-league-roinn-2/wexford-tyrone/4c5765f1-bf96-4b0d-a18d-ef3af6fa559a"
+},
+{
+"id": "9b959c8d-8ac3-40a1-8519-bc0644838bf5",
+"date": "2027-03-14T14:00:00+00:00",
+"time": "14:00:00",
+"tbc": false,
+"status": "active",
+"sport": "Football",
+"competition": "Allianz Football League Roinn 3",
+"competitionId": "f04ba1c1-eee9-49c0-93b2-5b859786b47c",
+"rank": 7,
+"group": "AFL3",
+"round": "Round 6",
+"home": {
+"id": "d5425997-94c1-cf06-7d90-638b5d392157",
+"name": "Longford"
+},
+"away": {
+"id": "24917db1-5c4e-37e4-2186-6448c9ab2150",
+"name": "Sligo"
+},
+"venueId": "17d67366-e912-4be8-9eeb-72a4ca3d4266",
+"venue": "Glennon Brothers Pearse Park",
+"result": false,
+"score": null,
+"tickets": null,
+"tv": null,
+"url": "/football/allianz-football-league-roinn-3/longford-sligo/9b959c8d-8ac3-40a1-8519-bc0644838bf5"
+},
+{
+"id": "d5cbbef3-54e6-4790-99ab-84b00e820c92",
+"date": "2027-03-14T14:00:00+00:00",
+"time": "14:00:00",
+"tbc": false,
+"status": "active",
+"sport": "Football",
+"competition": "Allianz Football League Roinn 3",
+"competitionId": "f04ba1c1-eee9-49c0-93b2-5b859786b47c",
+"rank": 7,
+"group": "AFL3",
+"round": "Round 6",
+"home": {
+"id": "a486cd07-e4ac-3d27-0571-622f4f312152",
+"name": "Offaly"
+},
+"away": {
+"id": "f8e59f4b-2fe7-c570-5bf8-78bbd4942171",
+"name": "Clare"
+},
+"venueId": "23baabb1-ff0d-4bf4-8176-38fbe315561e",
+"venue": "Glenisk O'Connor Park, Tullamore",
+"result": false,
+"score": null,
+"tickets": null,
+"tv": null,
+"url": "/football/allianz-football-league-roinn-3/offaly-clare/d5cbbef3-54e6-4790-99ab-84b00e820c92"
+},
+{
+"id": "5a3da436-6560-425c-b693-e325a57b8d46",
+"date": "2027-03-14T14:00:00+00:00",
+"time": "14:00:00",
+"tbc": false,
+"status": "active",
+"sport": "Football",
+"competition": "Allianz Football League Roinn 4",
+"competitionId": "2d90e52a-5a67-4510-a448-4936d3b10a1c",
+"rank": 7,
+"group": "AFL4",
+"round": "Round 6",
+"home": {
+"id": "d30960ce-77e8-3d89-6503-d43ba2492149",
+"name": "Tipperary"
+},
+"away": {
+"id": "7dc1c765-3ac4-2a05-642a-667959c12144",
+"name": "Wicklow"
+},
+"venueId": "e51084a9-f839-4bca-84bb-3522f56694aa",
+"venue": "FBD Semple Stadium, Thurles",
+"result": false,
+"score": null,
+"tickets": null,
+"tv": null,
+"url": "/football/allianz-football-league-roinn-4/tipperary-wicklow/5a3da436-6560-425c-b693-e325a57b8d46"
+},
+{
+"id": "d4f259da-c87b-4e57-b6b8-3bcc8de041fa",
+"date": "2027-03-14T15:15:00+00:00",
+"time": "15:15:00",
+"tbc": false,
+"status": "active",
+"sport": "Football",
+"competition": "Allianz Football League Roinn 2",
+"competitionId": "f5b655d4-99ce-4bb4-9ce2-418508550846",
+"rank": 7,
+"group": "AFL2",
+"round": "Round 6",
+"home": {
+"id": "cb8da676-7461-f281-2ae4-290eac7c2153",
+"name": "Monaghan"
+},
+"away": {
+"id": "bd0cc810-b580-b358-84bd-9df37c0e2169",
+"name": "Derry"
+},
+"venueId": "a46a8058-4bd5-4b47-8560-447f23aa4abc",
+"venue": "St. Tiernach's Park, Clones",
+"result": false,
+"score": null,
+"tickets": null,
+"tv": null,
+"url": "/football/allianz-football-league-roinn-2/monaghan-derry/d4f259da-c87b-4e57-b6b8-3bcc8de041fa"
+},
+{
+"id": "5ec1dc7d-76fc-4d82-991e-e94f7459ca90",
+"date": "2027-03-14T15:30:00+00:00",
+"time": "15:30:00",
+"tbc": false,
+"status": "active",
+"sport": "Football",
+"competition": "Allianz Football League Roinn 2",
+"competitionId": "f5b655d4-99ce-4bb4-9ce2-418508550846",
+"rank": 7,
+"group": "AFL2",
+"round": "Round 6",
+"home": {
+"id": "32e05616-c8ed-6594-63f9-af00b1422166",
+"name": "Dublin"
+},
+"away": {
+"id": "2596a54c-dbb5-55cf-d09c-d5d991da2167",
+"name": "Down"
+},
+"venueId": "7f4b346c-7c3c-4e1e-9de1-2ce262fb69fc",
+"venue": "Páirc an Chrócaigh",
+"result": false,
+"score": null,
+"tickets": null,
+"tv": null,
+"url": "/football/allianz-football-league-roinn-2/dublin-down/5ec1dc7d-76fc-4d82-991e-e94f7459ca90"
+},
+{
+"id": "4cc90ac4-c51b-419e-bffa-f914665d87e6",
+"date": "2027-03-20T13:00:00+00:00",
+"time": "13:00:00",
+"tbc": false,
+"status": "active",
+"sport": "Hurling",
+"competition": "Allianz Hurling League Roinn 2",
+"competitionId": "7379cc86-e152-46d8-af24-da3456b89e47",
+"rank": 165,
+"group": "AHL2",
+"round": "Round 7",
+"home": {
+"id": "1e8c391a-bfde-9abe-a82d-75a2d6022154",
+"name": "Meath"
+},
+"away": {
+"id": "936a40b7-e8ee-a0dc-537e-5f2edee12146",
+"name": "Westmeath"
+},
+"venueId": "ddd55e5f-e7d1-4e2a-9374-7d980a98479b",
+"venue": "St Loman's Park, Trim",
+"result": false,
+"score": null,
+"tickets": null,
+"tv": null,
+"url": "/hurling/allianz-hurling-league-roinn-2/meath-westmeath/4cc90ac4-c51b-419e-bffa-f914665d87e6"
+},
+{
+"id": "e1510a13-3c95-4b64-b5a7-52572fbc9da4",
+"date": "2027-03-20T13:00:00+00:00",
+"time": "13:00:00",
+"tbc": false,
+"status": "active",
+"sport": "Hurling",
+"competition": "Allianz Hurling League Roinn 2",
+"competitionId": "7379cc86-e152-46d8-af24-da3456b89e47",
+"rank": 165,
+"group": "AHL2",
+"round": "Round 7",
+"home": {
+"id": "7ba6d33c-373f-ea56-b725-8003b16c3763",
+"name": "London"
+},
+"away": {
+"id": "7dc1c765-3ac4-2a05-642a-667959c12144",
+"name": "Wicklow"
+},
+"venueId": "b789ff69-8122-46b2-a3fd-497447b8f42d",
+"venue": "McGovern Park, Ruislip",
+"result": false,
+"score": null,
+"tickets": null,
+"tv": null,
+"url": "/hurling/allianz-hurling-league-roinn-2/london-wicklow/e1510a13-3c95-4b64-b5a7-52572fbc9da4"
+},
+{
+"id": "ed289154-7840-4d98-8734-463b7ea22d5f",
+"date": "2027-03-20T13:00:00+00:00",
+"time": "13:00:00",
+"tbc": false,
+"status": "active",
+"sport": "Hurling",
+"competition": "Allianz Hurling League Roinn 2",
+"competitionId": "7379cc86-e152-46d8-af24-da3456b89e47",
+"rank": 165,
+"group": "AHL2",
+"round": "Round 7",
+"home": {
+"id": "7bc1ec1d-9c34-2635-7e69-acd5bf322173",
+"name": "Carlow"
+},
+"away": {
+"id": "41e7637e-7b6a-9f27-a98b-84d3a1852168",
+"name": "Donegal"
+},
+"venueId": "64f31b44-f357-4eb5-8ea7-3e2548876567",
+"venue": "Netwatch Cullen Park, Carlow",
+"result": false,
+"score": null,
+"tickets": null,
+"tv": null,
+"url": "/hurling/allianz-hurling-league-roinn-2/carlow-donegal/ed289154-7840-4d98-8734-463b7ea22d5f"
+},
+{
+"id": "151cfdec-f8e6-4b70-831f-6bb4ade7341b",
+"date": "2027-03-20T14:30:00+00:00",
+"time": "14:30:00",
+"tbc": false,
+"status": "active",
+"sport": "Hurling",
+"competition": "Allianz Hurling League Roinn 3",
+"competitionId": "b7c91fb2-40de-4fd4-8992-a045183f68d3",
+"rank": 169,
+"group": "AHL3",
+"round": "Round 7",
+"home": {
+"id": "350db081-a661-5252-3535-4dd3e19b2151",
+"name": "Roscommon"
+},
+"away": {
+"id": "24917db1-5c4e-37e4-2186-6448c9ab2150",
+"name": "Sligo"
+},
+"venueId": "f3b4ccda-1604-4b16-b8b0-8796246fad50",
+"venue": "King & Moffatt Dr. Hyde Park",
+"result": false,
+"score": null,
+"tickets": null,
+"tv": null,
+"url": "/hurling/allianz-hurling-league-roinn-3/roscommon-sligo/151cfdec-f8e6-4b70-831f-6bb4ade7341b"
+},
+{
+"id": "15c3b04b-b6e5-4655-a4e0-be4b2ba388da",
+"date": "2027-03-20T14:30:00+00:00",
+"time": "14:30:00",
+"tbc": false,
+"status": "active",
+"sport": "Hurling",
+"competition": "Allianz Hurling League Roinn 3",
+"competitionId": "b7c91fb2-40de-4fd4-8992-a045183f68d3",
+"rank": 169,
+"group": "AHL3",
+"round": "Round 7",
+"home": {
+"id": "d5425997-94c1-cf06-7d90-638b5d392157",
+"name": "Longford"
+},
+"away": {
+"id": "e21e4e58-ad9a-b56e-8a46-34046da92148",
+"name": "Tyrone"
+},
+"venueId": "6bfe97a8-c7be-496c-80d4-e8eff5366b15",
+"venue": "Glennon Brother's Pearse Park",
+"result": false,
+"score": null,
+"tickets": null,
+"tv": null,
+"url": "/hurling/allianz-hurling-league-roinn-3/longford-tyrone/15c3b04b-b6e5-4655-a4e0-be4b2ba388da"
+},
+{
+"id": "59dab219-bfeb-4e3b-89f9-f491fdd152b1",
+"date": "2027-03-20T14:30:00+00:00",
+"time": "14:30:00",
+"tbc": false,
+"status": "active",
+"sport": "Hurling",
+"competition": "Allianz Hurling League Roinn 3",
+"competitionId": "b7c91fb2-40de-4fd4-8992-a045183f68d3",
+"rank": 169,
+"group": "AHL3",
+"round": "Round 7",
+"home": {
+"id": "bd0cc810-b580-b358-84bd-9df37c0e2169",
+"name": "Derry"
+},
+"away": {
+"id": "a381c2c3-5c91-57f6-b67f-d07d5a202155",
+"name": "Mayo"
+},
+"venueId": "dafc6d23-29ca-4e4b-abb1-422faa9c3bf9",
+"venue": "Find Insurance Owenbeg",
+"result": false,
+"score": null,
+"tickets": null,
+"tv": null,
+"url": "/hurling/allianz-hurling-league-roinn-3/derry-mayo/59dab219-bfeb-4e3b-89f9-f491fdd152b1"
+},
+{
+"id": "32110396-8820-4afb-8bda-0cd1cd66f2dc",
+"date": "2027-03-20T14:30:00+00:00",
+"time": "14:30:00",
+"tbc": false,
+"status": "active",
+"sport": "Hurling",
+"competition": "Allianz Hurling League Roinn 4",
+"competitionId": "fd74d094-6e82-44ea-81e3-cdd1d0c0256a",
+"rank": 171,
+"group": "AHL4",
+"round": "Round 7",
+"home": {
+"id": "cb8da676-7461-f281-2ae4-290eac7c2153",
+"name": "Monaghan"
+},
+"away": {
+"id": "9978b706-3e29-7d84-bb2a-c8e46c1c2172",
+"name": "Cavan"
+},
+"venueId": "30740ae9-6270-4862-85de-89c50fe8aeb3",
+"venue": "Páirc Grattan, Inniskeen",
+"result": false,
+"score": null,
+"tickets": null,
+"tv": null,
+"url": "/hurling/allianz-hurling-league-roinn-4/monaghan-cavan/32110396-8820-4afb-8bda-0cd1cd66f2dc"
+},
+{
+"id": "7ebd1aa2-050e-4dbe-804d-920278038c73",
+"date": "2027-03-20T14:30:00+00:00",
+"time": "14:30:00",
+"tbc": false,
+"status": "active",
+"sport": "Hurling",
+"competition": "Allianz Hurling League Roinn 4",
+"competitionId": "fd74d094-6e82-44ea-81e3-cdd1d0c0256a",
+"rank": 171,
+"group": "AHL4",
+"round": "Round 7",
+"home": {
+"id": "8929c70f-8d71-0e41-2d38-da624b212165",
+"name": "Fermanagh"
+},
+"away": {
+"id": "ddd9dda6-bfaf-0bb1-525a-8a27c3ee2159",
+"name": "Leitrim"
+},
+"venueId": "54b4be41-4c0c-405c-8033-ebe68bbcff34",
+"venue": "Brewster Park, Enniskillen",
+"result": false,
+"score": null,
+"tickets": null,
+"tv": null,
+"url": "/hurling/allianz-hurling-league-roinn-4/fermanagh-leitrim/7ebd1aa2-050e-4dbe-804d-920278038c73"
+},
+{
+"id": "c414583d-3939-4f92-a48e-959c10dd2d98",
+"date": "2027-03-20T14:30:00+00:00",
+"time": "14:30:00",
+"tbc": false,
+"status": "active",
+"sport": "Hurling",
+"competition": "Allianz Hurling League Roinn 4",
+"competitionId": "fd74d094-6e82-44ea-81e3-cdd1d0c0256a",
+"rank": 171,
+"group": "AHL4",
+"round": "Round 7",
+"home": {
+"id": "9cb9ed4f-35cf-7c2f-295c-c2bc6f733021",
+"name": "Lancashire"
+},
+"away": {
+"id": "e5522f7a-c7cd-76f1-9b39-6595c9c23024",
+"name": "Warwickshire"
+},
+"venueId": "a91ea0ee-60b3-45a4-95fb-1a057cd87b33",
+"venue": "Lancashire GAA Centre of Excellence, Broughton Park, Manchester",
+"result": false,
+"score": null,
+"tickets": null,
+"tv": null,
+"url": "/hurling/allianz-hurling-league-roinn-4/lancashire-warwickshire/c414583d-3939-4f92-a48e-959c10dd2d98"
+},
+{
+"id": "0cd52e8a-d378-4057-a1b7-377143ce0ffb",
+"date": "2027-03-20T15:00:00+00:00",
+"time": "15:00:00",
+"tbc": false,
+"status": "active",
+"sport": "Hurling",
+"competition": "Allianz Hurling League Roinn 1B",
+"competitionId": "df54e046-c8b5-4758-9fb2-622a1f48bbda",
+"rank": 9,
+"group": "AHL1B",
+"round": "Round 7",
+"home": {
+"id": "1819932f-f5cf-474f-4f19-e7c702462160",
+"name": "Laois"
+},
+"away": {
+"id": "c182f930-a063-1705-7d31-c73bb2fe2145",
+"name": "Wexford"
+},
+"venueId": "8f8eb74b-df7e-438d-8c73-119ebde8b3c3",
+"venue": "Laois Hire O'Moore Park, Portlaoise",
+"result": false,
+"score": null,
+"tickets": null,
+"tv": null,
+"url": "/hurling/allianz-hurling-league-roinn-1b/laois-wexford/0cd52e8a-d378-4057-a1b7-377143ce0ffb"
+},
+{
+"id": "2f482b83-3d36-45f8-b348-9f89ffd66396",
+"date": "2027-03-20T15:00:00+00:00",
+"time": "15:00:00",
+"tbc": false,
+"status": "active",
+"sport": "Hurling",
+"competition": "Allianz Hurling League Roinn 1B",
+"competitionId": "df54e046-c8b5-4758-9fb2-622a1f48bbda",
+"rank": 9,
+"group": "AHL1B",
+"round": "Round 7",
+"home": {
+"id": "211c1e0b-83b9-c69f-a9c4-bdede2032175",
+"name": "Antrim"
+},
+"away": {
+"id": "86e78499-eeb3-3fb9-cac1-6b7555b52162",
+"name": "Kildare"
+},
+"venueId": "c2aca5c9-6780-43b2-bdcd-2a20dea70f2e",
+"venue": "Corrigan Park",
+"result": false,
+"score": null,
+"tickets": null,
+"tv": null,
+"url": "/hurling/allianz-hurling-league-roinn-1b/antrim-kildare/2f482b83-3d36-45f8-b348-9f89ffd66396"
+},
+{
+"id": "5ad7aab5-1601-49c4-936b-1f5f3b4a06d2",
+"date": "2027-03-20T15:00:00+00:00",
+"time": "15:00:00",
+"tbc": false,
+"status": "active",
+"sport": "Hurling",
+"competition": "Allianz Hurling League Roinn 1B",
+"competitionId": "df54e046-c8b5-4758-9fb2-622a1f48bbda",
+"rank": 9,
+"group": "AHL1B",
+"round": "Round 7",
+"home": {
+"id": "6e5025cc-c7d6-38ae-4e72-4da893842163",
+"name": "Kerry"
+},
+"away": {
+"id": "0d73a250-92e5-c1c9-769a-9f3255ca2147",
+"name": "Waterford"
+},
+"venueId": "595e1c18-f56d-4ab3-a75f-9b38db3e3d8b",
+"venue": "Austin Stack Park, Tralee",
+"result": false,
+"score": null,
+"tickets": null,
+"tv": null,
+"url": "/hurling/allianz-hurling-league-roinn-1b/kerry-waterford/5ad7aab5-1601-49c4-936b-1f5f3b4a06d2"
+},
+{
+"id": "ab06c679-15b9-42c0-99c7-ccc1f9db520f",
+"date": "2027-03-20T19:00:00+00:00",
+"time": "19:00:00",
+"tbc": false,
+"status": "active",
+"sport": "Hurling",
+"competition": "Allianz Hurling League Roinn 1A",
+"competitionId": "9a4089b2-10da-4a57-a992-b0779020b15f",
+"rank": 9,
+"group": "AHL1A",
+"round": "Round 7",
+"home": {
+"id": "697e382c-fd25-b07a-3e62-275d3ee12158",
+"name": "Limerick"
+},
+"away": {
+"id": "f8e59f4b-2fe7-c570-5bf8-78bbd4942171",
+"name": "Clare"
+},
+"venueId": "aaafd3e2-bc96-412f-a9d9-00da90bf67e3",
+"venue": "TUS Gaelic Grounds",
+"result": false,
+"score": null,
+"tickets": null,
+"tv": null,
+"url": "/hurling/allianz-hurling-league-roinn-1a/limerick-clare/ab06c679-15b9-42c0-99c7-ccc1f9db520f"
+},
+{
+"id": "cdd34a8b-9c25-43bd-a878-1be6d52f1709",
+"date": "2027-03-20T19:00:00+00:00",
+"time": "19:00:00",
+"tbc": false,
+"status": "active",
+"sport": "Hurling",
+"competition": "Allianz Hurling League Roinn 1A",
+"competitionId": "9a4089b2-10da-4a57-a992-b0779020b15f",
+"rank": 9,
+"group": "AHL1A",
+"round": "Round 7",
+"home": {
+"id": "d30960ce-77e8-3d89-6503-d43ba2492149",
+"name": "Tipperary"
+},
+"away": {
+"id": "32e05616-c8ed-6594-63f9-af00b1422166",
+"name": "Dublin"
+},
+"venueId": "e51084a9-f839-4bca-84bb-3522f56694aa",
+"venue": "FBD Semple Stadium, Thurles",
+"result": false,
+"score": null,
+"tickets": null,
+"tv": null,
+"url": "/hurling/allianz-hurling-league-roinn-1a/tipperary-dublin/cdd34a8b-9c25-43bd-a878-1be6d52f1709"
+},
+{
+"id": "f50bb80f-6aee-4fec-b308-19cb01625de7",
+"date": "2027-03-20T19:00:00+00:00",
+"time": "19:00:00",
+"tbc": false,
+"status": "active",
+"sport": "Hurling",
+"competition": "Allianz Hurling League Roinn 1A",
+"competitionId": "9a4089b2-10da-4a57-a992-b0779020b15f",
+"rank": 9,
+"group": "AHL1A",
+"round": "Round 7",
+"home": {
+"id": "88a839f2-f6f1-4278-79fc-33ee4acf2170",
+"name": "Cork"
+},
+"away": {
+"id": "c3e4035a-f2a1-cde9-f21e-1ae1951a2164",
+"name": "Galway"
+},
+"venueId": "81d41026-8e61-4377-89ea-a31fd0c41383",
+"venue": "SuperValu Páirc Uí Chaoimh, Cork",
+"result": false,
+"score": null,
+"tickets": null,
+"tv": null,
+"url": "/hurling/allianz-hurling-league-roinn-1a/cork-galway/f50bb80f-6aee-4fec-b308-19cb01625de7"
+},
+{
+"id": "53841172-cb4e-4146-b5cd-8dac359e427c",
+"date": "2027-03-21T13:00:00+00:00",
+"time": "13:00:00",
+"tbc": false,
+"status": "active",
+"sport": "Football",
+"competition": "Allianz Football League Roinn 4",
+"competitionId": "2d90e52a-5a67-4510-a448-4936d3b10a1c",
+"rank": 7,
+"group": "AFL4",
+"round": "Round 7",
+"home": {
+"id": "ddd9dda6-bfaf-0bb1-525a-8a27c3ee2159",
+"name": "Leitrim"
+},
+"away": {
+"id": "d30960ce-77e8-3d89-6503-d43ba2492149",
+"name": "Tipperary"
+},
+"venueId": "e8fe6c11-9763-4cab-a721-6eea7112549f",
+"venue": "Heartland Credit Union Páirc Seán MacDiarmada",
+"result": false,
+"score": null,
+"tickets": null,
+"tv": null,
+"url": "/football/allianz-football-league-roinn-4/leitrim-tipperary/53841172-cb4e-4146-b5cd-8dac359e427c"
+},
+{
+"id": "58692efa-ac4b-49c8-911b-da11472fc88e",
+"date": "2027-03-21T13:00:00+00:00",
+"time": "13:00:00",
+"tbc": false,
+"status": "active",
+"sport": "Football",
+"competition": "Allianz Football League Roinn 4",
+"competitionId": "2d90e52a-5a67-4510-a448-4936d3b10a1c",
+"rank": 7,
+"group": "AFL4",
+"round": "Round 7",
+"home": {
+"id": "697e382c-fd25-b07a-3e62-275d3ee12158",
+"name": "Limerick"
+},
+"away": {
+"id": "8929c70f-8d71-0e41-2d38-da624b212165",
+"name": "Fermanagh"
+},
+"venueId": "519aa905-3b62-43f4-8a81-078bd26e6249",
+"venue": "Mick Neville Park Rathkeale",
+"result": false,
+"score": null,
+"tickets": null,
+"tv": null,
+"url": "/football/allianz-football-league-roinn-4/limerick-fermanagh/58692efa-ac4b-49c8-911b-da11472fc88e"
+},
+{
+"id": "8b07a782-390c-4e50-8144-8da18020e036",
+"date": "2027-03-21T13:00:00+00:00",
+"time": "13:00:00",
+"tbc": false,
+"status": "active",
+"sport": "Football",
+"competition": "Allianz Football League Roinn 4",
+"competitionId": "2d90e52a-5a67-4510-a448-4936d3b10a1c",
+"rank": 7,
+"group": "AFL4",
+"round": "Round 7",
+"home": {
+"id": "0d73a250-92e5-c1c9-769a-9f3255ca2147",
+"name": "Waterford"
+},
+"away": {
+"id": "7ba6d33c-373f-ea56-b725-8003b16c3763",
+"name": "London"
+},
+"venueId": "6c6b943a-a494-4fb8-93d6-2819ac9828ff",
+"venue": "Cappoquin Logistics Fraher Field",
+"result": false,
+"score": null,
+"tickets": null,
+"tv": null,
+"url": "/football/allianz-football-league-roinn-4/waterford-london/8b07a782-390c-4e50-8144-8da18020e036"
+},
+{
+"id": "9f833953-20e1-47ce-a7ea-5c5cbceb9ab1",
+"date": "2027-03-21T13:00:00+00:00",
+"time": "13:00:00",
+"tbc": false,
+"status": "active",
+"sport": "Football",
+"competition": "Allianz Football League Roinn 4",
+"competitionId": "2d90e52a-5a67-4510-a448-4936d3b10a1c",
+"rank": 7,
+"group": "AFL4",
+"round": "Round 7",
+"home": {
+"id": "7dc1c765-3ac4-2a05-642a-667959c12144",
+"name": "Wicklow"
+},
+"away": {
+"id": "211c1e0b-83b9-c69f-a9c4-bdede2032175",
+"name": "Antrim"
+},
+"venueId": "fa801c2c-f75c-4ba0-b8e7-f0dbd257f109",
+"venue": "Echelon Park, Aughrim",
+"result": false,
+"score": null,
+"tickets": null,
+"tv": null,
+"url": "/football/allianz-football-league-roinn-4/wicklow-antrim/9f833953-20e1-47ce-a7ea-5c5cbceb9ab1"
+},
+{
+"id": "1d3d8f2c-53be-411b-883a-c3b93b8aa738",
+"date": "2027-03-21T13:30:00+00:00",
+"time": "13:30:00",
+"tbc": false,
+"status": "active",
+"sport": "Football",
+"competition": "Allianz Football League Roinn 2",
+"competitionId": "f5b655d4-99ce-4bb4-9ce2-418508550846",
+"rank": 7,
+"group": "AFL2",
+"round": "Round 7",
+"home": {
+"id": "bd0cc810-b580-b358-84bd-9df37c0e2169",
+"name": "Derry"
+},
+"away": {
+"id": "ee26fc66-b136-9c76-2533-3bedafbf2156",
+"name": "Louth"
+},
+"venueId": "dafc6d23-29ca-4e4b-abb1-422faa9c3bf9",
+"venue": "Find Insurance Owenbeg",
+"result": false,
+"score": null,
+"tickets": null,
+"tv": null,
+"url": "/football/allianz-football-league-roinn-2/derry-louth/1d3d8f2c-53be-411b-883a-c3b93b8aa738"
+},
+{
+"id": "4e88ea8b-6d0a-47cc-a11a-908968809ada",
+"date": "2027-03-21T13:30:00+00:00",
+"time": "13:30:00",
+"tbc": false,
+"status": "active",
+"sport": "Football",
+"competition": "Allianz Football League Roinn 2",
+"competitionId": "f5b655d4-99ce-4bb4-9ce2-418508550846",
+"rank": 7,
+"group": "AFL2",
+"round": "Round 7",
+"home": {
+"id": "e21e4e58-ad9a-b56e-8a46-34046da92148",
+"name": "Tyrone"
+},
+"away": {
+"id": "32e05616-c8ed-6594-63f9-af00b1422166",
+"name": "Dublin"
+},
+"venueId": "8ccafc9e-352f-4efc-8861-881246eadab9",
+"venue": "O'Neills Healy Park, Omagh",
+"result": false,
+"score": null,
+"tickets": null,
+"tv": null,
+"url": "/football/allianz-football-league-roinn-2/tyrone-dublin/4e88ea8b-6d0a-47cc-a11a-908968809ada"
+},
+{
+"id": "d162d098-15ba-483f-8301-1fdde8f60c6d",
+"date": "2027-03-21T13:30:00+00:00",
+"time": "13:30:00",
+"tbc": false,
+"status": "active",
+"sport": "Football",
+"competition": "Allianz Football League Roinn 2",
+"competitionId": "f5b655d4-99ce-4bb4-9ce2-418508550846",
+"rank": 7,
+"group": "AFL2",
+"round": "Round 7",
+"home": {
+"id": "9978b706-3e29-7d84-bb2a-c8e46c1c2172",
+"name": "Cavan"
+},
+"away": {
+"id": "c182f930-a063-1705-7d31-c73bb2fe2145",
+"name": "Wexford"
+},
+"venueId": "edb4d5a9-2ef6-4bec-92cd-2d4dfde3895c",
+"venue": "Kingspan Breffni, Cavan",
+"result": false,
+"score": null,
+"tickets": null,
+"tv": null,
+"url": "/football/allianz-football-league-roinn-2/cavan-wexford/d162d098-15ba-483f-8301-1fdde8f60c6d"
+},
+{
+"id": "dacde3b3-c791-487a-acf7-18c7bba28797",
+"date": "2027-03-21T13:30:00+00:00",
+"time": "13:30:00",
+"tbc": false,
+"status": "active",
+"sport": "Football",
+"competition": "Allianz Football League Roinn 2",
+"competitionId": "f5b655d4-99ce-4bb4-9ce2-418508550846",
+"rank": 7,
+"group": "AFL2",
+"round": "Round 7",
+"home": {
+"id": "2596a54c-dbb5-55cf-d09c-d5d991da2167",
+"name": "Down"
+},
+"away": {
+"id": "cb8da676-7461-f281-2ae4-290eac7c2153",
+"name": "Monaghan"
+},
+"venueId": "c0b04cad-5890-43b4-869c-da8807e7ecc8",
+"venue": "Páirc Esler, Newry",
+"result": false,
+"score": null,
+"tickets": null,
+"tv": null,
+"url": "/football/allianz-football-league-roinn-2/down-monaghan/dacde3b3-c791-487a-acf7-18c7bba28797"
+},
+{
+"id": "239e87eb-9634-471d-92cf-d9a9a93f0291",
+"date": "2027-03-21T14:00:00+00:00",
+"time": "14:00:00",
+"tbc": false,
+"status": "active",
+"sport": "Football",
+"competition": "Allianz Football League Roinn 3",
+"competitionId": "f04ba1c1-eee9-49c0-93b2-5b859786b47c",
+"rank": 7,
+"group": "AFL3",
+"round": "Round 7",
+"home": {
+"id": "f8e59f4b-2fe7-c570-5bf8-78bbd4942171",
+"name": "Clare"
+},
+"away": {
+"id": "7bc1ec1d-9c34-2635-7e69-acd5bf322173",
+"name": "Carlow"
+},
+"venueId": "0198790f-7890-4d73-9ab4-0bfcf8652c59",
+"venue": "Zimmer Biomet Páirc Chíosóg, Ennis",
+"result": false,
+"score": null,
+"tickets": null,
+"tv": null,
+"url": "/football/allianz-football-league-roinn-3/clare-carlow/239e87eb-9634-471d-92cf-d9a9a93f0291"
+},
+{
+"id": "27d3673d-1d8b-4ba8-a628-dc7bcea6a67d",
+"date": "2027-03-21T14:00:00+00:00",
+"time": "14:00:00",
+"tbc": false,
+"status": "active",
+"sport": "Football",
+"competition": "Allianz Football League Roinn 3",
+"competitionId": "f04ba1c1-eee9-49c0-93b2-5b859786b47c",
+"rank": 7,
+"group": "AFL3",
+"round": "Round 7",
+"home": {
+"id": "936a40b7-e8ee-a0dc-537e-5f2edee12146",
+"name": "Westmeath"
+},
+"away": {
+"id": "1819932f-f5cf-474f-4f19-e7c702462160",
+"name": "Laois"
+},
+"venueId": "93dcaa49-6b15-416e-9fbb-bb643a5ebd3a",
+"venue": "TEG Cusack Park, Westmeath",
+"result": false,
+"score": null,
+"tickets": null,
+"tv": null,
+"url": "/football/allianz-football-league-roinn-3/westmeath-laois/27d3673d-1d8b-4ba8-a628-dc7bcea6a67d"
+},
+{
+"id": "cebc5c16-dbeb-44f1-89e5-db70beccd893",
+"date": "2027-03-21T14:00:00+00:00",
+"time": "14:00:00",
+"tbc": false,
+"status": "active",
+"sport": "Football",
+"competition": "Allianz Football League Roinn 3",
+"competitionId": "f04ba1c1-eee9-49c0-93b2-5b859786b47c",
+"rank": 7,
+"group": "AFL3",
+"round": "Round 7",
+"home": {
+"id": "86e78499-eeb3-3fb9-cac1-6b7555b52162",
+"name": "Kildare"
+},
+"away": {
+"id": "d5425997-94c1-cf06-7d90-638b5d392157",
+"name": "Longford"
+},
+"venueId": "7e4832c4-104a-42f3-82c3-731822a64745",
+"venue": "Cedral St Conleth's Newbridge",
+"result": false,
+"score": null,
+"tickets": null,
+"tv": null,
+"url": "/football/allianz-football-league-roinn-3/kildare-longford/cebc5c16-dbeb-44f1-89e5-db70beccd893"
+},
+{
+"id": "efef5b98-a799-4450-bd5a-9d0dfcecf92b",
+"date": "2027-03-21T14:00:00+00:00",
+"time": "14:00:00",
+"tbc": false,
+"status": "active",
+"sport": "Football",
+"competition": "Allianz Football League Roinn 3",
+"competitionId": "f04ba1c1-eee9-49c0-93b2-5b859786b47c",
+"rank": 7,
+"group": "AFL3",
+"round": "Round 7",
+"home": {
+"id": "24917db1-5c4e-37e4-2186-6448c9ab2150",
+"name": "Sligo"
+},
+"away": {
+"id": "a486cd07-e4ac-3d27-0571-622f4f312152",
+"name": "Offaly"
+},
+"venueId": "3c397a67-9d3c-4e40-9420-d5258b32b555",
+"venue": "Markievicz Park, Sligo",
+"result": false,
+"score": null,
+"tickets": null,
+"tv": null,
+"url": "/football/allianz-football-league-roinn-3/sligo-offaly/efef5b98-a799-4450-bd5a-9d0dfcecf92b"
+},
+{
+"id": "16c27228-697b-48b0-906e-a7b44efa8085",
+"date": "2027-03-21T15:45:00+00:00",
+"time": "15:45:00",
+"tbc": false,
+"status": "active",
+"sport": "Football",
+"competition": "Allianz Football League Roinn 1",
+"competitionId": "174f5cac-eeeb-45e9-ae1c-5a3f1b00717d",
+"rank": 7,
+"group": "AFL1",
+"round": "Round 7",
+"home": {
+"id": "c3e4035a-f2a1-cde9-f21e-1ae1951a2164",
+"name": "Galway"
+},
+"away": {
+"id": "88a839f2-f6f1-4278-79fc-33ee4acf2170",
+"name": "Cork"
+},
+"venueId": "f2d11880-3061-4259-bba6-160e280210fb",
+"venue": "Tuam",
+"result": false,
+"score": null,
+"tickets": null,
+"tv": null,
+"url": "/football/allianz-football-league-roinn-1/galway-cork/16c27228-697b-48b0-906e-a7b44efa8085"
+},
+{
+"id": "22162056-82c5-47e5-a88d-989c9fec0fb9",
+"date": "2027-03-21T15:45:00+00:00",
+"time": "15:45:00",
+"tbc": false,
+"status": "active",
+"sport": "Football",
+"competition": "Allianz Football League Roinn 1",
+"competitionId": "174f5cac-eeeb-45e9-ae1c-5a3f1b00717d",
+"rank": 7,
+"group": "AFL1",
+"round": "Round 7",
+"home": {
+"id": "a381c2c3-5c91-57f6-b67f-d07d5a202155",
+"name": "Mayo"
+},
+"away": {
+"id": "6e5025cc-c7d6-38ae-4e72-4da893842163",
+"name": "Kerry"
+},
+"venueId": "a5650f69-1117-4df1-a64f-5e649e392a46",
+"venue": "Hastings Insurance MacHale Park, Castlebar",
+"result": false,
+"score": null,
+"tickets": null,
+"tv": null,
+"url": "/football/allianz-football-league-roinn-1/mayo-kerry/22162056-82c5-47e5-a88d-989c9fec0fb9"
+},
+{
+"id": "44fc8e70-a77c-41b3-92da-6b1b3540c527",
+"date": "2027-03-21T15:45:00+00:00",
+"time": "15:45:00",
+"tbc": false,
+"status": "active",
+"sport": "Football",
+"competition": "Allianz Football League Roinn 1",
+"competitionId": "174f5cac-eeeb-45e9-ae1c-5a3f1b00717d",
+"rank": 7,
+"group": "AFL1",
+"round": "Round 7",
+"home": {
+"id": "d1a21da7-bca4-abff-8b0b-61b875972174",
+"name": "Armagh"
+},
+"away": {
+"id": "1e8c391a-bfde-9abe-a82d-75a2d6022154",
+"name": "Meath"
+},
+"venueId": "5f1167b6-0656-4f1c-894f-8c03e9d90378",
+"venue": "BOX-IT Athletic Grounds, Armagh",
+"result": false,
+"score": null,
+"tickets": null,
+"tv": null,
+"url": "/football/allianz-football-league-roinn-1/armagh-meath/44fc8e70-a77c-41b3-92da-6b1b3540c527"
+},
+{
+"id": "5e1181d5-4146-4b33-a93b-2556cbffa00c",
+"date": "2027-03-21T15:45:00+00:00",
+"time": "15:45:00",
+"tbc": false,
+"status": "active",
+"sport": "Football",
+"competition": "Allianz Football League Roinn 1",
+"competitionId": "174f5cac-eeeb-45e9-ae1c-5a3f1b00717d",
+"rank": 7,
+"group": "AFL1",
+"round": "Round 7",
+"home": {
+"id": "41e7637e-7b6a-9f27-a98b-84d3a1852168",
+"name": "Donegal"
+},
+"away": {
+"id": "350db081-a661-5252-3535-4dd3e19b2151",
+"name": "Roscommon"
+},
+"venueId": "5aa37473-ff95-4421-83f5-407aaf243f58",
+"venue": "O'Donnell Park, Letterkenny",
+"result": false,
+"score": null,
+"tickets": null,
+"tv": null,
+"url": "/football/allianz-football-league-roinn-1/donegal-roscommon/5e1181d5-4146-4b33-a93b-2556cbffa00c"
+},
+{
+"id": "e9411952-b230-44f6-b55a-c89a81baec4e",
+"date": "2027-03-27T00:00:00+00:00",
+"time": "00:00:00",
+"tbc": true,
+"status": "active",
+"sport": "Football",
+"competition": "Allianz Football League Roinn 1",
+"competitionId": "174f5cac-eeeb-45e9-ae1c-5a3f1b00717d",
+"rank": 7,
+"group": "AFL1",
+"round": "Final",
+"home": {
+"id": "00000000-0000-0000-0000-000000000000",
+"name": "1st Placed Team"
+},
+"away": {
+"id": "00000000-0000-0000-0000-000000000000",
+"name": "2nd Placed Team"
+},
+"venueId": "7f4b346c-7c3c-4e1e-9de1-2ce262fb69fc",
+"venue": "Páirc an Chrócaigh",
+"result": false,
+"score": null,
+"tickets": null,
+"tv": null,
+"url": "/football/allianz-football-league-roinn-1/1st-placed-team-2nd-placed-team/e9411952-b230-44f6-b55a-c89a81baec4e",
+"until": "2027-03-28T00:00:00+00:00"
+},
+{
+"id": "9e241705-1926-4866-b512-cff797a83a36",
+"date": "2027-03-27T00:00:00+00:00",
+"time": "00:00:00",
+"tbc": true,
+"status": "active",
+"sport": "Football",
+"competition": "Allianz Football League Roinn 2",
+"competitionId": "f5b655d4-99ce-4bb4-9ce2-418508550846",
+"rank": 7,
+"group": "AFL2",
+"round": "Final",
+"home": {
+"id": "00000000-0000-0000-0000-000000000000",
+"name": "1st Placed Team"
+},
+"away": {
+"id": "00000000-0000-0000-0000-000000000000",
+"name": "2nd Placed Team"
+},
+"venueId": "7f4b346c-7c3c-4e1e-9de1-2ce262fb69fc",
+"venue": "Páirc an Chrócaigh",
+"result": false,
+"score": null,
+"tickets": null,
+"tv": null,
+"url": "/football/allianz-football-league-roinn-2/1st-placed-team-2nd-placed-team/9e241705-1926-4866-b512-cff797a83a36",
+"until": "2027-03-28T00:00:00+00:00"
+},
+{
+"id": "dede475a-4441-44da-941a-4fb725429cc7",
+"date": "2027-03-27T00:00:00+00:00",
+"time": "00:00:00",
+"tbc": true,
+"status": "active",
+"sport": "Football",
+"competition": "Allianz Football League Roinn 3",
+"competitionId": "f04ba1c1-eee9-49c0-93b2-5b859786b47c",
+"rank": 7,
+"group": "AFL3",
+"round": "Final",
+"home": {
+"id": "00000000-0000-0000-0000-000000000000",
+"name": "1st Placed Team"
+},
+"away": {
+"id": "00000000-0000-0000-0000-000000000000",
+"name": "2nd Placed Team"
+},
+"venueId": "7f4b346c-7c3c-4e1e-9de1-2ce262fb69fc",
+"venue": "Páirc an Chrócaigh",
+"result": false,
+"score": null,
+"tickets": null,
+"tv": null,
+"url": "/football/allianz-football-league-roinn-3/1st-placed-team-2nd-placed-team/dede475a-4441-44da-941a-4fb725429cc7",
+"until": "2027-03-28T00:00:00+00:00"
+},
+{
+"id": "addbd4eb-4380-440c-8025-940ef63254c4",
+"date": "2027-03-27T00:00:00+00:00",
+"time": "00:00:00",
+"tbc": true,
+"status": "active",
+"sport": "Football",
+"competition": "Allianz Football League Roinn 4",
+"competitionId": "2d90e52a-5a67-4510-a448-4936d3b10a1c",
+"rank": 7,
+"group": "AFL4",
+"round": "Final",
+"home": {
+"id": "00000000-0000-0000-0000-000000000000",
+"name": "1st Placed Team"
+},
+"away": {
+"id": "00000000-0000-0000-0000-000000000000",
+"name": "2nd Placed Team"
+},
+"venueId": "7f4b346c-7c3c-4e1e-9de1-2ce262fb69fc",
+"venue": "Páirc an Chrócaigh",
+"result": false,
+"score": null,
+"tickets": null,
+"tv": null,
+"url": "/football/allianz-football-league-roinn-4/1st-placed-team-2nd-placed-team/addbd4eb-4380-440c-8025-940ef63254c4",
+"until": "2027-03-28T00:00:00+00:00"
+},
+{
+"id": "47dbb675-cdf8-4d15-9ae3-dbd8471a09f2",
+"date": "2027-03-27T00:00:00+00:00",
+"time": "00:00:00",
+"tbc": true,
+"status": "active",
+"sport": "Hurling",
+"competition": "Allianz Hurling League Roinn 2",
+"competitionId": "7379cc86-e152-46d8-af24-da3456b89e47",
+"rank": 165,
+"group": "AHL2",
+"round": "Final",
+"home": {
+"id": "00000000-0000-0000-0000-000000000000",
+"name": "1st Placed Team"
+},
+"away": {
+"id": "00000000-0000-0000-0000-000000000000",
+"name": "2nd Placed Team"
+},
+"venueId": "7f4b346c-7c3c-4e1e-9de1-2ce262fb69fc",
+"venue": "Páirc an Chrócaigh",
+"result": false,
+"score": null,
+"tickets": null,
+"tv": null,
+"url": "/hurling/allianz-hurling-league-roinn-2/1st-placed-team-2nd-placed-team/47dbb675-cdf8-4d15-9ae3-dbd8471a09f2",
+"until": "2027-03-28T00:00:00+00:00"
+},
+{
+"id": "be12823f-eb8b-444c-8b38-8c00ae4eb4b0",
+"date": "2027-03-27T00:00:00+00:00",
+"time": "00:00:00",
+"tbc": true,
+"status": "active",
+"sport": "Hurling",
+"competition": "Allianz Hurling League Roinn 3",
+"competitionId": "b7c91fb2-40de-4fd4-8992-a045183f68d3",
+"rank": 169,
+"group": "AHL3",
+"round": "Final",
+"home": {
+"id": "00000000-0000-0000-0000-000000000000",
+"name": "1st Placed Team"
+},
+"away": {
+"id": "00000000-0000-0000-0000-000000000000",
+"name": "2nd Placed Team"
+},
+"venueId": "7f4b346c-7c3c-4e1e-9de1-2ce262fb69fc",
+"venue": "Páirc an Chrócaigh",
+"result": false,
+"score": null,
+"tickets": null,
+"tv": null,
+"url": "/hurling/allianz-hurling-league-roinn-3/1st-placed-team-2nd-placed-team/be12823f-eb8b-444c-8b38-8c00ae4eb4b0",
+"until": "2027-03-28T00:00:00+00:00"
+},
+{
+"id": "5d28bac0-cc8a-4cd8-84b7-b3407f52b84a",
+"date": "2027-03-27T00:00:00+00:00",
+"time": "00:00:00",
+"tbc": true,
+"status": "active",
+"sport": "Hurling",
+"competition": "Allianz Hurling League Roinn 4",
+"competitionId": "fd74d094-6e82-44ea-81e3-cdd1d0c0256a",
+"rank": 171,
+"group": "AHL4",
+"round": "Final",
+"home": {
+"id": "00000000-0000-0000-0000-000000000000",
+"name": "1st Placed Team"
+},
+"away": {
+"id": "00000000-0000-0000-0000-000000000000",
+"name": "2nd Placed Team"
+},
+"venueId": "7f4b346c-7c3c-4e1e-9de1-2ce262fb69fc",
+"venue": "Páirc an Chrócaigh",
+"result": false,
+"score": null,
+"tickets": null,
+"tv": null,
+"url": "/hurling/allianz-hurling-league-roinn-4/1st-placed-team-2nd-placed-team/5d28bac0-cc8a-4cd8-84b7-b3407f52b84a",
+"until": "2027-03-28T00:00:00+00:00"
+},
+{
+"id": "ae8ffec8-fb70-4fe6-a389-911ef6562a2a",
+"date": "2027-04-02T23:00:00+00:00",
+"time": "00:00:00",
+"tbc": true,
+"status": "active",
+"sport": "Hurling",
+"competition": "Allianz Hurling League Roinn 1A",
+"competitionId": "9a4089b2-10da-4a57-a992-b0779020b15f",
+"rank": 9,
+"group": "AHL1A",
+"round": "Final",
+"home": {
+"id": "00000000-0000-0000-0000-000000000000",
+"name": "1st Placed Team"
+},
+"away": {
+"id": "00000000-0000-0000-0000-000000000000",
+"name": "2nd Placed Team"
+},
+"venueId": "7f4b346c-7c3c-4e1e-9de1-2ce262fb69fc",
+"venue": "Páirc an Chrócaigh",
+"result": false,
+"score": null,
+"tickets": null,
+"tv": null,
+"url": "/hurling/allianz-hurling-league-roinn-1a/1st-placed-team-2nd-placed-team/ae8ffec8-fb70-4fe6-a389-911ef6562a2a",
+"until": "2027-04-03T23:00:00+00:00"
+},
+{
+"id": "da3b1a35-35ae-432c-8724-e639f47dfc6b",
+"date": "2027-04-02T23:00:00+00:00",
+"time": "00:00:00",
+"tbc": true,
+"status": "active",
+"sport": "Hurling",
+"competition": "Allianz Hurling League Roinn 1B",
+"competitionId": "df54e046-c8b5-4758-9fb2-622a1f48bbda",
+"rank": 9,
+"group": "AHL1B",
+"round": "Final",
+"home": {
+"id": "00000000-0000-0000-0000-000000000000",
+"name": "1st Placed Team"
+},
+"away": {
+"id": "00000000-0000-0000-0000-000000000000",
+"name": "2nd Placed Team"
+},
+"venueId": "7f4b346c-7c3c-4e1e-9de1-2ce262fb69fc",
+"venue": "Páirc an Chrócaigh",
+"result": false,
+"score": null,
+"tickets": null,
+"tv": null,
+"url": "/hurling/allianz-hurling-league-roinn-1b/1st-placed-team-2nd-placed-team/da3b1a35-35ae-432c-8724-e639f47dfc6b",
+"until": "2027-04-03T23:00:00+00:00"
+}
+]
+}

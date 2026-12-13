@@ -183,6 +183,7 @@ def parse_fragment(html, is_result):
             round_ = normalize_round(round_)
             hscore, ascore = (parse_score(hscore_s), parse_score(ascore_s)) if is_result else (None, None)
             time_s = time_s.strip() if time_s else None
+            venue_id, venue = data.venue(venue_id, venue)
             try:
                 hh, mm = (int(x) for x in time_s.split(":")[:2])
                 # The printed time is Irish wall clock with no zone marker. Read it in
@@ -191,7 +192,8 @@ def parse_fragment(html, is_result):
                 local = dt.datetime(match_date.year, match_date.month, match_date.day, hh, mm, tzinfo=IRELAND)
                 iso = local.astimezone(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%S+00:00")
             except (ValueError, AttributeError):
-                iso = f"{match_date.isoformat()}T00:00:00+00:00"
+                # Not a clock time ("TBC"): the day is known and the throw-in is not.
+                iso, time_s = f"{match_date.isoformat()}T00:00:00+00:00", None
             rows.append(
                 {
                     "id": None,  # filled in by caller once we know the whole set (no stable id in the markup)
@@ -208,7 +210,7 @@ def parse_fragment(html, is_result):
                     "home": {"id": None, "name": home.strip() if home else None},
                     "away": {"id": None, "name": away.strip() if away else None},
                     "venueId": venue_id or None,
-                    "venue": venue.strip() if venue else None,
+                    "venue": venue,
                     "result": bool(is_result),
                     "score": {"hg": hscore[0], "hp": hscore[1], "ag": ascore[0], "ap": ascore[1]} if (hscore and ascore) else None,
                     "tickets": None,
@@ -220,35 +222,43 @@ def parse_fragment(html, is_result):
 
 
 def fetch_feed(feed_type):
+    """(this season's rows, how many rows of any season were read)."""
     is_result = feed_type == "results"
-    out = []
+    out, read = [], 0
     page = 0
     stale_pages = 0
     while page < MAX_PAGES:
         url = f"{BASE}?ajax=1&feed_type={feed_type}&page={page}&size={PAGE_SIZE}&sport=camogie&level=inter_county"
-        data = fetch_json(url)
-        if not data.get("ok"):
-            break
-        rows = parse_fragment(data.get("html", ""), is_result)
+        answer = fetch_json(url)
+        if not answer.get("ok"):
+            sys.exit(f"{feed_type}: camogie.ie answered but not ok; writing nothing")
+        rows = parse_fragment(answer.get("html", ""), is_result)
+        read += len(rows)
         current_year_rows = [r for r in rows if int(r["date"][:4]) >= SINCE]
         out.extend(current_year_rows)
         if not current_year_rows:
             stale_pages += 1
         else:
             stale_pages = 0
-        if not data.get("hasMore") or stale_pages >= 2:
+        if not answer.get("hasMore") or stale_pages >= 2:
             break
         page += 1
         time.sleep(SLEEP)
-    return out
+    return out, read
 
 
 def main():
-    rows = fetch_feed("results")
+    rows, read = fetch_feed("results")
     time.sleep(SLEEP)
-    rows += fetch_feed("fixtures")
+    more, read_more = fetch_feed("fixtures")
+    rows, read = rows + more, read + read_more
+    # Judged on every season's rows, not this one's: in January the new season has none yet
+    # and that is the calendar, not a broken page.
+    if read < 20:
+        sys.exit(f"only {read} camogie rows parsed; refusing to write output (site format may have changed)")
     if len(rows) < 20:
-        sys.exit(f"only {len(rows)} camogie fixtures parsed; refusing to write output (site format may have changed)")
+        print(f"{len(rows)} camogie fixtures for {SINCE} so far; nothing written until there are 20")
+        return
     # synthesize a stable-ish id since the markup carries none
     seen = {}
     for r in rows:

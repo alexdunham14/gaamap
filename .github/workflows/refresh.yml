@@ -10,20 +10,25 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      # Four sources on separate sites. One failing must not lose the others, so each step is
+      # allowed to fail and its season file stays as it was; the last step of the job then
+      # fails the run, so that a source that has stopped working is not a green tick.
       - name: Fetch fixtures from gaa.ie
+        id: gaa
         run: ./scripts/fetch.py
-      # Camogie is a separate association with a separate site. Its fetch failing must not
-      # lose the gaa.ie refresh, so the step is allowed to fail and its season file stays as it was.
+        continue-on-error: true
       - name: Fetch camogie fixtures from camogie.ie
+        id: camogie
         run: ./scripts/fetch_camogie.py
         continue-on-error: true
-      # Same for ladies' football: a third association on a third site.
       - name: Fetch ladies' football fixtures from ladiesgaelic.ie
+        id: ladies
         run: ./scripts/fetch_ladies.py --venues
         continue-on-error: true
       # Club championships from the county and provincial sites. This one accumulates across
       # refreshes (each site shows only a few weeks), so a failure keeps last week's rows.
       - name: Fetch club fixtures from the county and provincial sites
+        id: club
         run: ./scripts/fetch_club.py
         continue-on-error: true
       - name: Geocode any new venues
@@ -37,3 +42,8 @@ jobs:
           git add data venues.json
           git diff --cached --quiet || git commit -m "Refresh fixtures $(date -u +%F)"
           git push
+      - name: Fail the run if a source failed
+        if: contains(steps.*.outcome, 'failure')
+        run: |
+          echo "gaa.ie: ${{ steps.gaa.outcome }}, camogie.ie: ${{ steps.camogie.outcome }}, ladiesgaelic.ie: ${{ steps.ladies.outcome }}, club sites: ${{ steps.club.outcome }}"
+          exit 1

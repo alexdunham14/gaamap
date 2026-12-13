@@ -8,7 +8,13 @@
   const fmtDate = s => local(s).toLocaleDateString("en-IE", { weekday: "short", day: "numeric", month: "short" });
   const fmtShort = s => local(s).toLocaleDateString("en-IE", { day: "numeric", month: "short" });
   // gaa.ie gives true UTC instants (All-Ireland finals show as 14:30Z, i.e. 15:30 Irish time), so show Irish time.
+  // The day too: a match with no throw-in time is stored as Irish midnight, which in summer
+  // time is 23:00Z the day before, so the first ten characters of a date are not its day.
   const irishDay = s => new Date(s).toLocaleDateString("en-CA", { timeZone: "Europe/Dublin" });
+  const TODAY = irishDay(Date.now());
+  // A match set for a weekend but not yet for a day has its last possible day in `until`.
+  const start = f => f.day, end = f => f.lastDay;
+  const orDay = f => end(f) > start(f) ? `${plus(start(f), 1) === end(f) ? "or" : "to"} ${fmtDate(end(f))}` : "";
   const fmtTime = f => f.tbc ? '<span class="tbc">time TBC</span>' : new Date(f.date).toLocaleTimeString("en-IE", { hour: "2-digit", minute: "2-digit", hour12: false, timeZone: "Europe/Dublin" });
 
   // ---- Seasons ----------------------------------------------------------------------
@@ -17,13 +23,15 @@
   // GAA has published on gaa.ie, because that is the season anyone arriving here is asking
   // about. Newest alone is not enough: ladiesgaelic.ie puts out next year's league in
   // November, weeks before gaa.ie does, and a season of ladies' football on its own is not
-  // the national schedule. Any other season is fetched when it is picked, and kept.
+  // the national schedule. Any other season is fetched when it is picked, and kept. What is
+  // left to play of the season before comes along with it: see useSeason().
   const index = await fetch("data/seasons.json", { cache: "no-cache" }).then(r => r.json());
   const venues = await fetch("venues.json", { cache: "no-cache" }).then(r => r.json());
   const SEASONS = index.seasons;                       // newest first
   const DEFAULT = (SEASONS.find(s => s.sources.some(src => src.key === "gaa")) || SEASONS[0]).year;
   const loaded = new Map();
   async function seasonRows(year) {
+    if (!SEASONS.some(s => s.year === year)) return [];
     if (!loaded.has(year)) {
       const season = SEASONS.find(s => s.year === year);
       // One failed source must not empty the map: the others still draw.
@@ -157,8 +165,11 @@
 
   // "Tailteann Cup, Round 1, football, tier 2": only what the name does not already say. The
   // sport when the name lacks it; the tier where it is not the top one; the club stage.
+  // gaa.ie's group is its own code for the competition ("AHL2", "IntermediateClubH"), which
+  // says nothing the name has not; the other sites' are groups ("Group A", "Cup Division 1").
+  const group = f => /^(Group|Cup|League|Division|Section|Knockout|KO)\b/.test(f.group || "") ? f.group : "";
   const detail = f => {
-    const bits = [f.short, f.group, f.round && round(f)];
+    const bits = [f.short, group(f), f.round && round(f)];
     if (!new RegExp(f.sport === "Ladies' Football" ? "ladies" : f.sport, "i").test(f.short)) bits.push(f.sport.toLowerCase());
     if ((f.level === "Senior championship" || f.level === "Minor" || /^Under-/.test(f.level)) && f.tier > 1 && f.tier < 9) bits.push(f.tierName.replace(/,.*/, ""));
     if (f.level === "Third level" && f.tierName) bits.push(f.tierName.replace(/,.*/, ""));
@@ -237,7 +248,7 @@
   const popup = (v, list) => `<div class="pop"><b>${esc(v.name)}</b>`
     + `<span class="tag">${list.length} match${list.length === 1 ? "" : "es"}</span>`
     + `<ol>` + list.map(f => `<li>
-        <span class="pop-when">${fmtDate(f.date)}, ${fmtTime(f)}</span>
+        <span class="pop-when">${[fmtDate(start(f)), orDay(f)].filter(Boolean).join(" ")}, ${fmtTime(f)}</span>
         <span class="pop-teams">${teamLine(f)}</span>
         <span class="pop-detail">${detail(f)}</span>
         <a class="pop-jump" href="#${f.row}" data-jump="${f.row}">in the list</a>
@@ -274,9 +285,9 @@
   // the club championships unless they are asked for. See scope() for why.
   let all = [], fixtures = [], comps = new Map(), compList = [], sources = [];
   let first, last, upcoming, defaultFrom, defaultTo, year, withClub = false;
+  let tail = [], clubCounties = 0;   // last season's matches still to play; counties whose club rows are on file
 
   const p = new URLSearchParams(location.search);
-  const today = new Date(); today.setHours(0, 0, 0, 0);
   const plus = (s, n) => { const d = local(s); d.setDate(d.getDate() + n); return day(d); };
 
   function linkDates(changed) {
@@ -355,10 +366,20 @@
   // calendar and competition list are its own.
   async function useSeason(y, initial) {
     year = y;
+    const dress = f => Object.assign(f, classify(f), { short: shortName(f.competition), teams: fold([f.home.name, f.away.name, f.county].join(" ")), day: irishDay(f.date), lastDay: irishDay(f.until || f.date) });
+    const rowsOf = list => [].concat(...list.map(part => part.rows)).map(dress);
     const parts = await seasonRows(y);
+    // In December next season is published and opens here while this one still has its
+    // All-Ireland club semi-finals to play. A map of what is on must not hide next weekend
+    // behind the season menu, so whatever the season before has left to play is shown too.
+    const before = SEASONS.find(s => s.year === y - 1);
+    const old = before && before.sources.some(src => src.to >= TODAY) ? rowsOf(await seasonRows(y - 1)) : [];
+    if (year !== y) return;   // another season was picked while this one was loading
+    const own = rowsOf(parts);
     sources = parts.filter(part => part.rows.length).map(part => part.src);
-    all = [].concat(...parts.map(part => part.rows))
-      .map(f => Object.assign(f, classify(f), { short: shortName(f.competition), teams: fold(f.home.name + " " + f.away.name + " " + (f.county || "")) }));
+    tail = old.filter(f => !f.result && end(f) >= TODAY);
+    clubCounties = new Set([...own, ...old].filter(f => f.club === "county" && f.county).map(f => f.county)).size;
+    all = [...own, ...tail];
     all.sort((a, b) => a.date.localeCompare(b.date));
     if (initial) withClub = p.has("club");
     scope(initial);
@@ -380,14 +401,13 @@
     if (!fixtures.length) { withClub = true; fixtures = all.slice(); }
     $("club").checked = withClub;
     $("club-row").hidden = !all.some(f => f.club);
-    const counties = new Set(all.filter(f => f.club === "county" && f.county).map(f => f.county));
-    $("club-note").textContent = counties.size
-      ? `${counties.size} of the 32 counties are included.` : "";
-    first = fixtures[0].date.slice(0, 10);
-    last = fixtures[fixtures.length - 1].date.slice(0, 10);
-    upcoming = fixtures.some(f => new Date(f.date) >= today);
-    defaultFrom = upcoming ? day(today) : first;
-    defaultTo = upcoming ? plus(day(today), 42) : last;
+    $("club-note").textContent = clubCounties
+      ? `${clubCounties} of the 32 counties are included.` : "";
+    first = fixtures.map(start).reduce((a, b) => a < b ? a : b);
+    last = fixtures.map(end).reduce((a, b) => a > b ? a : b);
+    upcoming = fixtures.some(f => end(f) >= TODAY);
+    defaultFrom = upcoming ? TODAY : first;
+    defaultTo = upcoming ? plus(TODAY, 42) : last;
     if (SEASONS.length > 1) $("seasonpick").value = String(year);
 
     $("from").min = $("to").min = first; $("from").max = $("to").max = last;
@@ -400,10 +420,10 @@
     // The inter-county season ends in July and the club championships run to December, so
     // "nothing ahead" is usually not the whole truth, and the line says where the rest is.
     const next = SEASONS[SEASONS.indexOf(SEASONS.find(s => s.year === year)) - 1];
-    const clubAhead = all.filter(f => f.club && new Date(f.date) >= today);
+    const clubAhead = all.filter(f => f.club && end(f) >= TODAY);
     $("season").hidden = upcoming;
     $("season").textContent = upcoming ? ""
-      : clubAhead.length ? `The ${year} inter-county season is over. ${clubAhead.length} club championship fixtures run to ${fmtShort(clubAhead[clubAhead.length - 1].date)}: tick "include club championships" to put them on the map.`
+      : clubAhead.length ? `The ${year} inter-county season is over. ${clubAhead.length} club championship fixtures run to ${fmtShort(end(clubAhead[clubAhead.length - 1]))}: tick "include club championships" to put them on the map.`
       : next ? `${fixtures.length} matches, ${fmtShort(first)} to ${fmtShort(last)}.`
       : `The ${year} season is over. ${year + 1} fixtures appear here once they are published.`;
 
@@ -427,9 +447,9 @@
 
     // Presets: quick ranges, and the months of the season for browsing back through it.
     const presets = [];
-    if (upcoming) presets.push(["this week", day(today), day(new Date(today.getTime() + 7 * 864e5))], ["next 4 weeks", day(today), day(new Date(today.getTime() + 28 * 864e5))]);
+    if (upcoming) presets.push(["this week", TODAY, plus(TODAY, 7)], ["next 4 weeks", TODAY, plus(TODAY, 28)]);
     presets.push(["whole season", first, last]);
-    for (const m of [...new Set(fixtures.map(f => irishDay(f.date).slice(0, 7)))].sort()) {
+    for (const m of [...new Set(fixtures.map(f => start(f).slice(0, 7)))].sort()) {
       const d = local(m + "-01");
       presets.push([d.toLocaleDateString("en-IE", { month: "short" }), m + "-01", day(new Date(d.getFullYear(), d.getMonth() + 1, 0))]);
     }
@@ -449,7 +469,8 @@
     // reason to care how the sites are read, and every row already links to its own source.
     const inScope = sources.filter(s => s.key !== "club" || withClub);
     const fetched = [...new Set(inScope.map(s => s.fetched.slice(0, 10)))].map(fmtShort).join(", ");
-    $("meta").innerHTML = `${year}: ` + inScope.map(s => `${esc(s.count)} from ${esc(s.site)}`).join(", ") + `; fetched ${esc(fetched)}, refreshed weekly.`
+    $("meta").innerHTML = `${year}: ` + inScope.map(s => `${esc(s.count)} from ${esc(s.site)}`).join(", ")
+      + (tail.some(f => withClub || !f.club) ? `, and ${tail.filter(f => withClub || !f.club).length} still to be played in ${year - 1}` : "") + `; fetched ${esc(fetched)}, refreshed weekly.`
       + ` Sponsors are dropped from competition names; the levels and tiers are this site's own.`;
     render();
   }
@@ -459,8 +480,7 @@
     const sports = [...document.querySelectorAll("input[name=sport]:checked")].map(cb => cb.value);
     const level = $("level").value, comp = $("comp").value, results = $("results").checked, team = fold($("team").value);
     return list.filter(f => {
-      const d = irishDay(f.date);
-      return (!from || d >= from) && (!to || d <= to) && sports.includes(f.sport) && (!level || f.level === level) && (!comp || f.competition === comp) && (!team || f.teams.includes(team)) && (results || !f.result);
+      return (!from || end(f) >= from) && (!to || start(f) <= to) && sports.includes(f.sport) && (!level || f.level === level) && (!comp || f.competition === comp) && (!team || f.teams.includes(team)) && (results || !f.result);
     });
   }
 
@@ -474,7 +494,7 @@
     for (const k of ["level", "comp", "team"]) $(k).value.trim() ? u.searchParams.set(k, $(k).value.trim()) : u.searchParams.delete(k);
     $("results").checked ? u.searchParams.set("results", "") : u.searchParams.delete("results");
     withClub ? u.searchParams.set("club", "") : u.searchParams.delete("club");
-    year === DEFAULT ? u.searchParams.delete("season") : u.searchParams.set("season", year);
+    u.searchParams.set("season", year);   // always: a link with no season changes meaning when the next one opens
     u.searchParams.delete("sport");
     const sports = [...document.querySelectorAll("input[name=sport]:checked")].map(cb => cb.value);
     if (sports.length !== SPORTS.length) for (const s of sports) u.searchParams.append("sport", s);
@@ -505,11 +525,11 @@
     placeLabels();
 
     const byDay = new Map();
-    for (const f of shown) { const d = irishDay(f.date); if (!byDay.has(d)) byDay.set(d, []); byDay.get(d).push(f); }
+    for (const f of shown) { const d = start(f); if (!byDay.has(d)) byDay.set(d, []); byDay.get(d).push(f); }
     $("list").innerHTML = shown.length ? [...byDay.keys()].sort().map(d => `
       <h2>${fmtDate(d)}</h2>
       <table>${byDay.get(d).map(f => `
-        <tr id="${f.row}"><td class="when">${fmtTime(f)}</td>
+        <tr id="${f.row}"><td class="when">${orDay(f) ? `<span class="tbc">${orDay(f)}</span><br>` : ""}${fmtTime(f)}</td>
             <td>${teamLine(f)}<br><small class="tag">${detail(f)}${tv(f) ? ", " + esc(tv(f)) : ""}${f.tickets ? `, <a href="${esc(f.tickets)}" rel="noopener">tickets</a>` : ""}${source(f)}</small></td>
             <td class="venue">${venues[canon(f.venueId)] && venues[canon(f.venueId)].lat != null ? `<a href="#map" data-venue="${esc(canon(f.venueId))}">${esc(f.venue)}</a>` : esc(f.venue) || '<span class="tag">venue TBC</span>'}</td></tr>`).join("")}
       </table>`).join("") : `<p class="none">No fixtures match. ${hiddenClub ? `${hiddenClub} club championship fixture${hiddenClub === 1 ? "" : "s"} in this range: tick "include club championships" to see ${hiddenClub === 1 ? "it" : "them"}.` : $("results").checked ? "Widen the dates or clear a filter." : 'Widen the dates, clear a filter, or tick "include played matches".'}</p>`;
@@ -519,6 +539,9 @@
       + (shown.length && hiddenClub ? ` ${hiddenClub} club championship fixture${hiddenClub === 1 ? "" : "s"} not shown.` : "");
   }
 
-  const asked = Number(p.get("season"));
-  await useSeason(SEASONS.some(s => s.year === asked) ? asked : DEFAULT, true);
+  // Links made before December 2026 left the season out when it was the newest, so for those
+  // the dates say which one was meant.
+  const has = y => SEASONS.some(s => s.year === y);
+  const asked = [p.get("season"), (p.get("to") || "").slice(0, 4), (p.get("from") || "").slice(0, 4)].map(Number).find(has);
+  await useSeason(asked || DEFAULT, true);
 })();

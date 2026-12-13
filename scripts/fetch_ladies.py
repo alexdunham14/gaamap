@@ -17,7 +17,10 @@ Each row is a <div class="fixture"> carrying the useful parts as data- attribute
 
 with the teams and scores in three columns, the sponsor-prefixed competition and the
 round together in an <h2>, and referee, venue and throw-in time run together in a
-<small> as "Referee: X * Venue: Y * Time: Z".
+<small> as "Referee: X * Venue: Y * Time: Z". The two pages lay the columns out
+differently: on the fixtures page the middle one holds the throw-in time instead of the
+score, the <small> has no time in it, and the columns are of other widths. Read by the
+results page's widths, every match still to come had no teams and no time.
 
 Two things this source makes harder than the other two:
 
@@ -144,11 +147,16 @@ def parse_page(page, is_result, url):
         suffix = division[len(comp) + 1:] if comp and division.startswith(comp + "-") else division
         title = text((re.search(r"<h2>(.*?)</h2>", block, re.S) or [None, ""])[1])
         group, round_ = parse_round(title, suffix)
-        teams = [text(t) for t in re.findall(r'<div class="col-lg-4(?: alignright)?">\s*(.*?)\s*</div>', block, re.S)]
+        # Home, middle, away: told apart by their alignment, never by their width.
+        teams = [text(t) for t in re.findall(r'<div class="col-lg-\d+(?: alignright)?">\s*(.*?)\s*</div>', block, re.S)]
+        middle = text((re.search(r'<div class="col-lg-\d+ aligncenter">(.*?)</div>', block, re.S) or [None, ""])[1])
         scores = [text(s) for s in re.findall(r'<span class="score">\s*(.*?)\s*</span>', block, re.S)]
         detail = text((re.search(r"<small>(.*?)</small>", block, re.S) or [None, ""])[1])
         venue = (re.search(r"Venue:\s*([^•]*)", detail) or [None, ""])[1].strip() or None
-        time_s = (re.search(r"Time:\s*(\d{1,2}:\d{2})", detail) or [None, None])[1]
+        venue = data.venue(None, venue)[1]
+        time_s = (re.search(r"Time:\s*(\d{1,2}:\d{2})", detail) or re.fullmatch(r"(\d{1,2}:\d{2})", middle) or [None, None])[1]
+        if time_s in ("00:00", "0:00"):
+            time_s = None
         d = dt.date(int(date_s[:4]), int(date_s[4:6]), int(date_s[6:8]))
         if time_s:
             hh, mm = (int(x) for x in time_s.split(":"))
@@ -211,17 +219,22 @@ def place_venues(rows, venues):
 def main():
     rows = []
     for kind, url in PAGES:
+        # The two pages are two halves of one season's file, so neither is written without
+        # the other: results alone would drop every match to come, and the other way about.
         try:
             page = fetch(url)
         except Exception as ex:  # noqa: BLE001
-            print(f"{kind}: {ex}", file=sys.stderr)
-            continue
+            sys.exit(f"{kind}: {ex}; writing nothing")
         got = parse_page(page, kind == "results", url)
         print(f"{kind}: {len(got)} rows")
         rows += got
         time.sleep(1.0)
     if len(rows) < 50:
         sys.exit(f"only {len(rows)} ladies' football rows parsed; refusing to write "
+                 "(ladiesgaelic.ie may have changed its page format)")
+    nameless = sum(1 for r in rows if not (r["home"]["name"] and r["away"]["name"]))
+    if nameless > len(rows) / 20:
+        sys.exit(f"{nameless} of {len(rows)} ladies' football rows have no teams; refusing to write "
                  "(ladiesgaelic.ie may have changed its page format)")
     root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
     vpath = os.path.join(root, "venues.json")

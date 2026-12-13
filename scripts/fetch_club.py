@@ -28,7 +28,10 @@ Two things make this source different from the other three, and shape the script
     saw, and replaces the unplayed fixtures with what the sites say today. A fixture that
     has vanished from its site was postponed or redrawn, and a played match that never
     reached the results feed is dropped rather than shown as still to come. A site that
-    fails keeps last week's rows untouched.
+    fails keeps last week's rows untouched. Before writing, every result in last week's
+    file is looked for in this week's, and if one is missing nothing is written: from
+    September to December 2026 a bug here dropped results two weeks after they were
+    played, 1,333 of them, and the only sign was a smaller file.
   * Names are typed by hand, per county. "Garvey's SuperValu Senior Football County
     Championship", "Kerry Petroleum Senior Football Club Championship" and "LCC Group
     Senior Football Championship" are the same kind of thing with three sponsors on the
@@ -38,7 +41,8 @@ Two things make this source different from the other three, and shape the script
 
 Only club fixtures are taken (the county sites also list their county teams, which gaa.ie
 already has), at senior and intermediate grade -- junior too for a province -- in all four
-codes. A match that gaa.ie also lists (the All-Ireland stages) is left to gaa.ie.
+codes. A match that gaa.ie or ladiesgaelic.ie also lists (the All-Ireland stages) is left to
+them.
 """
 import datetime as dt
 import html as htmllib
@@ -66,6 +70,9 @@ RESULT_DAYS = 14        # a result older than this that was never a fixture here
 SLEEP = 1.0
 TODAY = dt.datetime.now(IRELAND).date()
 THIS_YEAR = TODAY.year
+# This season and, from December, the next; in January last season too, so that the results
+# of its last week still reach it.
+YEARS = [THIS_YEAR - 1] * (TODAY.month == 1) + [THIS_YEAR, THIS_YEAR + 1]
 CUTOFF = (TODAY - dt.timedelta(days=RESULT_DAYS)).isoformat()
 SOURCE_URL = "county board and provincial council websites, listed in scripts/club_sites.json"
 
@@ -253,8 +260,7 @@ def parse_cards(html, site, feed):
                 attrs = v.group(1) or ""
                 u = re.search(r"/venue/[^/]+/([0-9a-f-]{36})/", attrs) or re.search(r"venueID=([0-9a-f-]{36})", attrs)
                 venue_id = u.group(1) if u else None
-            if venue and (venue.lower() in ("tbc", "tba", "tbd", "n/a", "-") or venue.lower().startswith("to be ")):
-                venue, venue_id = None, None
+            venue_id, venue = data.venue(venue_id, venue)
             ref = REF_RE.search(block)
             comp_name, group, round_ = competition_name(comp_raw, place, SPORTS[path.group(1)])
             try:
@@ -297,29 +303,39 @@ def fetch_site(site):
                 j = fetch_json(url)
                 time.sleep(SLEEP)
                 if not j.get("ok"):
-                    break
-                got = parse_cards(j.get("html", ""), site, feed)
+                    raise ValueError(f"{grade} {feed}: answered but not ok")
+                html = j.get("html", "")
+                # Cards with no date heading or no competition link are a page that has been
+                # rebuilt, not a week with no matches.
+                if '"competition"' in html and not (DATE_RE.search(html) and PATH_RE.search(html)):
+                    raise ValueError(f"{grade} {feed}: cards that cannot be read; the format has changed")
+                got = parse_cards(html, site, feed)
                 rows += got
-                if not j.get("hasMore") or not got or (feed == "results" and all(r["date"][:10] < CUTOFF for r in got)):
+                # A page can be all county-team matches with club ones on the next, so an
+                # empty `got` is not the end; only the site says when there are no more.
+                if not j.get("hasMore") or (got and feed == "results" and all(r["date"][:10] < CUTOFF for r in got)):
                     break
     return rows
 
 
 def match_key(r):
-    return (r["date"][:10], venue_match._plain(r["home"]["name"]), venue_match._plain(r["away"]["name"]))
+    """The day and the two teams, spelt without spaces or punctuation: one site's "Sean
+    McDermott's" is another's "Sean McDermotts"."""
+    plain = lambda t: venue_match._plain(t["name"]).replace(" ", "")
+    return (data.irish_day(r["date"]), plain(r["home"]), plain(r["away"]))
 
 
 def rename():
     """Re-derive competition, group and round from the titles stored in the season files,
     without fetching: the way to try a naming fix against every title seen so far."""
-    for year in (THIS_YEAR, THIS_YEAR + 1):
+    for year in YEARS:
         d = data.read(year, "club")
         if not d:
             continue
         for r in d["fixtures"]:
             place = r["county"] or next(s["province"] for s in SITES if s["id"] == r["site"])
             r["competition"], r["group"], r["round"] = competition_name(r["title"], place, r["sport"])
-        data.write_source("club", d["fixtures"], d["source"], min_rows=20, fetched=d["fetched"])
+        data.write_source("club", d["fixtures"], d["source"], fetched=d["fetched"])
         print(f"{year}: {len({r['competition'] for r in d['fixtures']})} competition names over {len(d['fixtures'])} rows")
 
 
@@ -357,10 +373,9 @@ def main():
     for r in fetched:
         by_year.setdefault(data.season_of(r), []).append(r)
     out = []
-    for year in (THIS_YEAR, THIS_YEAR + 1):
-        # Only this season and, from December, the next: the results feeds reach back into
-        # last season, which the map never had, and "12 Apr 2029" is a placeholder in a
-        # draw, not a fixture.
+    for year in YEARS:
+        # No other year: the results feeds reach back into seasons the map never had, and
+        # "12 Apr 2029" is a placeholder in a draw, not a fixture.
         old = (data.read(year, "club") or {"fixtures": []})["fixtures"]
         new = {r["id"]: r for r in by_year.get(year, [])}
         keep = {}
@@ -376,19 +391,21 @@ def main():
             if not r["result"] or r["date"][:10] >= CUTOFF or r["id"] in known:
                 keep[r["id"]] = r
         # One match, one row: a county board and its province both list a provincial game,
-        # and gaa.ie lists the All-Ireland stages. gaa.ie's row wins (tickets, television),
-        # then whichever has a venue.
-        gaa = {match_key(r) for r in (data.read(year, "gaa") or {"fixtures": []})["fixtures"]}
+        # and gaa.ie and ladiesgaelic.ie list the All-Ireland stages. The association's row
+        # wins (the right competition name, tickets, television), then whichever has a venue.
+        national = {match_key(r) for key in ("gaa", "ladies", "camogie")
+                    for r in (data.read(year, key) or {"fixtures": []})["fixtures"]}
         seen = {}
         for r in sorted(keep.values(), key=lambda r: (r["venueId"] is None, r["id"])):
             k = match_key(r)
-            if k in gaa or k in seen:
+            if k in national or k in seen:
                 continue
             seen[k] = r
+        lost = [r["id"] for r in old if r["result"] and match_key(r) not in national and match_key(r) not in seen]
+        if lost:
+            sys.exit(f"{year}: this run would lose {len(lost)} results already on file; writing nothing: {lost[:5]}")
         out += seen.values()
-    if len(out) < 20:
-        sys.exit(f"only {len(out)} club fixtures in all; refusing to write (site format may have changed)")
-    for year, n in data.write_source("club", out, SOURCE_URL, min_rows=20):
+    for year, n in data.write_source("club", out, SOURCE_URL):
         print(f"{year}: {n} club fixtures and results")
 
 

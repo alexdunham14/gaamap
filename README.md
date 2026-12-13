@@ -38,7 +38,12 @@ For the traveller who wants to know what is on near them next week.
   saw, `data/seasons.json` indexes them, and the site opens on the newest season
   gaa.ie has published (not simply the newest: ladiesgaelic.ie puts out next year's
   league weeks earlier) and downloads only that one. A finished season is never
-  overwritten by the next.
+  overwritten by the next. In December the two overlap: next season is out and this one
+  still has its All-Ireland club semi-finals to play, so whatever the season before has
+  left to play is shown with the season that opens, and the footer counts it.
+- A date is shown only as firmly as it is known. A match gaa.ie has set for a weekend
+  but not for a day reads "Sat, 2 Jan or Sun, 3 Jan, time TBC" and answers to a filter
+  for either day. A venue of "TBC" is no venue, not a dot.
 - The season's shape is visible: every competition is classified into a level
   (senior championship, national league, under-23, under-20, under-18, minor,
   under-16, under-14, third level, club, schools) and,
@@ -57,7 +62,8 @@ For the traveller who wants to know what is on near them next week.
   says so.
 - Data refreshed weekly by a scheduled workflow that fetches all the sites and
   commits the season files. If a site changes its page format, that fetch fails
-  loudly, writes nothing, and the site keeps serving the last good data.
+  loudly, writes nothing, and the site keeps serving the last good data; the other
+  sources are still committed, and the run is marked failed.
 - Venues geocoded once into `venues.json`, hand-corrected where the geocoder
   guessed wrong. New venues get geocoded on the next refresh and flagged.
 
@@ -70,21 +76,26 @@ API would cover every county with coordinates on every venue, but its keys go to
 club administrators only.
 
 ladiesgaelic.ie publishes every season back to 2016 and the fetch will take them
-(`--since 2016`), but only the current season is on the site: the other two sources
-have no archive at all, so an earlier season would be ladies' football on its own,
-and each one adds a few dozen club grounds to geocode.
+(`--since 2016`), and gaa.ie's season menu goes back to 2015, but the site starts at
+2026: it is for what is on, and each earlier season adds a few dozen grounds to geocode.
 
 ## How it works
 
 - `scripts/data.py` decides where fixtures live: one file per source per season
   (`data/2026-gaa.json`, `data/2026-camogie.json`, `data/2026-ladies.json`), plus
-  `data/seasons.json` indexing them. A season is a calendar year. Each fetch writes
-  only the seasons it actually saw, so when gaa.ie replaces the 2026 fixtures with
-  2027 on their page, the 2026 file here is simply not written again and stays as
-  the record of that season. Each script owns exactly one source, so none can
+  `data/seasons.json` indexing them. A season is a calendar year, and a day is an
+  Irish day (`irish_day`): gaa.ie stores a match with no throw-in time as Irish midnight,
+  which in summer time is 23:00Z the day before. Each fetch writes only the seasons it
+  actually saw, so once 2026 is over its file here is simply not written again and stays
+  as the record of that season. `venue()` is where "TBC" and its like become no venue. Each script owns exactly one source, so none can
   clobber another and the site still draws if one is stale.
 - `scripts/fetch.py` pulls the fixtures page and extracts the match records
-  gaa.ie embeds in it as React Server Components payload. Output: `data/<year>-gaa.json`.
+  gaa.ie embeds in it as React Server Components payload. That is only the season the
+  page opens on; next year's, out from December, is behind the page's season menu, which
+  is a Next.js server action (`fetchSeasonMatches`) whose id changes whenever gaa.ie
+  redeploys. The script finds the id in the page's own scripts and asks for this year and
+  next with the page's own filters. If that stops working the embedded season is still
+  written and the script exits non-zero. Output: `data/<year>-gaa.json`.
 - `scripts/fetch_camogie.py` pulls inter-county camogie from camogie.ie, whose
   fixtures page loads match rows as HTML through an undocumented paginated
   endpoint behind its "Load more" button. Output: `data/<year>-camogie.json`. Two things it
@@ -98,9 +109,10 @@ and each one adds a few dozen club grounds to geocode.
 - `scripts/fetch_ladies.py` pulls ladies' football from ladiesgaelic.ie, whose
   results and fixtures pages render every row server-side in one request (the
   year/competition menus on the page filter markup that is already there, so there
-  is no endpoint to page through). Output: `data/<year>-ladies.json`. Its two hard
+  is no endpoint to page through). Output: `data/<year>-ladies.json`. Its three hard
   parts: the competition name is split across three fields and none of them is the
-  whole name, and the venue is prose rather than a UUID.
+  whole name, the venue is prose rather than a UUID, and the fixtures page lays its
+  columns out differently from the results page, with the throw-in where the score goes.
 - `scripts/fetch_club.py` pulls club championship fixtures and results from the
   county and provincial sites in `scripts/club_sites.json`, through the same paged
   endpoint camogie.ie has (they share a theme). Output: `data/<year>-club.json`. Its
@@ -109,7 +121,10 @@ and each one adds a few dozen club grounds to geocode.
   for `geocode.py`, with the publishing county as the hint. Unlike the other fetches
   it merges with what it wrote last time: results are kept for good, unplayed
   fixtures are whatever the sites say today, and a site that fails keeps last
-  week's rows. Competition names are hand-typed per county, so the sponsor is taken
+  week's rows. It refuses to write a file that has lost a result the last one had: for
+  three months of 2026 a bug dropped each result two weeks after it was played, and they
+  were brought back from this repo's history. A match an association's own site lists too
+  is left to that site. Competition names are hand-typed per county, so the sponsor is taken
   off the front and the county put on ("Kerry Senior Football County Championship"),
   and every row is marked `club: county|provincial` so `app.js` can file it under the
   club level rather than reading "Senior Football Championship" as the county team's.
@@ -159,7 +174,8 @@ git commit -am "Refresh fixtures" && git push
 
 The four fetches are independent: if camogie.ie is down, its season file keeps
 its last good contents and the rest of the refresh proceeds (the weekly workflow
-marks those steps `continue-on-error` for the same reason). `fetch_ladies.py
+marks those steps `continue-on-error` for the same reason, and fails at the end if
+any of them did). `fetch_ladies.py
 --venues` prints what each venue name matched, which is the thing to read after a
 refresh that adds new grounds.
 

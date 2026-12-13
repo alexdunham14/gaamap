@@ -1,15 +1,4 @@
 {
- "00000000-0000-0000-0000-000000000000": {
-  "name": null
- },
- "28046022-2148-49b1-b802-16270c77f928": {
-  "name": " VBC Cloghan, Castleblayney",
-  "lat": 54.12021,
-  "lon": -6.74044,
-  "query": "Castleblayney, County Monaghan, Ireland",
-  "matched": "Castleblayney, 1, 2, Ashview Court, Castleblayney, Carrickmacross-Castleblayney Municipal District, County Monaghan, Uls",
-  "hint": "Monaghan"
- },
  "6d9bee04-6893-48c2-a03d-2681693b24d6": {
   "name": "3G Pitch",
   "lat": 53.97915,
@@ -384,6 +373,15 @@
   "query": "Ballybay, County Monaghan, Ireland",
   "matched": "Ballybay, Ballybay-Clones Municipal District, County Monaghan, Ulster, Éire / Ireland",
   "hint": "Monaghan"
+ },
+ "b97df003-316f-452e-87f3-822cecc816ce": {
+  "name": "Ballybofey",
+  "lat": 54.80125,
+  "lon": -7.7799,
+  "query": "MacCumhaill Park, Ballybofey, County Donegal, Ireland",
+  "matched": "MacCumhaill Park, Main Street, Ballybofey, Lifford-Stranorlar Municipal District, County Donegal, Ulster, Éire / Ireland",
+  "hint": "Donegal",
+  "same": "c6255e98-703f-4b67-adb8-ec2e63fb16e8"
  },
  "0abc3b00-d4d9-4700-b2bc-aebf0ce670ce": {
   "name": "Ballybricken",
@@ -1594,10 +1592,19 @@
  },
  "ea3dabd7-14d7-4789-9b63-a896e85f3afc": {
   "name": "DEFY Pairc Mhuire, Ardee",
-  "lat": 53.85531,
-  "lon": -6.53891,
-  "query": "Ardee, County Louth, Ireland",
-  "matched": "Ardee, The Municipal District of Ardee, County Louth, Leinster, Éire / Ireland",
+  "query": "Páirc Mhuire, Ardee, Ireland",
+  "matched": "Páirc Mhuire, Blakestown, Ardee Rural ED, The Municipal District of Ardee, County Louth, Leinster, A92 EE94, Éire / Irel",
+  "hint": "Louth",
+  "lat": 53.84159,
+  "lon": -6.54319,
+  "same": "08e8728c-ad7f-4772-a200-9e32c0369cc1"
+ },
+ "08e8728c-ad7f-4772-a200-9e32c0369cc1": {
+  "name": "DEFY Pairc Mhuire, Ardee",
+  "lat": 53.84159,
+  "lon": -6.54319,
+  "query": "Páirc Mhuire, Ardee, Ireland",
+  "matched": "Páirc Mhuire, Blakestown, Ardee Rural ED, The Municipal District of Ardee, County Louth, Leinster, A92 EE94, Éire / Irel",
   "hint": "Louth"
  },
  "8dd0e722-d914-4f93-bac3-7ce37eeafa65": {
@@ -2371,6 +2378,15 @@
   "matched": "Tyrone GAA Garvaghey Centre, 230, Rarogan Road, Ballygawley, Mid-Ulster District Council, Fermanagh and Omagh District, ",
   "hint": "Tyrone"
  },
+ "8a2549df-2028-44f4-ae8e-abb54bb1e1b1": {
+  "name": "Garvaghey",
+  "lat": 54.49037,
+  "lon": -7.12704,
+  "query": "Tyrone GAA Garvaghey Centre",
+  "matched": "Tyrone GAA Garvaghey Centre, 230, Rarogan Road, Garvaghy, Ballygawley, Mid-Ulster District, Fermanagh and Omagh District",
+  "hint": "Tyrone",
+  "same": "98d065db-7cdd-4ed2-a871-41ffac7df7d5"
+ },
  "38209890-1e33-468b-a4e8-2db7c126660b": {
   "name": "Gaultier GAA Club",
   "lat": null,
@@ -3018,6 +3034,14 @@
   "query": "Lacken, County Cavan, Ireland",
   "matched": "Nadreegeel Loughs, Termon ED, Bailieborough-Cootehill Municipal District, County Cavan, Ulster, Éire / Ireland",
   "hint": "Cavan"
+ },
+ "a91ea0ee-60b3-45a4-95fb-1a057cd87b33": {
+  "name": "Lancashire GAA Centre of Excellence, Broughton Park, Manchester",
+  "lat": 53.43619,
+  "lon": -2.25081,
+  "query": "Hough End Playing Fields, Manchester, UK",
+  "matched": "Hough End Playing Fields, West Didsbury, Manchester, Greater Manchester, England, United Kingdom",
+  "hint": "Lancashire, UK"
  },
  "8f8eb74b-df7e-438d-8c73-119ebde8b3c3": {
   "name": "Laois Hire O'Moore Park, Portlaoise",
@@ -3897,9 +3921,11 @@
  },
  "lgfa-old-bedians-sports-ground-manchester": {
   "name": "Old Bedians Sports Ground, Manchester",
-  "lat": null,
-  "lon": null,
-  "hint": null
+  "lat": 53.40251,
+  "lon": -2.23811,
+  "hint": null,
+  "query": "Old Bedians, Millgate Lane, Didsbury, Manchester",
+  "matched": "Old Bedians, Millgate Lane, Sharston, Wythenshawe, Manchester, Greater Manchester, England, M20 5QX, United Kingdom"
  },
  "cb20a064-b49f-4e50-a957-c94e4b00128d": {
   "name": "Oran GAA Club, F42 CD50",
@@ -4496,7 +4522,7 @@
   "matched": "Tattyreagh St. Patrick's GAC, Oldfort Road, Seskinore, Fermanagh and Omagh District, Northern Ireland / Tuaisceart Éirea"
  },
  "9e2d0f1b-a8dc-444f-8b1c-e044057b6f30": {
-  "name": "Roger Casements, Portglenone ",
+  "name": "Roger Casements, Portglenone",
   "lat": 54.87339,
   "lon": -6.47515,
   "query": "Portglenone, County Antrim, UK",
@@ -5171,14 +5197,6 @@
   "matched": "Swinford Amenity Park, Swinford, Swineford ED, Claremorris-Swinford Municipal District, County Mayo, Connacht, Éire / Ir",
   "hint": "Mayo"
  },
- "86c49f73-0cfd-4d2e-8a31-0f3ba9c58707": {
-  "name": "TBC",
-  "lat": 53.4203,
-  "lon": -7.89427,
-  "query": "TBC, Ireland",
-  "matched": "TBC, Athlone Business and Technology Park, Athlone Business & Technology Park, Garrycastle, Athlone East Rural ED, The M",
-  "hint": null
- },
  "93dcaa49-6b15-416e-9fbb-bb643a5ebd3a": {
   "name": "TEG Cusack Park, Westmeath",
   "lat": 53.52816,
@@ -5372,13 +5390,6 @@
   "why": "Placed 2026-09-08 by a web search (high confidence, ground precision): Donegal Town, Co Donegal (Four Masters GAA grounds). Source: https://fourmastersgaa.com/about-the-club/pairc-tir-conaill/",
   "same": "a2eec1a0-7d64-48f0-88d9-4747338f669a"
  },
- "a8744f25-23f9-4b97-b738-7fc5b999e552": {
-  "name": "To be confirmed",
-  "lat": null,
-  "lon": null,
-  "hint": null,
-  "why": "Not a venue; the site's own placeholder."
- },
  "593d0ecf-bfcc-434e-8879-b9c96d5438f1": {
   "name": "Toomevara, Tipperary",
   "lat": 52.85012,
@@ -5458,6 +5469,15 @@
   "query": "Trumera, County Laois, Ireland",
   "matched": "Trumera GAA, L5676, Trumra Cross Roads, Trumra ED, The Municipal District of Borris-in-Ossory — Mountmellick, County Lao",
   "hint": "Laois"
+ },
+ "f2d11880-3061-4259-bba6-160e280210fb": {
+  "name": "Tuam",
+  "lat": 53.51479,
+  "lon": -8.85129,
+  "query": "Tuam, County Galway, Ireland",
+  "matched": "Tuam, Tuam Municipal District, County Galway, Connacht, Éire / Ireland",
+  "hint": "Galway",
+  "same": "lgfa-tuam-stadium"
  },
  "lgfa-tuam-stadium": {
   "name": "Tuam Stadium",
@@ -5654,6 +5674,14 @@
   "query": "University of Limerick, Limerick, Ireland",
   "matched": "University of Limerick, University Bridge, Castletroy, Ballysimon ED, The Metropolitan District of Limerick City, Limeri",
   "same": "5b8479bc-9083-4e55-8f92-1881b3f4f7d5"
+ },
+ "28046022-2148-49b1-b802-16270c77f928": {
+  "name": "VBC Cloghan, Castleblayney",
+  "lat": 54.12021,
+  "lon": -6.74044,
+  "query": "Castleblayney, County Monaghan, Ireland",
+  "matched": "Castleblayney, 1, 2, Ashview Court, Castleblayney, Carrickmacross-Castleblayney Municipal District, County Monaghan, Uls",
+  "hint": "Monaghan"
  },
  "2be2dce2-c0ff-425d-a123-fe0bda430954": {
   "name": "Walterstown",
